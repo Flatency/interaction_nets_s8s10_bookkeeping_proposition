@@ -184,3 +184,19 @@ front=true COMM.
 ```sh
 python3 scripts/verify.py modules S8S10.NativeCommNonfrontIsolation --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 65
 ```
+
+## Why front=true still needs a pairing premise
+
+`NativeCommSameKeyWitness.finite_read_failure` uses the actual existing
+closed ANN-last compilation prefix. Its two front=true fans have the
+same recovered key but different full producer trees. Choosing COMM with
+an explicit test oracle destroys the old finite keyed root observation:
+the installed positive column is reached with an empty stack, and the
+new root fails at every fuel. This is a compiler-reachable witness with
+actual recovered keys, not evidence that the public reporting rule admits
+that choice. It rules out deleting key distinctness from the front=true
+transport theorem for arbitrary native oracles.
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeCommSameKeyWitness --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 65
+```

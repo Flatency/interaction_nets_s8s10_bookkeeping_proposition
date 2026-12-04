@@ -108,5 +108,16 @@
   {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.no_positive_contains"},
   {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.no_consumers"},
   {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.meeting_distinct"},
-  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.root_equiv_nonfront"}
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.root_equiv_nonfront"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.compiled_prefix"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.comm_fire"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.compiled_comm"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.same_front_keys"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.different_producers"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.before_read"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.after_probe"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.well_formed"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.blocked_column"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.after_unreadable"},
+  {"module": "S8S10.NativeCommSameKeyWitness", "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.finite_read_failure"}
 ]
