@@ -1,5 +1,5 @@
 import S8S10.ScopedReferenceReading
-import S8S10.DemandTransparentRead
+import S8S10.NativeKeyedReadCore
 import Lamping.Lamping.ReadbackMachineExecution
 
 namespace S8S10.PortOrigin.NativeOrdinaryComponentRead
@@ -9,18 +9,6 @@ open LampingReadbackConstruction (Component)
 /-- The native tag at a row of the retained root component. -/
 def nodeTag (c : Component K) (n : Nat) : Option Tag :=
   c.rows[n]?.bind fun row => row.label.map Prod.fst
-
-/-- Interpret one physical native socket, with the two demand ports transparent. -/
-def classify (tag : Option Tag) (n slot : Nat) : Readback.View :=
-  match tag,slot with
-  | some .lam,0 => .abstraction n
-  | some .lam,1 => .binder n
-  | some .app,2 => .application (.port n 0) (.port n 1)
-  | some .lapp,0 => .application (.port n 2) (.port n 1)
-  | some .dupNeg,1 | some .dupNeg,2 => .follow (.port n 0)
-  | some .frc,0 | some .nfrcPos,0 | some .nfrcNeg,0 => .follow (.port n 1)
-  | some .frc,1 | some .nfrcPos,1 | some .nfrcNeg,1 => .follow (.port n 0)
-  | _,_ => .stuck
 
 def view (c : Component K) (sink : Endpoint) : Readback.View :=
   match c.neighbor sink with

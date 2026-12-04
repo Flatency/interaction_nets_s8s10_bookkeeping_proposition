@@ -63,9 +63,6 @@ private theorem put_outside (a : ContextData) (active : some key ∈ keys c) (va
   intro j h
   rw [put_at,if_neg (Ne.symm (h key active))]
 
-private def setStack (st : FanContext.Context K) (key : K) (s : List Bool) : FanContext.Context K :=
-  fun k => if k = key then s else st k
-
 private theorem update (h : Coherent c base st data) (present : some k ∈ keys c) (s : List Bool) :
     Coherent c base (setStack st k s) (data.put (level c k) (word (base k) s)) := by
   intro l active
@@ -84,26 +81,12 @@ private theorem bit_push (h : Coherent c base st data) (present : some key ∈ k
   rw [eq]
   exact update h present _
 
-def action (entry : Option (Tag × K)) (n slot : Nat) (st : FanContext.Context K) :
-    S8S10.Readback.View × FanContext.Context K :=
-  match entry,slot with
-  | some (.dupNeg,key),1 => (.follow (.port n 0),push key false st)
-  | some (.dupNeg,key),2 => (.follow (.port n 0),push key true st)
-  | some (.dupPos,key),0 => match st key with
-    | [] => (.stuck,st)
-    | b :: tail => (.follow (.port n (if b then 2 else 1)),setStack st key tail)
-  | lab,s => (classify (lab.map Prod.fst) n s,st)
-
 /-- Both polarities inspect the producer name of the node reached on the
     actual wire. Syntax and demand use the ordinary physical port convention. -/
 def move (c : Component K) (e : S8S10.Endpoint) (st : FanContext.Context K) :=
   match c.neighbor e with
   | some (.port n s) => action (c.rows[n]?.bind (·.label)) n s st
   | _ => (.stuck,st)
-
-/-- Tests only those physical lambda frames which are reached by a variable. -/
-def positions (env : List Nat) (n : Nat) : List Nat :=
-  env.zipIdx.filterMap fun (x,i) => if x = n then some i else none
 
 theorem mem_positions : j ∈ positions env n ↔ env[j]? = some n := by
   constructor
@@ -115,20 +98,6 @@ theorem mem_positions : j ∈ positions env n ↔ env[j]? = some n := by
     exact (by assumption : x = n) ▸ List.mk_mem_zipIdx_iff_getElem?.mp inside
   · intro inside
     exact List.mem_filterMap.mpr ⟨(n,j),List.mk_mem_zipIdx_iff_getElem?.mpr inside,by simp⟩
-
-/-- The lexical traversal is shared by raw native identifiers and their
-    root-discovery numbering. A variable identifies a single physical frame. -/
-def decode (step : S8S10.Endpoint → FanContext.Context K → S8S10.Readback.View × FanContext.Context K) :
-    Nat → List Nat → FanContext.Context K → S8S10.Endpoint → Option Term
-  | 0,_,_,_ => none
-  | fuel+1,env,st,e =>
-    let (v,next) := step e st
-    match v with
-    | .stuck => none
-    | .binder n => match positions env n with | [i] => some (.var i) | _ => none
-    | .abstraction n => (decode step fuel (n :: env) next (.port n 2)).map .lam
-    | .application f a => (decode step fuel env next f).bind fun fn => (decode step fuel env next a).map (.app fn)
-    | .follow p => decode step fuel env next p
 
 abbrev readAt (c : Component K) := decode (move c)
 

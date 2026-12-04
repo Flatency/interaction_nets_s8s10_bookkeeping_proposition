@@ -5,15 +5,6 @@ namespace S8S10.PortOrigin.NativeBalancedFanRead
 open RootComponentProjection
 open NativeOrdinaryComponentRead (classify)
 
-/-- Inspect the original wire and resident producer before assigning any
-    root-component numbers. The keyed stack is independent of node names. -/
-def rawMove [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (e : Endpoint) (st : FanContext.Context K) :=
-  match Readback.mate g e with
-  | some (.port n s) => action ((Readback.label g n).map fun t => (t,key n t)) n s st
-  | _ => (.stuck,st)
-
-abbrev rawRead [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) := decode (rawMove g key)
-
 private def ChildVisible (g : Net Tag) : Readback.View → Prop
   | .abstraction n => Visible g (.port n 2)
   | .application f a => Visible g f ∧ Visible g a
