@@ -1,6 +1,7 @@
 import S8S10.IdentityBetaContext
-import S8S10.NativeOrdinaryComponentRead
-import S8S10.RetainedRootTransport
+import S8S10.NativeOrdinaryView
+import S8S10.PassiveReadNormal
+import S8S10.AffineBeta
 
 namespace S8S10.PortOrigin.NativeResidualBeta
 
