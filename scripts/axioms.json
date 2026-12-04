@@ -68,5 +68,14 @@
   {"module": "S8S10.NativeBetaReadableDevelopment", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.compiled_frames"},
   {"module": "S8S10.NativeBetaMultiplicityWitness", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.Witness.second_read"},
   {"module": "S8S10.NativeAnnGeneralBetaExchange", "declaration": "S8S10.PortOrigin.NativeAnnGeneralBetaExchange.keyed_trace"},
-  {"module": "S8S10.NativeAnnGeneralBetaWitness", "declaration": "S8S10.PortOrigin.NativeAnnGeneralBetaWitness.inferred"}
+  {"module": "S8S10.NativeAnnGeneralBetaWitness", "declaration": "S8S10.PortOrigin.NativeAnnGeneralBetaWitness.inferred"},
+  {"module": "S8S10.NativeKeyedBetaLeaf", "declaration": "S8S10.PortOrigin.NativeKeyedBetaLeaf.rename_read"},
+  {"module": "S8S10.NativeKeyedBetaLeaf", "declaration": "S8S10.PortOrigin.NativeKeyedBetaLeaf.read_transfer"},
+  {"module": "S8S10.NativeKeyedBetaLeaf", "declaration": "S8S10.PortOrigin.NativeKeyedBetaLeaf.selected_leaf"},
+  {"module": "S8S10.NativeKeyedBetaLeaf", "declaration": "S8S10.PortOrigin.NativeKeyedBetaLeaf.beta_decompose"},
+  {"module": "S8S10.NativeKeyedBetaLeaf", "declaration": "S8S10.PortOrigin.NativeKeyedBetaLeaf.firing_selected_leaf"},
+  {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.same_size_at_cursor"},
+  {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.well_formed"},
+  {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.stack_changes_shape"},
+  {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.readable_not_fresh"}
 ]
