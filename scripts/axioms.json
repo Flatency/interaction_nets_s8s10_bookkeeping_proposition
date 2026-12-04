@@ -89,5 +89,20 @@
   {"module": "S8S10.NativeKeyedBetaBodyCheck", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.check_iff"},
   {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.substituted_body"},
   {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.root_read"},
-  {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.compiled_correspondence"}
+  {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.compiled_correspondence"},
+  {"module": "S8S10.NativeKeyedObservedKeys", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.layer_agree"},
+  {"module": "S8S10.NativeKeyedObservedKeys", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.compatible_of_observed"},
+  {"module": "S8S10.NativeKeyedObservedKeys", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.compatible_push"},
+  {"module": "S8S10.NativeKeyedLexicalFootprint", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.ordinary_unobserved"},
+  {"module": "S8S10.NativeKeyedLexicalFootprint", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.compatible_of_ordinary"},
+  {"module": "S8S10.NativeKeyedLexicalFootprint", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.syntax_compatible"},
+  {"module": "S8S10.NativeKeyedLexicalFootprint", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.compiled_compatible"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.lexical_key"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.actual_use_push"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.use_stack_changed"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.actual_selected_leaf"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.actual_use_compatible"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.actual_use_reachable"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.copied_compatible"},
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.copied_boundary"}
 ]
