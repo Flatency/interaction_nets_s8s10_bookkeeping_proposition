@@ -1,3 +1,4 @@
+import S8S10.NativeRetainedFanDecodeCore
 import S8S10.NativeRetainedFanNamesCore
 import S8S10.LampingReadbackLevels
 
@@ -6,16 +7,6 @@ namespace S8S10.PortOrigin.NativeRetainedFanNames
 open LampingReadbackConstruction (ForkKey fork)
 open CompiledSiteNames (Name)
 open TotalProducerHistory (Tree)
-
-/-- At every reachable prefix the retained record of a resident fan decodes
-    to a key whose front bit is the real native residual request's front. -/
-theorem resident (closed : t.Closed) (pre : Schedule.Steps (RefStep o) k (refInit A t) r)
-    (live : (i,tag) ∈ r.net.nodes) (fan : SoleFanAncestry.Fan tag) :
-    ∃ tree name request, record r i tag = some tree ∧ fork tree = some (name,request.front) ∧
-      ResidualRequests.requestAt r i = some request ∧ key r i tag = some name := by
-  obtain ⟨tree,name,req,vertex,decoded,real,_⟩ := LampingReadbackConstruction.live_level closed pre live fan
-  have saved : record r i tag = some tree := by simpa [record,RefState.source_of_steps closed pre] using vertex
-  exact ⟨tree,name,req,saved,decoded,real,by simp only [key,saved,Option.bind_some,decoded,Option.map_some]⟩
 
 /-- A native-net representative of the exact retained keys supplied to
     canonical root-component discovery. The original wire list is reused. -/

@@ -18,4 +18,15 @@ def vertex (t : Term) (r : RefState) := TotalProducerHistory.extract (CompiledSi
 def key (t : Term) (r : RefState) (p n : Nat) : Option Key := do
   return (← vertex t r p .dupPos, ← vertex t r n .dupNeg)
 
+open Schedule (Steps)
+
+theorem resident (ct : t.Closed) (pre : Steps (RefStep o) k (refInit A t) r) :
+    (i,a) ∈ r.net.nodes ↔ ∃ tree, vertex t r i a = some tree := by
+  have seed : TotalProducerHistory.Total r.initialNet (CompiledSiteNames.seed (placement r) t) := by
+    intro id tag mem
+    exact CompiledSiteNames.seed_total (SourcePlacementRecovery.compile_recovered ct pre ▸ mem)
+  have fromStart : Steps (RefStep o) k ⟨r.initialNet,[]⟩ r := by
+    rw [RefState.initialNet_of_steps pre]; exact pre
+  exact TotalProducerHistory.resident_iff seed fromStart
+
 end S8S10.PortOrigin.CompleteMeetingKeys
