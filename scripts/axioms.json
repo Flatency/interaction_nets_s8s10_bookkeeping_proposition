@@ -11,5 +11,12 @@
   {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.after_fire"},
   {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed_slots"},
   {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed_wire"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed"}
+  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_subst"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_erase"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_mark"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_binding"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.requestCopy_branch"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows"},
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows_binding"}
 ]
