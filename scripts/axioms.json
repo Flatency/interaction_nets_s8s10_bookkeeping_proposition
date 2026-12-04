@@ -77,5 +77,17 @@
   {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.same_size_at_cursor"},
   {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.well_formed"},
   {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.stack_changes_shape"},
-  {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.readable_not_fresh"}
+  {"module": "S8S10.NativeKeyedReadCursorObstruction", "declaration": "S8S10.PortOrigin.NativeKeyedReadCursorObstruction.readable_not_fresh"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.compatible_read"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.lookup_delete"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.cut_owner"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.children_away"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.read_substitute"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.body_instantiate"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.firing_body_instantiate"},
+  {"module": "S8S10.NativeKeyedBetaBody", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.firing_occurrence"},
+  {"module": "S8S10.NativeKeyedBetaBodyCheck", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.check_iff"},
+  {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.substituted_body"},
+  {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.root_read"},
+  {"module": "S8S10.NativeKeyedBetaBodyRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.Regression.compiled_correspondence"}
 ]
