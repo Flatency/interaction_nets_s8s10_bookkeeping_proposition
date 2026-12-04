@@ -35,5 +35,9 @@
   {"module": "S8S10.NativeBetaBodySubstitutionWitness", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.Witness.root_read"},
   {"module": "S8S10.NativeOrdinaryAGEndpoint", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGEndpoint.reduces"},
   {"module": "S8S10.NativeOrdinaryAGEndpoint", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGEndpoint.quotient_eq"},
-  {"module": "S8S10.NativeOrdinaryAGInitial", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGInitial.compiled"}
+  {"module": "S8S10.NativeOrdinaryAGInitial", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGInitial.compiled"},
+  {"module": "S8S10.NativeOrdinaryAGStutter", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGStutter.observed_iff"},
+  {"module": "S8S10.NativeOrdinaryAGStutter", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGStutter.nfrc_rhs"},
+  {"module": "S8S10.NativeOrdinaryAGStutter", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGStutter.nfrc_observed_iff"},
+  {"module": "S8S10.NativeOrdinaryAGStutter", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGStutter.compiled_trace"}
 ]

@@ -37,6 +37,23 @@ python3 scripts/verify.py audit
 
 使用仓库固定 Lean 4.24.0；无 Elan 时加
 `--toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin`。
-默认入口、默认36项审计和 #16 的数学源码未改。交付包有本模块四定理的独立审计
-清单及传递公理白名单。指定模块通过不代表旧重入口兼容或全库构建通过；#16 原有
-旧重入口180秒超时的边界保持不变。
+默认库入口未改。编译基例加入后默认清单为 37 项；下面的保持性适配另加入四项。
+指定模块通过不代表兼容旧重入口或全库构建通过。
+
+## 同一 AG 图上的控制轨迹保持性
+
+`NativeOrdinaryAGStutter.observed_iff` 将现有 demand skeleton 定理用于任意有限
+`shapePreserving` 轨迹：成功的原生普通根读回前后相同，其逐地址观察留在同一张
+实际 AG 图上，不走额外 AG 步。该原生条件由实际 `RefFire` 帧上的组合子标签判定。
+`nfrc_observed_iff` 给出真实 NFRC⁺×NFRC⁻ 消去这个单步实例，并单独核对实际规则的
+空节点、一根接线的 RHS，而不是另造控制语义。
+
+`compiled_trace` 把保持性接到任意闭项和任意 APP/LAPP 标记的编译起点。从
+任意符合该标签条件的有限原生轨迹直接得到终点读数、AG 零步轨迹和全部有效地址
+的 AG 观察。它不以终点读回为前提。其范围不包含改变语法骨架的 β 或一般复制，
+也没有建立普通根不可读时的部分地址、物理游标或分支栈对应。
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeOrdinaryAGStutter
+python3 scripts/verify.py audit
+```
