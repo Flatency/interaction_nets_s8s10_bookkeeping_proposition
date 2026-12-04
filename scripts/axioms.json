@@ -133,5 +133,15 @@
   {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.zero_read"},
   {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.two_read"},
   {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.copied_develops"},
-  {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.copied_ordinary_unreadable"}
+  {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.copied_ordinary_unreadable"},
+  {"module": "S8S10.NativeKeyedUseSurvival", "declaration": "S8S10.PortOrigin.NativeKeyedUseSurvival.binder_use_away"},
+  {"module": "S8S10.NativeKeyedUseSurvival", "declaration": "S8S10.PortOrigin.NativeKeyedUseSurvival.cut_wire"},
+  {"module": "S8S10.NativeKeyedUseSurvival", "declaration": "S8S10.PortOrigin.NativeKeyedUseSurvival.body_notCut"},
+  {"module": "S8S10.NativeKeyedUseSurvival", "declaration": "S8S10.PortOrigin.NativeKeyedUseSurvival.core_supported"},
+  {"module": "S8S10.NativeKeyedUseSurvival", "declaration": "S8S10.PortOrigin.NativeKeyedUseSurvival.firing_body"},
+  {"module": "S8S10.NativeKeyedUseFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedUseFrontier.infer_bodies"},
+  {"module": "S8S10.NativeKeyedUseFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedUseFrontier.root_develop"},
+  {"module": "S8S10.NativeKeyedUseSurvivalRegression", "declaration": "S8S10.PortOrigin.NativeKeyedUseFrontier.Regression.second_develops"},
+  {"module": "S8S10.NativeKeyedUseSurvivalRegression", "declaration": "S8S10.PortOrigin.NativeKeyedUseFrontier.Regression.copied_develops"},
+  {"module": "S8S10.NativeAnnLastWitness", "declaration": "S8S10.PortOrigin.NativeAnnLastWitness.unreadable_root"}
 ]
