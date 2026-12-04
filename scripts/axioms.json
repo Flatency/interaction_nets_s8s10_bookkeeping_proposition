@@ -61,5 +61,8 @@
   {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.layer_exact"},
   {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_root_equiv"},
   {"module": "S8S10.NativeRetainedFanKeyStability", "declaration": "S8S10.PortOrigin.NativeRetainedFanNames.labelKey_survives"},
-  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_actual_root_equiv"}
+  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_actual_root_equiv"},
+  {"module": "S8S10.NativeLamCopyKeys", "declaration": "S8S10.PortOrigin.NativeLamCopyKeys.front_keys_of_steps"},
+  {"module": "S8S10.NativeLamCopyLocalRead", "declaration": "S8S10.PortOrigin.NativeLamCopyLocalRead.body_enter"},
+  {"module": "S8S10.NativeLamCopyLocalRead", "declaration": "S8S10.PortOrigin.NativeLamCopyLocalRead.binder_compare"}
 ]
