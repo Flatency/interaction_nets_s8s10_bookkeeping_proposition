@@ -177,5 +177,15 @@
   {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.skip_end_away"},
   {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.nested_two"},
   {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.firing_nested_two"},
-  {"module": "S8S10.NativeKeyedNestedBetaRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.Regression.derived_two"}
+  {"module": "S8S10.NativeKeyedNestedBetaRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.Regression.derived_two"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.trace"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.descendant_ordinary"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled_local"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.observed_prefix"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled_unobserved"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled_compatible"},
+  {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled_body_heads"},
+  {"module": "S8S10.NativeKeyedHistorySupportRegression", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.Regression.after_existing_histories"},
+  {"module": "S8S10.NativeKeyedHistorySupportRegression", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.Regression.existing_unobserved"}
 ]
