@@ -88,7 +88,7 @@ python3 scripts/verify.py modules S8S10.NativeKeyedSkeletonTransport S8S10.Nativ
 python3 scripts/verify.py audit --manifest scripts/axioms-keyed-admin.json --toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin --timeout 120
 ```
 
-This scoped audit checks 26 declarations; it does not replace the default
+This scoped audit checks 35 declarations; it does not replace the default
 audit or a full-library build.
 
 ## From a keyed trace to an ordinary endpoint
@@ -110,3 +110,24 @@ premise. The only added end observation is the original ordinary
 No whole-net halt, general copying, or public-report admission theorem is
 claimed. Recheck using the same toolchain with modules
 `S8S10.NativeKeyedOrdinaryRead` and `S8S10.NativeKeyedAdminEndpoint`.
+
+## Direct identity beta
+
+`NativeKeyedIdentity.fire_develop` handles the actual direct binder-to-body
+wire in any well-formed residual. It uses retained actual producer keys on
+every retained layer and the installed identity seam at the selected APP.
+The source redex's body must read as variable 0, since its binder is the
+newest lexical frame and the keyed read succeeded. The selected argument
+is developed recursively, including any finite keyed reentry. The physical
+operation contributes exactly the count of these visited source redexes
+(zero, one, or multiple); the target is read at the original fuel. There is
+no ordinary-read premise or BodyReady assumption for this direct case.
+
+`NativeKeyedIdentityTrace.compiled_conversion` adds direct β to the
+supported endpoint-conversion class while retaining BodyReady for non-direct
+β. In a real compiled regression the inner β and LAM-copy of a closed
+argument leave the ordinary reader stuck at a positive fan. The untouched
+outer identity β fires there; its newly derived keyed read succeeds even
+though ordinary reading remains impossible at all fuels. The fixed oracle
+is not a public source-report proof. Modules: `NativeKeyedIdentity`,
+`NativeKeyedIdentityTrace`, `NativeKeyedIdentityRegression`.

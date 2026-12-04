@@ -102,5 +102,41 @@
   {
     "module": "S8S10.NativeKeyedAdminEndpoint",
     "declaration": "S8S10.PortOrigin.NativeKeyedAdminEndpoint.compiled_conversion"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentity",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentity.count"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentity",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentity.fire_develop"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentityTrace.forget"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentityTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentityTrace.compiled_conversion"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentity.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentity.Regression.before_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentity.Regression.after_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedIdentityRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedIdentity.Regression.one_development"
   }
 ]
