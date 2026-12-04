@@ -90,3 +90,29 @@ and now obtains its actual post-COMM read via this path theorem.
 ```sh
 python3 scripts/verify.py modules S8S10.NativeCommCopiedPath --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
 ```
+
+## Scoped consumption inside the root domain
+
+`NativeCommScopedRoot.root_equiv` permits a consumer of an excluded key
+when a surviving same-key negative fan pushes a fresh bit and is connected
+principal-to-principal to the positive consumer. The consumer pops that
+fresh bit, not a relocated older bit. The two reader executions recover
+their own incoming stacks and agree outside the three ignored keys.
+The proof composes these local moves with the real COMM feedback proof
+and finite-tree alignment; it does not bound the number of scopes.
+
+The old `ClosedDomain` embeds into this `ScopedDomain`. The actual-key theorem
+derives the installed key interface from the surviving producer records;
+this does not establish that the public pairing reports always select
+such a COMM. A separate seven-node, well-formed **explicit-key** fixture
+performs a real COMM. Every proposed old-style exclusion domain containing
+the root fails, while the new scoped theorem applies and both roots
+read as `λx.x` at fuel 7. The fixture does not claim compiler reachability
+or agreement of its explicit annotations with the public producer keys.
+
+Nonadjacent and interleaved consumers, and any consumer that reaches an
+older redistributed bit, still require a stronger source/path invariant.
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeCommScopedRoot S8S10.NativeCommScopedWitness --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
+```
