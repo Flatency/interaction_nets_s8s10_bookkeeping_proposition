@@ -88,5 +88,25 @@ python3 scripts/verify.py modules S8S10.NativeKeyedSkeletonTransport S8S10.Nativ
 python3 scripts/verify.py audit --manifest scripts/axioms-keyed-admin.json --toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin --timeout 120
 ```
 
-This scoped audit checks 17 declarations; it does not replace the default
+This scoped audit checks 26 declarations; it does not replace the default
 audit or a full-library build.
+
+## From a keyed trace to an ordinary endpoint
+
+`NativeKeyedOrdinaryRead.of_ordinary` embeds any successful ordinary read
+with an initially empty environment into the keyed reader at the original
+fuel, for every key function and incoming context. The corresponding result
+for demand-transparent reading also holds. Repeated lambda ancestry is not
+an assumption: a repeated body cursor would have a fixed finite syntax size,
+but would simultaneously be a proper descendant of itself. This argument
+does not apply to arbitrary keyed cursor reentry after a change of stack.
+
+`NativeKeyedAdminEndpoint.compiled_conversion` derives the source-to-output
+beta quotient equality for the existing supported traces. The keyed start
+is derived from compilation and the final ordinary term is identified by
+uniqueness of finite keyed decoding. No intermediate ordinary read is a
+premise. The only added end observation is the original ordinary
+`ReadsRoot`; this does not treat a demand-transparent read as ordinary.
+No whole-net halt, general copying, or public-report admission theorem is
+claimed. Recheck using the same toolchain with modules
+`S8S10.NativeKeyedOrdinaryRead` and `S8S10.NativeKeyedAdminEndpoint`.
