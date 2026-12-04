@@ -117,5 +117,21 @@
   {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.two_read"},
   {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.reachable"},
   {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.copied_count"},
-  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.copied_develops"}
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.copied_develops"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.exterior_head"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.check_iff"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.bodies_of_zero"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.infer_exterior"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.assemble"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.infer_frontier"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.forget_exterior"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.root_exterior"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.root_infer"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.root_frontier_iff"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.root_develop"},
+  {"module": "S8S10.NativeKeyedFrontierInference", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.zero_preserves"},
+  {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.zero_read"},
+  {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.two_read"},
+  {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.copied_develops"},
+  {"module": "S8S10.NativeKeyedFrontierInferenceRegression", "declaration": "S8S10.PortOrigin.NativeKeyedFrontierInference.Regression.copied_ordinary_unreadable"}
 ]
