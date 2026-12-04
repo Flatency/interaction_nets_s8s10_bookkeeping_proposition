@@ -1,3 +1,4 @@
+import S8S10.OpenSourceTableCertificates
 import S8S10.OpenCopyCoordinates
 import S8S10.OnePrincipalCorrespondence
 import S8S10.FrontCopySourceChoices
@@ -89,7 +90,8 @@ private theorem canonical_named : (key canonical 18 23).isSome = true := by deci
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private theorem first_producers :
-    First.check (fun r p n => key r p n == key canonical 18 23) 11 Trace.openStart = true := by decide +kernel
+    First.check (fun r p n => key r p n == key canonical 18 23) 11 Trace.openStart = true :=
+  Certificate.first_producers
 
 theorem first_read (pre : Steps (RefStep o) k Trace.openStart r) (first : Trace.NoEarlierFan r)
     (live : HistoryOracle.LiveFan r p n) (seen : Exposes xs) : Read Source.openSource r p n xs (table xs r p n) := by
