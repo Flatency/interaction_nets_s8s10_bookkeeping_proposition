@@ -35,21 +35,40 @@ Foundation 不通过导入新的轻量 Core 来宣称旧聚合入口已通过。
 在一个**已经提交且包含本入口**的检出中执行以下命令。新克隆不复制原检出的 `.lake`，
 因此不能意外借用旧项目/依赖产物；已安装的标准 Lean 工具链不属于需要清空的项目缓存。
 
-```sh
-git clone --no-local . ../s8s10-foundation-cold
-cd ../s8s10-foundation-cold
-test ! -e .lake
-elan run leanprover/lean4:v4.24.0 lean --version
-python3 scripts/verify.py modules S8S10.Foundation --timeout 300
+以下两种方式二选一。每个完整命令块使用子 shell 的 `set -e`：克隆、切换目录、
+无缓存检查或后续命令失败，都会立即停止该流程，不会继续在旧检出中构建。
+若目标目录已存在且非空，请改用一个新的目标目录，并同步修改 `clone` 与 `cd` 的路径。
 
-# 原仓库默认清单，不用替代清单、不改变审计范围。
-python3 scripts/verify.py audit --timeout 300
+使用 Elan：
+
+```sh
+(
+  set -e
+  git clone --no-local . ../s8s10-foundation-cold
+  cd ../s8s10-foundation-cold
+  test ! -e .lake
+  elan run leanprover/lean4:v4.24.0 lean --version
+  python3 scripts/verify.py modules S8S10.Foundation --timeout 300
+
+  # 原仓库默认清单，不用替代清单、不改变审计范围。
+  python3 scripts/verify.py audit --timeout 300
+)
 ```
 
-若未使用 Elan，给两条 Python 命令分别追加：
+不使用 Elan：将 `toolchain_bin` 改为已安装的 Lean 4.24.0 发布版 `bin` 绝对路径。
+版本检查直接运行同一目录中的 `lean`，两个验证命令也显式使用该工具链。
 
 ```sh
---toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin
+(
+  set -e
+  toolchain_bin=/absolute/path/to/lean-4.24.0-linux/bin
+  git clone --no-local . ../s8s10-foundation-cold
+  cd ../s8s10-foundation-cold
+  test ! -e .lake
+  "$toolchain_bin/lean" --version
+  python3 scripts/verify.py modules S8S10.Foundation --timeout 300 --toolchain-bin "$toolchain_bin"
+  python3 scripts/verify.py audit --timeout 300 --toolchain-bin "$toolchain_bin"
+)
 ```
 
 脚本核对 `lean-toolchain`，实际模块构建使用 `lake --wfail build`，在
