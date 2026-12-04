@@ -17,15 +17,6 @@ theorem key_iff : key t r p n = some k ↔ vertex t r p .dupPos = some k.1 ∧ v
   rcases k with ⟨u,v⟩
   cases a : vertex t r p .dupPos <;> cases b : vertex t r n .dupNeg <;> simp [key,a,b]
 
-theorem resident (ct : t.Closed) (pre : Steps (RefStep o) k (refInit A t) r) :
-    (i,a) ∈ r.net.nodes ↔ ∃ tree, vertex t r i a = some tree := by
-  have seed : TotalProducerHistory.Total r.initialNet (CompiledSiteNames.seed (placement r) t) := by
-    intro id tag mem
-    exact CompiledSiteNames.seed_total (SourcePlacementRecovery.compile_recovered ct pre ▸ mem)
-  have fromStart : Steps (RefStep o) k ⟨r.initialNet,[]⟩ r := by
-    rw [RefState.initialNet_of_steps pre]; exact pre
-  exact TotalProducerHistory.resident_iff seed fromStart
-
 theorem total (ct : t.Closed) (pre : Steps (RefStep o) k (refInit A t) r) (live : LiveFan r p n) :
     ∃ id, key t r p n = some id := by
   obtain ⟨a,ha⟩ := (resident ct pre).mp live.2.1
