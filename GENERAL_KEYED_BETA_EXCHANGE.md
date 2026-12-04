@@ -1,6 +1,6 @@
 # Arbitrary APP-beta corridors through early ANN
 
-This update follows the genuine merge `c87adc8eba9e4a3f9edd03e2fd2a8d8b606a39c5` (tree `f7d76075e233afd6024df11bdcdb88806378d2db`). Its first parent is remote #19 head `4dfe657abcf5805e2d8be9c0d4a7c80b2522b6bd`; its second parent is merged main #14 `703b0b2f2c98e4186175f0b069726f36c2373797`. The actual #14 readable-beta modules are inherited through that merge, not copied into this update as substitute dependencies. The three new Lean adapters/witnesses preserve their previously checked blobs from `74e11360b05c2fb49dcaf17ac91d35bb4ad39894`. #15's head is unchanged.
+This update follows the genuine merge `1cbf8405790f1df3872ff5f5b986f15be0d82b30` (tree `f7d76075e233afd6024df11bdcdb88806378d2db`). Its first parent is remote #19 head `4dfe657abcf5805e2d8be9c0d4a7c80b2522b6bd`; its second parent is merged main #14 `703b0b2f2c98e4186175f0b069726f36c2373797`. The actual #14 readable-beta modules are inherited through that merge, not copied into this update as substitute dependencies. The three new Lean adapters/witnesses preserve their previously checked blobs from `74e11360b05c2fb49dcaf17ac91d35bb4ad39894`. #15's head is unchanged.
 
 `NativeReadableBetaAdapter.Law` is the strong ordinary-reader interface: any well-formed real APP `RefFire`, with any pairing oracle and a successful old ordinary root read, produces a term, a logical count, `Steps Term.Beta count`, and a new ordinary root read. `complete` proves the law by exhaustive cases on the old binder/body wire: the existing `identity_at` handles the direct case; #14's actual `fire` handles its complement. Neither case receives the desired term or target reading.
 
@@ -23,12 +23,11 @@ The existing real two-beta ANN-last trajectory is exercised by `NativeAnnGeneral
 
 ## Scope and checking
 
-Only APP beta runs with a coinitial, source-resolved waiting ANN and an ordinary-readable early endpoint are covered. LAM-copy, COMM, non-coinitial ANN, and a still-unreadable early endpoint remain outside this slice. Lineage reports are not the general CompleteKeyReference public-report contract or a four-port/control-path simulation. Relating the initial keyed term to a compiled source across other native rules remains a separate obligation. Original `covered` and the default entry are unchanged; the audit retains all 68 merged entries and adds only `NativeAnnGeneralBetaExchange.keyed_trace` and `NativeAnnGeneralBetaWitness.inferred` (70 total); no whole-obligation-② or full-library claim is made. The old heavy component entry remains unverified.
+Only APP beta runs with a coinitial, source-resolved waiting ANN and an ordinary-readable early endpoint are covered. LAM-copy, COMM, non-coinitial ANN, and a still-unreadable early endpoint remain outside this slice. Lineage reports are not the general CompleteKeyReference public-report contract or a four-port/control-path simulation. Relating the initial keyed term to a compiled source across other native rules remains a separate obligation. Original `covered` and the default entry are unchanged; the corridor patch adds `NativeAnnGeneralBetaExchange.keyed_trace` and `NativeAnnGeneralBetaWitness.inferred` to the default audit; no whole-obligation-② or full-library claim is made. The old heavy component entry remains unverified.
 
-This merged candidate reuses the existing incremental cache. It does not copy/delete caches, clone worktrees, or rebuild the heavy component entry. Fixed Lean 4.24.0 commands:
+To verify with the pinned Lean 4.24.0 toolchain:
 
 ```sh
 python3 scripts/verify.py modules S8S10.NativeAnnGeneralBetaWitness --toolchain-bin /path/to/lean-4.24.0-linux/bin --timeout 120
 python3 scripts/verify.py audit --toolchain-bin /path/to/lean-4.24.0-linux/bin --timeout 120
-PATH=/path/to/lean-4.24.0-linux/bin:$PATH lake env lean -DwarningAsError=true /tmp/general-keyed-beta-merge/Whitelist.lean
 ```
