@@ -1,69 +1,15 @@
+import S8S10.SocketCausalityCore
 import S8S10.CopiedSubtreeWires
 import S8S10.CompilerForkPredecessor
 
 namespace S8S10.PortOrigin.SocketCausality
 
+open SocketCausality (source fork leaf rhs)
 open Source (Addr)
 open PropagatedSocket (Socket)
 open GroupedRequestMachine (Record absoluteUses)
 open GroupedRequestOrigins (route)
 
-/-- Original syntax occurrences and binder-tree splits are named by
-    addresses in the source term. The divider is the first right use. -/
-inductive Object where
-  | application (address : Addr)
-  | lambda (address : Addr)
-  | fork (owner divider : Addr)
-  deriving Repr, DecidableEq
-
-/-- Original syntax and fork splits have lexical names. Each subsequent
-    vertex names an actual earlier interaction and its native output slot.
-    The two parent positions are ordered by polarity. -/
-inductive Tree where
-  | input (source : Object)
-  | output (action : Action) (slot : Nat) (positive negative : Tree)
-  deriving Repr, DecidableEq
-
-private def source (g : Net Tag) := Readback.graphInput? (graphOf g)
-private def fork (g : Net Tag) (id : Nat) :=
-  (source g).bind fun t => Compiler.CompiledForks.rootLookup (SourcePlacementRecovery.fromGraph g) t id
-
-private def leaf (g : Net Tag) (id : Nat) (tag : Tag) : Option Object := do
-  let t ← source g
-  let loc := syntaxLocations g [] (.port 0 0) t
-  match tag with
-  | .lam => (loc.lookup (.lambda id)).map Object.lambda
-  | .app | .lapp => (loc.lookup (.application id)).map Object.application
-  | .dupNeg => do
-    let d ← fork g id
-    return .fork d.owner (← (absoluteUses d true).head?)
-  | _ => none
-
-def resolve (g : Net Tag) (name : Object) :=
-  g.nodes.find? fun (id,tag) => leaf g id tag == some name
-
-private def rhs (a : Action) := nativeRhs (a.pairing.getD false) a.positive a.negative
-
-/-- A round trip at the compiled leaves makes a successful name sufficient
-    to recover its actual seed on this input. No allocated handle occurs
-    in the resulting tree. -/
-def extract (g : Net Tag) : List Frame → Nat → Tag → Option Tree
-  | [],id,tag => do
-    let name ← leaf g id tag
-    guard (resolve g name == some (id,tag))
-    return .input name
-  | f :: fs,id,tag =>
-    if id < f.before.nextId then do
-      guard (id != f.positiveId && id != f.negativeId)
-      extract g fs id tag
-    else do
-      let slot := id - f.before.nextId
-      let patch ← rhs f.action
-      guard (patch.nodes.lookup slot == some tag)
-      return .output f.action slot (← extract g fs f.positiveId f.action.positive)
-        (← extract g fs f.negativeId f.action.negative)
-
-def atNode (r : RefState) := extract r.initialNet r.past
 
 variable {id : Nat}
 
