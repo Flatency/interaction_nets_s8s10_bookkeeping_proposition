@@ -34,5 +34,6 @@
   {"module": "S8S10.NativeBetaBodySubstitution", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.read_substitute"},
   {"module": "S8S10.NativeBetaBodySubstitutionWitness", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.Witness.root_read"},
   {"module": "S8S10.NativeOrdinaryAGEndpoint", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGEndpoint.reduces"},
-  {"module": "S8S10.NativeOrdinaryAGEndpoint", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGEndpoint.quotient_eq"}
+  {"module": "S8S10.NativeOrdinaryAGEndpoint", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGEndpoint.quotient_eq"},
+  {"module": "S8S10.NativeOrdinaryAGInitial", "declaration": "S8S10.PortOrigin.NativeOrdinaryAGInitial.compiled"}
 ]
