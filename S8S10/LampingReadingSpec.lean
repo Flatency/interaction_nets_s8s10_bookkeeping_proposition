@@ -1,3 +1,4 @@
+import S8S10.LampingReadingSpecCore
 import S8S10.LampingContactReadings
 
 namespace S8S10.PortOrigin.LampingReadingSpec
@@ -156,17 +157,6 @@ theorem respects_select (feasible : Feasible) (prefer : Oracle) : Respects (sele
       exact .cons permitted (after (prior.snoc ⟨_,edge⟩) (legal.snoc ⟨_,permitted⟩))
   obtain ⟨fs,tr,rfl⟩ := pre.labels
   exact select_allowed (RefState.source_of_steps ct pre) (feasible ct (aux .nil .nil tr).steps live)
-
-theorem switch_at (edge : RefFire o r f s)
-    (answers : ∀ d, f.action.pairing = some d → other r f.positiveId f.negativeId = d) : RefFire other r f s := by
-  cases edge with
-  | @fire i j a b rhs active patch =>
-    by_cases fan : a = .dupPos ∧ b = .dupNeg
-    · obtain ⟨rfl,rfl⟩ := fan
-      have eq := answers _ rfl
-      change other _ i j = o _ i j at eq
-      simpa only [frameOf,eq] using (RefFire.fire (oracle := other) active (eq ▸ patch))
-    · exact FixedReference.switch_nonfan (.fire active patch) (by simp [frameOf,actionOf,fan]) other
 
 /-- Witness for realizing a specified finite trace. History length advances
     once per structural interaction. No physical node numbers enter the
