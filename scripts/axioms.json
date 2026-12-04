@@ -1,118 +1,694 @@
 [
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.segment"},
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.silentBound"},
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.noInfiniteSilent"},
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.prefix"},
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.referencePrefix"},
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.costBound"},
-  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.linearAmortized"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.slots"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.internal_wire"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.after_fire"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed_slots"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed_wire"},
-  {"module": "S8S10.CommInstalledPorts", "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_subst"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_erase"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_mark"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_binding"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.requestCopy_branch"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows_binding"},
-  {"module": "S8S10.NativeResidualBetaNonDirect", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.diagonal_contract"},
-  {"module": "S8S10.NativeResidualBetaNonDirectWitness", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.two_physical_betas"},
-  {"module": "S8S10.NativeResidualBetaNonDirectWitness", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.root_correspondence"},
-  {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.commonUse_sound"},
-  {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.repeated_before_choice"},
-  {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.contact_common_owner"},
-  {"module": "S8S10.NativeBetaEnvironmentRename", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.read_rename"},
-  {"module": "S8S10.NativeBetaEnvironmentRename", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.transfer_rename"},
-  {"module": "S8S10.NativeBetaEnvironmentWitness", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.Witness.root_read"},
-  {"module": "S8S10.NativeBetaBinderDelete", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.read_delete_checked"},
-  {"module": "S8S10.NativeBetaBinderDelete", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.retained_delete"},
-  {"module": "S8S10.NativeBetaBinderDeleteExamples", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.Examples.compiled_branches"},
-  {"module": "S8S10.NativeBetaBodySubstitution", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.read_substitute"},
-  {"module": "S8S10.NativeBetaBodySubstitutionWitness", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.Witness.root_read"},
-  {"module": "S8S10.NativeAnnCorridor", "declaration": "S8S10.PortOrigin.NativeAnnCorridor.raw_cross_two"},
-  {"module": "S8S10.NativeAnnCorridor", "declaration": "S8S10.PortOrigin.NativeAnnCorridor.CrossedWitness.reads"},
-  {"module": "S8S10.NativeAnnSplice", "declaration": "S8S10.PortOrigin.NativeAnnSplice.direct"},
-  {"module": "S8S10.NativeAnnSplice", "declaration": "S8S10.PortOrigin.NativeAnnSplice.crossed"},
-  {"module": "S8S10.NativeAnnSplice", "declaration": "S8S10.PortOrigin.NativeAnnSplice.installed_move"},
-  {"module": "S8S10.NativeAnnLastWitness", "declaration": "S8S10.PortOrigin.NativeAnnLastWitness.unreadable_root"},
-  {"module": "S8S10.NativeAnnLastKeyed", "declaration": "S8S10.PortOrigin.NativeAnnLastKeyed.projects"},
-  {"module": "S8S10.NativeReadCorridorTransfer", "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.forward"},
-  {"module": "S8S10.NativeReadCorridorTransfer", "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.backward"},
-  {"module": "S8S10.NativeAnnLastTransfer", "declaration": "S8S10.PortOrigin.NativeAnnLastTransfer.root_equiv"},
-  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.keys"},
-  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.checkpoints"},
-  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.initial_read"},
-  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.source_reduces"},
-  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.checkpoint_conversion"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_development"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.retained_requests"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.classical_cells"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.lexical_diagonal"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_selected"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_choice_exclusive"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_replay"},
-  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_justified"},
-  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.ann_root_equiv"},
-  {"module": "S8S10.NativeAnnEntryGeometry", "declaration": "S8S10.PortOrigin.NativeAnnEntryGeometry.open_route"},
-  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.layer_exact"},
-  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_root_equiv"},
-  {"module": "S8S10.NativeRetainedFanKeyStability", "declaration": "S8S10.PortOrigin.NativeRetainedFanNames.labelKey_survives"},
-  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_actual_root_equiv"},
-  {"module": "S8S10.NativeLamCopyKeys", "declaration": "S8S10.PortOrigin.NativeLamCopyKeys.front_keys_of_steps"},
-  {"module": "S8S10.NativeLamCopyLocalRead", "declaration": "S8S10.PortOrigin.NativeLamCopyLocalRead.body_enter"},
-  {"module": "S8S10.NativeLamCopyLocalRead", "declaration": "S8S10.PortOrigin.NativeLamCopyLocalRead.binder_compare"},
-  {"module": "S8S10.NativeRelationalRead", "declaration": "S8S10.PortOrigin.NativeRelationalRead.iff_readable"},
-  {"module": "S8S10.NativeLamIdentityRead", "declaration": "S8S10.PortOrigin.NativeLamIdentityRead.iff_readable"},
-  {"module": "S8S10.NativeLamIdentityRead", "declaration": "S8S10.PortOrigin.NativeLamIdentityRead.old_success_shape"},
-  {"module": "S8S10.NativeLamChainRead", "declaration": "S8S10.PortOrigin.NativeLamChainRead.BodyChain.old_read"},
-  {"module": "S8S10.NativeLamChainRead", "declaration": "S8S10.PortOrigin.NativeLamChainRead.chain_layer"},
-  {"module": "S8S10.NativeLamChainRead", "declaration": "S8S10.PortOrigin.NativeLamChainRead.alignment"},
-  {"module": "S8S10.NativeLamChainRead", "declaration": "S8S10.PortOrigin.NativeLamChainRead.iff_readable"},
-  {"module": "S8S10.NativeLamChainWitness", "declaration": "S8S10.PortOrigin.NativeLamChainWitness.new_chain"},
-  {"module": "S8S10.NativeLamChainWitness", "declaration": "S8S10.PortOrigin.NativeLamChainWitness.branch_equiv"},
-  {"module": "S8S10.NativeLamChainWitness", "declaration": "S8S10.PortOrigin.NativeLamChainWitness.reads_at_exact_fuels"},
-  {"module": "S8S10.NativeLamChainWitness", "declaration": "S8S10.PortOrigin.NativeLamChainWitness.restored_read"},
-  {"module": "S8S10.NativeLamBodyTreeEnvironment", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeEnvironment.positions_replace_other"},
-  {"module": "S8S10.NativeLamBodyTreePorts", "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.app_child_routes"},
-  {"module": "S8S10.NativeLamBodyTreePorts", "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.lapp_child_routes"},
-  {"module": "S8S10.NativeLamBodyTreePorts", "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.retained_app_layers"},
-  {"module": "S8S10.NativeLamBodyTreePorts", "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.retained_lapp_layers"},
-  {"module": "S8S10.NativeLamBodyTreePorts", "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.retained_binder_layers"},
-  {"module": "S8S10.NativeLamBodyTreeRead", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.BodyTree.of_chain"},
-  {"module": "S8S10.NativeLamBodyTreeRead", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.tree_layer"},
-  {"module": "S8S10.NativeLamBodyTreeRead", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.alignment"},
-  {"module": "S8S10.NativeLamBodyTreeRead", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.iff_readable"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.closed"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.fire0"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.fire1"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.pre"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.copy_action"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.copy_base"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.old_body_wires"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.retained_nodes"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.entry"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.exterior"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.new_body_wires"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.body_tree"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.reads_at_exact_fuels"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.branch_equiv"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.restored_read"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.keys_are_present"},
-  {"module": "S8S10.NativeLamFanStack", "declaration": "S8S10.PortOrigin.NativeLamFanStack.marker_consumed"},
-  {"module": "S8S10.NativeLamFanStack", "declaration": "S8S10.PortOrigin.NativeLamFanStack.empty_vs_marker"},
-  {"module": "S8S10.NativeLamFanBodyPorts", "declaration": "S8S10.PortOrigin.NativeLamFanBodyPorts.retained_action_layers"},
-  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.Body.of_tree"},
-  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.Body.same_key_pair"},
-  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.body_layer"},
-  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.alignment"},
-  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.iff_readable"},
-  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.body_certificate"},
-  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.branch_equiv"},
-  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.reads_at_exact_fuels"},
-  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.restored_read"},
-  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.wrong_request_head"}
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.segment"
+  },
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.silentBound"
+  },
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.noInfiniteSilent"
+  },
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.prefix"
+  },
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.referencePrefix"
+  },
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.costBound"
+  },
+  {
+    "module": "S8S10.PrefixCostCertificate",
+    "declaration": "S8S10.PrefixCost.Certificate.linearAmortized"
+  },
+  {
+    "module": "S8S10.CommInstalledPorts",
+    "declaration": "S8S10.PortOrigin.CommInstalledPorts.slots"
+  },
+  {
+    "module": "S8S10.CommInstalledPorts",
+    "declaration": "S8S10.PortOrigin.CommInstalledPorts.internal_wire"
+  },
+  {
+    "module": "S8S10.CommInstalledPorts",
+    "declaration": "S8S10.PortOrigin.CommInstalledPorts.after_fire"
+  },
+  {
+    "module": "S8S10.CommInstalledPorts",
+    "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed_slots"
+  },
+  {
+    "module": "S8S10.CommInstalledPorts",
+    "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed_wire"
+  },
+  {
+    "module": "S8S10.CommInstalledPorts",
+    "declaration": "S8S10.PortOrigin.CommInstalledPorts.installed"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_subst"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_erase"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_mark"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_binding"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.requestCopy_branch"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows"
+  },
+  {
+    "module": "S8S10.CommCopiedBinding",
+    "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows_binding"
+  },
+  {
+    "module": "S8S10.NativeResidualBetaNonDirect",
+    "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.diagonal_contract"
+  },
+  {
+    "module": "S8S10.NativeResidualBetaNonDirectWitness",
+    "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.two_physical_betas"
+  },
+  {
+    "module": "S8S10.NativeResidualBetaNonDirectWitness",
+    "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.root_correspondence"
+  },
+  {
+    "module": "S8S10.NativeRequestSourceBinding",
+    "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.commonUse_sound"
+  },
+  {
+    "module": "S8S10.NativeRequestSourceBinding",
+    "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.repeated_before_choice"
+  },
+  {
+    "module": "S8S10.NativeRequestSourceBinding",
+    "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.contact_common_owner"
+  },
+  {
+    "module": "S8S10.NativeBetaEnvironmentRename",
+    "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.read_rename"
+  },
+  {
+    "module": "S8S10.NativeBetaEnvironmentRename",
+    "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.transfer_rename"
+  },
+  {
+    "module": "S8S10.NativeBetaEnvironmentWitness",
+    "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.Witness.root_read"
+  },
+  {
+    "module": "S8S10.NativeBetaBinderDelete",
+    "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.read_delete_checked"
+  },
+  {
+    "module": "S8S10.NativeBetaBinderDelete",
+    "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.retained_delete"
+  },
+  {
+    "module": "S8S10.NativeBetaBinderDeleteExamples",
+    "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.Examples.compiled_branches"
+  },
+  {
+    "module": "S8S10.NativeBetaBodySubstitution",
+    "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.read_substitute"
+  },
+  {
+    "module": "S8S10.NativeBetaBodySubstitutionWitness",
+    "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.Witness.root_read"
+  },
+  {
+    "module": "S8S10.NativeAnnCorridor",
+    "declaration": "S8S10.PortOrigin.NativeAnnCorridor.raw_cross_two"
+  },
+  {
+    "module": "S8S10.NativeAnnCorridor",
+    "declaration": "S8S10.PortOrigin.NativeAnnCorridor.CrossedWitness.reads"
+  },
+  {
+    "module": "S8S10.NativeAnnSplice",
+    "declaration": "S8S10.PortOrigin.NativeAnnSplice.direct"
+  },
+  {
+    "module": "S8S10.NativeAnnSplice",
+    "declaration": "S8S10.PortOrigin.NativeAnnSplice.crossed"
+  },
+  {
+    "module": "S8S10.NativeAnnSplice",
+    "declaration": "S8S10.PortOrigin.NativeAnnSplice.installed_move"
+  },
+  {
+    "module": "S8S10.NativeAnnLastWitness",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastWitness.unreadable_root"
+  },
+  {
+    "module": "S8S10.NativeAnnLastKeyed",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastKeyed.projects"
+  },
+  {
+    "module": "S8S10.NativeReadCorridorTransfer",
+    "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.forward"
+  },
+  {
+    "module": "S8S10.NativeReadCorridorTransfer",
+    "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.backward"
+  },
+  {
+    "module": "S8S10.NativeAnnLastTransfer",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastTransfer.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeAnnLastRetained",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.keys"
+  },
+  {
+    "module": "S8S10.NativeAnnLastRetained",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.checkpoints"
+  },
+  {
+    "module": "S8S10.NativeAnnLastRetained",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.initial_read"
+  },
+  {
+    "module": "S8S10.NativeAnnLastRetained",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.source_reduces"
+  },
+  {
+    "module": "S8S10.NativeAnnLastRetained",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.checkpoint_conversion"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_development"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.retained_requests"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.classical_cells"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.lexical_diagonal"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_selected"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_choice_exclusive"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_replay"
+  },
+  {
+    "module": "S8S10.NativeAnnLastSource",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_justified"
+  },
+  {
+    "module": "S8S10.NativeAnnLastRetained",
+    "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.ann_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeAnnEntryGeometry",
+    "declaration": "S8S10.PortOrigin.NativeAnnEntryGeometry.open_route"
+  },
+  {
+    "module": "S8S10.NativeAnnLayerAdapter",
+    "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.layer_exact"
+  },
+  {
+    "module": "S8S10.NativeAnnLayerAdapter",
+    "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeRetainedFanKeyStability",
+    "declaration": "S8S10.PortOrigin.NativeRetainedFanNames.labelKey_survives"
+  },
+  {
+    "module": "S8S10.NativeAnnLayerAdapter",
+    "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_actual_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeLamCopyKeys",
+    "declaration": "S8S10.PortOrigin.NativeLamCopyKeys.front_keys_of_steps"
+  },
+  {
+    "module": "S8S10.NativeLamCopyLocalRead",
+    "declaration": "S8S10.PortOrigin.NativeLamCopyLocalRead.body_enter"
+  },
+  {
+    "module": "S8S10.NativeLamCopyLocalRead",
+    "declaration": "S8S10.PortOrigin.NativeLamCopyLocalRead.binder_compare"
+  },
+  {
+    "module": "S8S10.NativeRelationalRead",
+    "declaration": "S8S10.PortOrigin.NativeRelationalRead.iff_readable"
+  },
+  {
+    "module": "S8S10.NativeLamIdentityRead",
+    "declaration": "S8S10.PortOrigin.NativeLamIdentityRead.iff_readable"
+  },
+  {
+    "module": "S8S10.NativeLamIdentityRead",
+    "declaration": "S8S10.PortOrigin.NativeLamIdentityRead.old_success_shape"
+  },
+  {
+    "module": "S8S10.NativeLamChainRead",
+    "declaration": "S8S10.PortOrigin.NativeLamChainRead.BodyChain.old_read"
+  },
+  {
+    "module": "S8S10.NativeLamChainRead",
+    "declaration": "S8S10.PortOrigin.NativeLamChainRead.chain_layer"
+  },
+  {
+    "module": "S8S10.NativeLamChainRead",
+    "declaration": "S8S10.PortOrigin.NativeLamChainRead.alignment"
+  },
+  {
+    "module": "S8S10.NativeLamChainRead",
+    "declaration": "S8S10.PortOrigin.NativeLamChainRead.iff_readable"
+  },
+  {
+    "module": "S8S10.NativeLamChainWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamChainWitness.new_chain"
+  },
+  {
+    "module": "S8S10.NativeLamChainWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamChainWitness.branch_equiv"
+  },
+  {
+    "module": "S8S10.NativeLamChainWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamChainWitness.reads_at_exact_fuels"
+  },
+  {
+    "module": "S8S10.NativeLamChainWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamChainWitness.restored_read"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeEnvironment",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeEnvironment.positions_replace_other"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreePorts",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.app_child_routes"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreePorts",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.lapp_child_routes"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreePorts",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.retained_app_layers"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreePorts",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.retained_lapp_layers"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreePorts",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreePorts.retained_binder_layers"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeRead",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.BodyTree.of_chain"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeRead",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.tree_layer"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeRead",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.alignment"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeRead",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeRead.iff_readable"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.closed"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.fire0"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.fire1"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.pre"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.copy_action"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.copy_base"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.old_body_wires"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.retained_nodes"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.entry"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.exterior"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.new_body_wires"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.body_tree"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.reads_at_exact_fuels"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.branch_equiv"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.restored_read"
+  },
+  {
+    "module": "S8S10.NativeLamBodyTreeWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.keys_are_present"
+  },
+  {
+    "module": "S8S10.NativeLamFanStack",
+    "declaration": "S8S10.PortOrigin.NativeLamFanStack.marker_consumed"
+  },
+  {
+    "module": "S8S10.NativeLamFanStack",
+    "declaration": "S8S10.PortOrigin.NativeLamFanStack.empty_vs_marker"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyPorts",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyPorts.retained_action_layers"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyRead",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.Body.of_tree"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyRead",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.Body.same_key_pair"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyRead",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.body_layer"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyRead",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.alignment"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyRead",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.iff_readable"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.body_certificate"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.branch_equiv"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.reads_at_exact_fuels"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.restored_read"
+  },
+  {
+    "module": "S8S10.NativeLamFanBodyWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.wrong_request_head"
+  },
+  {
+    "module": "S8S10.NativeCommFrontRead",
+    "declaration": "S8S10.PortOrigin.NativeCommFrontRead.crossing"
+  },
+  {
+    "module": "S8S10.NativeCommFrontFeedback",
+    "declaration": "S8S10.PortOrigin.NativeCommFrontFeedback.feedback_crossing"
+  },
+  {
+    "module": "S8S10.NativeCommFrontFeedback",
+    "declaration": "S8S10.PortOrigin.NativeCommFrontFeedback.outcome"
+  },
+  {
+    "module": "S8S10.NativeCommFrontAlignment",
+    "declaration": "S8S10.PortOrigin.NativeCommFrontAlignment.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeCommFrontAlignment",
+    "declaration": "S8S10.PortOrigin.NativeCommFrontAlignment.normalize"
+  },
+  {
+    "module": "S8S10.NativeCommCopiedLocal",
+    "declaration": "S8S10.PortOrigin.NativeCommCopiedLocal.installed_keys"
+  },
+  {
+    "module": "S8S10.NativeCommCopiedDomain",
+    "declaration": "S8S10.PortOrigin.NativeCommCopiedDomain.root_equiv_no_consumers"
+  },
+  {
+    "module": "S8S10.NativeCommCopiedRepeated",
+    "declaration": "S8S10.PortOrigin.NativeCommCopiedRepeated.after_read"
+  },
+  {
+    "module": "S8S10.NativeCommCopiedPath",
+    "declaration": "S8S10.PortOrigin.NativeCommCopiedPath.samples_cover"
+  },
+  {
+    "module": "S8S10.NativeCommCopiedPath",
+    "declaration": "S8S10.PortOrigin.NativeCommCopiedPath.check_sound"
+  },
+  {
+    "module": "S8S10.NativeCommCopiedPath",
+    "declaration": "S8S10.PortOrigin.NativeCommCopiedPath.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeCommScopedRoot",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedRoot.scope_layer"
+  },
+  {
+    "module": "S8S10.NativeCommScopedRoot",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedRoot.of_closed"
+  },
+  {
+    "module": "S8S10.NativeCommScopedRoot",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedRoot.actual_keys"
+  },
+  {
+    "module": "S8S10.NativeCommScopedRoot",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedRoot.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeCommScopedWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.no_exclusion_domain"
+  },
+  {
+    "module": "S8S10.NativeCommScopedWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeCommScopedWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.reads"
+  },
+  {
+    "module": "S8S10.NativeCommInputOrigin",
+    "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.compiled_input_origin"
+  },
+  {
+    "module": "S8S10.NativeCommInputOrigin",
+    "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.no_positive_mentions"
+  },
+  {
+    "module": "S8S10.NativeCommInputOrigin",
+    "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.meeting_distinct"
+  },
+  {
+    "module": "S8S10.NativeCommInputOrigin",
+    "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.root_equiv_original_request"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.row_mentions"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.copy_shape"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.output_cases"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.before_row"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.live_row_unique"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.output_birth"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.actual_birth"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.compiled_birth"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.no_positive_row"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.no_consumers"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.meeting_distinct"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopy",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.root_equiv_single_copy"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopyRepeated",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.recovered_rows"
+  },
+  {
+    "module": "S8S10.NativeCommSingleCopyRepeated",
+    "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.no_positive_consumers"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.copy_shape"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.live_nonfront_unique"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.nonfront_cases"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.actual_birth"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.compiled_birth"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.live_nonfront_exact"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.no_positive_contains"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.no_consumers"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.meeting_distinct"
+  },
+  {
+    "module": "S8S10.NativeCommNonfrontIsolation",
+    "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.root_equiv_nonfront"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.compiled_prefix"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.comm_fire"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.compiled_comm"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.same_front_keys"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.different_producers"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.before_read"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.after_probe"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.well_formed"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.blocked_column"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.after_unreadable"
+  },
+  {
+    "module": "S8S10.NativeCommSameKeyWitness",
+    "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.finite_read_failure"
+  }
 ]
