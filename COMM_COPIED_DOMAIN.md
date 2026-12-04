@@ -1,0 +1,69 @@
+# front=false COMM with excluded downstream consumers
+
+`NativeCommCopiedDomain.root_equiv_no_consumers` proves equality of finite
+keyed root-readback results across an actual COMM, under these hypotheses:
+
+- The old net is well formed with root boundary `[.neg]`.
+- Actual old producer records recover distinct keys `p` and `q`, and the
+  negative request has `front=false`.
+- Every retained old positive fan has a public key outside
+  `{q, copy p false q, copy p true q}` (`NoRetainedConsumers`).
+
+The initial context is arbitrary. Negative fans may write any of the excluded
+keys. Contexts agree only outside this family; `positive_outside` proves that
+`p` is not excluded. Actual COMM routing and key installation give the local
+crossing, and strong induction on the remaining `p` stack handles arbitrary
+auxiliary matching and feedback. There is no fixed hop bound. The resulting
+proof instantiates `NativeRelationalRead.Alignment`.
+
+A more local `ClosedDomain` interface permits support exclusion only on the
+relevant entrances, provided actual retained-reader children and selected
+COMM exits remain in that domain. `domain_of_no_consumers` derives this
+closure for all valid negative entrances from the graph-local condition above.
+Neither interface assumes equality of eventual readback results.
+
+`NativeCommCopiedLocal` also proves the ordered-word local crossing: the
+old q prefix and the row projections of its copied keys are updated by the
+same `(i,j)::H`. Its actual installed keys are `copy p i q` on rows and `p`
+on columns. This local result does not establish ordered downstream consumption.
+
+## Compiled ten-step regression
+
+`NativeCommCopiedRepeated` uses the verified eight-step `RepeatedTrace`
+canonical prefix, then an actual ANN at `(32,33)` and COMM at `(28,15)`.
+It proves ten-step reachability from that compiled initial net under an
+explicit oracle which returns true exactly at `(32,33)`. This oracle is
+specified test data, not a theorem that a public pairing rule selects it.
+No Lineage reader or Lineage-to-public-observation equivalence is used.
+
+The actual recovered keys at 28 and 15 are distinct, with negative front=false.
+The only retained positive fan is 20, whose key is p, establishing support
+exclusion. Installed nodes 38/39 have copied q keys; 40/41 have p. The checked
+old keyed read at fuel 100 is
+
+```text
+lambda h. h ((lambda x. x x) I) ((lambda x. x x) I)
+```
+
+The generic preservation theorem yields the same finite read after the COMM.
+The regression does not assert an exact post-step fuel or a trace visiting
+both rows.
+
+## Scope and verification
+
+Support exclusion is a sufficient condition, not proved for every compiled
+state. Arbitrary downstream positive consumers of q or its copied keys remain
+outside this theorem; the general ordered-consumer problem is unresolved.
+These are raw keyed-readback results, not source adequacy or universal key
+recovery. The default library import entry remains unchanged.
+
+From the repository root, using the pinned Lean 4.24.0 toolchain:
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeCommCopiedLocal S8S10.NativeCommCopiedDomain S8S10.NativeCommCopiedRepeated --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
+python3 scripts/verify.py audit --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
+```
+
+The default audit adds three representatives: actual installed keys,
+`root_equiv_no_consumers`, and the compiled regression's `after_read`.
+These scoped checks do not constitute a full-library or legacy-entry build.
