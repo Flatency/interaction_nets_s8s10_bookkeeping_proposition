@@ -167,5 +167,15 @@
   {"module": "S8S10.NativeKeyedBodyHeadGeometry", "declaration": "S8S10.PortOrigin.NativeKeyedBodyHeadGeometry.actual_post"},
   {"module": "S8S10.NativeKeyedBodyHeadGeometry", "declaration": "S8S10.PortOrigin.NativeKeyedBodyHeadGeometry.two_source_steps"},
   {"module": "S8S10.NativeKeyedBodyHeadGeometry", "declaration": "S8S10.PortOrigin.NativeKeyedBodyHeadGeometry.not_one_source_step"},
-  {"module": "S8S10.NativeKeyedBodyHeadsRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBodyHeads.Regression.actual_body_heads"}
+  {"module": "S8S10.NativeKeyedBodyHeadsRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBodyHeads.Regression.actual_body_heads"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.drop_scope"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.duplicate_scope"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.closed_instantiate"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.follow_kept"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.skip_survives"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.skip_installed"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.skip_end_away"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.nested_two"},
+  {"module": "S8S10.NativeKeyedNestedBeta", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.firing_nested_two"},
+  {"module": "S8S10.NativeKeyedNestedBetaRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNestedBeta.Regression.derived_two"}
 ]
