@@ -64,5 +64,8 @@
   {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_actual_root_equiv"},
   {"module": "S8S10.NativeCommFrontRead", "declaration": "S8S10.PortOrigin.NativeCommFrontRead.crossing"},
   {"module": "S8S10.NativeCommFrontFeedback", "declaration": "S8S10.PortOrigin.NativeCommFrontFeedback.feedback_crossing"},
-  {"module": "S8S10.NativeCommFrontFeedback", "declaration": "S8S10.PortOrigin.NativeCommFrontFeedback.outcome"}
+  {"module": "S8S10.NativeCommFrontFeedback", "declaration": "S8S10.PortOrigin.NativeCommFrontFeedback.outcome"},
+  {"module": "S8S10.NativeCommFrontAlignment", "declaration": "S8S10.PortOrigin.NativeCommFrontAlignment.root_equiv"},
+  {"module": "S8S10.NativeCommFrontAlignment", "declaration": "S8S10.PortOrigin.NativeCommFrontAlignment.normalize"},
+  {"module": "S8S10.NativeRelationalRead", "declaration": "S8S10.PortOrigin.NativeRelationalRead.iff_readable"}
 ]

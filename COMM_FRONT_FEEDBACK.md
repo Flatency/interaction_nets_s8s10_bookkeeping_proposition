@@ -1,52 +1,69 @@
-# Local COMM readback with front keys
+# COMM readback with distinct recovered front keys
 
-This candidate stacks on Draft #15 at
-`4763ce86bb94e5097b794a813d6433247d8d46ee`. It adds two opt-in modules:
-`S8S10.NativeCommFrontRead` and `S8S10.NativeCommFrontFeedback`.
-Their Lean blobs are unchanged from verified candidate
-`3b090fe2ac06ede04f0e9d312fe371ba9336cc23`.
+This update stacks on #18 at
+`ff22f5a6aec93da851a905292b5ad2f64ff1d562` (tree
+`40bda27c2507084ba7ea7ac21c33c2ac262b8189`). It adds the opt-in modules
+`S8S10.NativeRelationalRead` and `S8S10.NativeCommFrontAlignment`.
+Both Lean blobs are unchanged from verified candidate
+`ce55c22a45479422f206bab5ed1ac74a4fd0dadd`; the relational interface is the
+original shared implementation. The default import entry is unchanged.
 
-The hypotheses include a genuine COMM `RefFire`, a well-formed old net,
-successful retained-tree/key readings, distinct old keys `p` and `q`, and
-negative decoded `front=true`. The new row/column keys and physical wires
-are derived from the actual installer; no post-read result is assumed.
+## General actual COMM theorem
 
-- `crossing`: the old push-q/pop-p and new pop-p/push-q crossings preserve
-  the complete context, reaching corresponding positive interfaces.
-- `feedback_crossing`: for the actual P0--N0 auxiliary feedback wire,
-  exterior entrance N1 and p stack `0^n1 ++ tail`, both readers take
-  `2*(n+1)` transparent hops to corresponding P1 interfaces. The final
-  p stack is `tail`; q gains `0^n1`; all other stacks are unchanged.
-- `outcome`: every finite p stack either exhausts along this feedback
-  channel (both readers fail at every fuel), or reaches those interfaces
-  with the same complete context. The disjunction need not be exclusive
-  when the exterior continuation itself blocks.
+`NativeCommFrontAlignment.root_equiv` proves equivalence of successful
+finite executable root reads before and after an actual COMM, for every
+result term and incoming context. Its hypotheses are:
 
-This proves local single-feedback behavior, not general whole-root
-preservation. It does not cover `front=false`, equal keys, all auxiliary
-matching shapes, or universal reachability/decoded-front conditions.
-The larger `requestAt.front`/`live_level` bridge is not rebuilt here.
-Old and new exit node handles differ; the actual route proves their
-interface correspondence. `drain_read` supplies a stack-dependent fuel
-offset for each reader's own continuation, not equality of arbitrary
-exterior continuations.
+- an old native net well formed at boundary `[.neg]` and a genuine COMM
+  `RefFire`;
+- successful retained producer-record and `fork` decoding at both old fans;
+- distinct recovered keys `p` and `q`, with the negative decoded front bit
+  `true` (the positive decoded front bit is unrestricted).
 
-The next step is to derive interface transitions from general splice
-geometry and construct a stack-dependent simulation. COMM feedback
-cannot use ANN's global four-hop bound.
+The result covers arbitrary auxiliary matching, including internal
+feedback. It assumes neither a matching final read nor survivor-key
+agreement: actual native firing preserves retained-node keys.
 
-## Verification
+`normalize` obtains physical mates from polarity, unique incidence and the
+actual installer, including the grid and its recovered row/column keys.
+An internal crossing pops one p bit and pushes the distinct q key, so
+induction on the remaining p-stack length handles repeated feedback.
+At an exterior mate, the actual retained reader layers and recursive
+children agree. With empty p, the old side takes one negative push hop,
+then both layers are stuck; failure contexts need not agree.
 
-Use the pinned Lean 4.24.0 toolchain through the public verification entry:
+`alignment` instantiates `NativeRelationalRead.Alignment` on equal
+incoming environments/contexts and actual routed endpoints. The interface
+permits independent finite transparent paths and compares binder lexical
+indices exactly. `iff_readable` supplies the whole-root equivalence without
+a uniform hop bound or fuel ratio. COMM does not use ANN's four-hop bound.
+
+## Local certificates retained
+
+`NativeCommFrontRead.crossing` proves the actual push-q/pop-p versus
+pop-p/push-q exchange. `NativeCommFrontFeedback.feedback_crossing` handles
+P0--N0 feedback from N1: p stack `0^n1 ++ tail` takes `2*(n+1)` hops to
+corresponding P1 interfaces with the same complete final stack.
+Its `outcome` classifies every finite p stack for that single-loop shape.
+Old/new exit handles differ; actual routing relates their interfaces.
+
+## Boundaries and verification
+
+The result is finite readback equivalence for the stated recovered-key
+class, not termination, universal decoding coverage, compiler adequacy,
+a rule-selection theorem, or source-reduction projection. It does not
+cover `front=false`, equal-key COMM, or LAM-copy. The larger bridge from
+`ResidualRequests.requestAt.front` to the decoded bit is not rebuilt here.
+
+Use pinned Lean 4.24.0 through the public verification entry:
 
 ```bash
-python3 scripts/verify.py modules S8S10.NativeCommFrontRead S8S10.NativeCommFrontFeedback
+python3 scripts/verify.py modules S8S10.NativeRelationalRead S8S10.NativeCommFrontAlignment
 python3 scripts/verify.py audit
 ```
 
-If needed, append `--toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin`
-to each command. The default audit includes `crossing`,
-`feedback_crossing`, and `outcome`, preserving all prior entries.
-These checks cover the requested modules and default audit, not the full
-library. Neither the default Lean import entry nor the global specification
-is changed.
+Append `--toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin` if needed.
+The default audit preserves the prior 66 declarations and adds
+`NativeCommFrontAlignment.root_equiv`, `.normalize`, and
+`NativeRelationalRead.iff_readable`. These checks cover the requested
+modules and default audit, not the full library.
