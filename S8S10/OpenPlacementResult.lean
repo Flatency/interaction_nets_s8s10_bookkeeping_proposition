@@ -1,6 +1,4 @@
-import S8S10.OpenCopyLocalResult
-import S8S10.AffinePlacements
-
+import S8S10.OpenPlacementResultCertificates
 namespace S8S10.PortOrigin.OpenPlacementResult
 
 open Source (openSource)
@@ -9,20 +7,10 @@ open LastSplitDecision (policy)
 open FrontCopyFanHistory (compareRequests)
 open AffinePlacements (markings place)
 
-theorem closed : openSource.Closed :=
-  (no_unresolved_iff_closed Source.openPlace _).mp (by decide +kernel)
-
-def finish (A : Placement) := ReferenceDriver.finish? compareRequests 40 (refInit A openSource)
-def decisions (r : RefState) :=
-  SourcePrefixReplay.accepts (fun s p n => some (LocalFanPatch.oracle policy s p n)) [] r.past.reverse
-def result (r : RefState) := BinderNeighborSpec.verify r ReferenceCertificateExamples.openMoves 24 24
-
-private def checked (A : Placement) := (finish A).any fun r =>
-  21 ≤ r.past.length && r.past.length ≤ 40 && decisions r && result r == some intended
-
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-private theorem all_markings : (markings openSource).all (fun ps => checked (place ps)) = true := by decide +kernel
+private theorem all_markings : (markings openSource).all (fun ps => checked (place ps)) = true :=
+  Certificate.all_markings
 
 theorem certificate (A : Placement) : ∃ r, finish A = some r ∧ 21 ≤ r.past.length ∧ r.past.length ≤ 40 ∧
     decisions r = true ∧ result r = some intended := by
