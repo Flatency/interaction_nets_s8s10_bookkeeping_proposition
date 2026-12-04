@@ -11,7 +11,9 @@ fan 辅口进入时压入支路，经过主口对后从正 fan 取出同一支�
 反向展开至多用 `(bound+1)·fuel`。证书只约束实际读层、后继及可跳过的有界路径，
 不包含任何预设的读取结果。`NativeAnnLastTransfer.root_equiv` 在实际末次 ANN 上
 制成该证书；对任意键赋值（只要求相遇两端同键）、初始栈和读出项证明双向保留。
-尚未为所有可达 ANN 自动构造证书，也未证明公共同键和配对或完成全轨迹的经典投影。
+`NativeAnnLayerAdapter.fire_root_equiv` 推广到任意实际 ANN：给定接触两端同键及
+幸存节点键不变，良构性和物理接线自动导出逐层证书。旧 reader 穿过 0、2 或 4 个
+透明 hop；反向展开的 fuel 因子至多 5。通用的公共配对同键证明及全轨迹经典投影仍开放。
 
 固定 ANN-last 见证从闭项 `λf.λa.λb.(λx. f (x a) (x b)) (λz.z)` 编译，
 经过真实的 β、λ 复制、β、β、ANN。复制后到 ANN 前，三张图在任意 fuel 下的
@@ -28,9 +30,9 @@ fan 辅口进入时压入支路，经过主口对后从正 fan 取出同一支�
 使用仓库指定的 Lean 4.24.0：
 
 ```sh
-python3 scripts/verify.py modules S8S10.NativeAnnLastKeyed S8S10.NativeAnnLastTransfer
+python3 scripts/verify.py modules S8S10.NativeAnnLastKeyed S8S10.NativeAnnLastTransfer S8S10.NativeAnnLayerAdapter
 python3 scripts/verify.py audit
 ```
 
 无 Elan 时加 `--toolchain-bin /absolute/path/to/lean-4.24.0-linux/bin`。
-默认审计较基线加十项（41 项增为 44 项）。目标模块通过不代表全库通过，原 `covered` 和全称义务均未修改。
+默认审计检查本文件及实际产生键补充的核心入口。目标模块通过不代表全库通过，原 `covered` 和全称义务均未修改。
