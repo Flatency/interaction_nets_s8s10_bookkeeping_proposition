@@ -18,5 +18,8 @@
   {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.copy_binding"},
   {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.requestCopy_branch"},
   {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows"},
-  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows_binding"}
+  {"module": "S8S10.CommCopiedBinding", "declaration": "S8S10.PortOrigin.CommCopiedBinding.two_rows_binding"},
+  {"module": "S8S10.NativeResidualBetaNonDirect", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.diagonal_contract"},
+  {"module": "S8S10.NativeResidualBetaNonDirectWitness", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.two_physical_betas"},
+  {"module": "S8S10.NativeResidualBetaNonDirectWitness", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.root_correspondence"}
 ]
