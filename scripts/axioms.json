@@ -187,5 +187,22 @@
   {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled_compatible"},
   {"module": "S8S10.NativeKeyedHistorySupport", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.compiled_body_heads"},
   {"module": "S8S10.NativeKeyedHistorySupportRegression", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.Regression.after_existing_histories"},
-  {"module": "S8S10.NativeKeyedHistorySupportRegression", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.Regression.existing_unobserved"}
+  {"module": "S8S10.NativeKeyedHistorySupportRegression", "declaration": "S8S10.PortOrigin.NativeKeyedHistorySupport.Regression.existing_unobserved"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.splice"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.entry_cases"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.open_exit"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.skip_two"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.layers"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.fire_layers"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.fire_forward"},
+  {"module": "S8S10.NativeKeyedNfrc", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.fire_root_equiv"},
+  {"module": "S8S10.NativeKeyedBetaNfrcTrace", "declaration": "S8S10.PortOrigin.NativeKeyedBetaNfrcTrace.forget"},
+  {"module": "S8S10.NativeKeyedBetaNfrcTrace", "declaration": "S8S10.PortOrigin.NativeKeyedBetaNfrcTrace.trace"},
+  {"module": "S8S10.NativeKeyedBetaNfrcTrace", "declaration": "S8S10.PortOrigin.NativeKeyedBetaNfrcTrace.cancel_then_beta"},
+  {"module": "S8S10.NativeKeyedBetaNfrcTrace", "declaration": "S8S10.PortOrigin.NativeKeyedBetaNfrcTrace.cancellations"},
+  {"module": "S8S10.NativeKeyedNfrcRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.Regression.reachable"},
+  {"module": "S8S10.NativeKeyedNfrcRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.Regression.old_unreadable"},
+  {"module": "S8S10.NativeKeyedNfrcRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.Regression.post_keyed"},
+  {"module": "S8S10.NativeKeyedNfrcRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.Regression.post_unreadable"},
+  {"module": "S8S10.NativeKeyedNfrcRegression", "declaration": "S8S10.PortOrigin.NativeKeyedNfrc.Regression.cancel_beta"}
 ]
