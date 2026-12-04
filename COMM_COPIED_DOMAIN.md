@@ -64,8 +64,8 @@ python3 scripts/verify.py modules S8S10.NativeCommCopiedLocal S8S10.NativeCommCo
 python3 scripts/verify.py audit --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
 ```
 
-The default audit adds three representatives: actual installed keys,
-`root_equiv_no_consumers`, and the compiled regression's `after_read`.
+The default audit covers the key installation, both domain interfaces,
+the finite checker, and the compiled regression.
 These scoped checks do not constitute a full-library or legacy-entry build.
 
 ## Finite path-support certificate
@@ -83,7 +83,9 @@ This is structural closure, not finite-fuel readback testing.
 in the list, `NativeCommCopiedPath.root_equiv` derives whole-root keyed
 readback equivalence. Positive consumers outside the list are unrestricted.
 This is a proof-side certificate, not an instruction for the runtime or
-a theorem that all reachable graphs admit such a certificate.
+a theorem that all reachable graphs admit such a certificate. The compiled
+ten-step regression verifies an explicit 23-entrance certificate in Lean,
+and now obtains its actual post-COMM read via this path theorem.
 
 ```sh
 python3 scripts/verify.py modules S8S10.NativeCommCopiedPath --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60

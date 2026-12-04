@@ -1,4 +1,4 @@
-import S8S10.NativeCommCopiedDomain
+import S8S10.NativeCommCopiedPath
 import S8S10.RepeatedTrace
 
 /-! A compiled ten-step witness for the support-excluded subclass.
@@ -79,6 +79,29 @@ theorem root_equiv (ctx : FanContext.Context (Option ForkKey)) :
   obtain ⟨y,hy,qy⟩ := Option.bind_eq_some_iff.mp recovered.2
   exact root_equiv_no_consumers before_wf comm_fire rfl hx hy px qy distinct no_consumers ctx
 
+/-- The finite closure of the actual old root under the support checker.
+It includes both possible exits of the fired pair, not just a tested read. -/
+def rootPorts : List Endpoint :=
+  [.pin 0, .port 0 0, .port 3 2, .port 4 2, .port 4 1,
+   .port 5 2, .port 5 1, .port 23 2, .port 23 1, .port 22 2,
+   .port 22 1, .port 27 2, .port 31 2, .port 26 2, .port 30 2,
+   .port 35 2, .port 35 1, .port 34 2, .port 34 1, .port 37 0,
+   .port 36 0, .port 28 1, .port 28 2]
+
+theorem path_checked :
+    NativeCommCopiedPath.check before [.neg] commFrame p q rootPorts = true := by
+  decide +kernel
+
+/-- Independently derive the regression's preservation from the finite path
+certificate, without using its whole-net exclusion theorem. -/
+theorem root_equiv_by_path (ctx : FanContext.Context (Option ForkKey)) :
+    (∃ fuel, NativeBalancedFanRead.rawRead before.net (labelKey before) fuel [] ctx (.pin 0) = some term) ↔
+    (∃ fuel, NativeBalancedFanRead.rawRead after.net (labelKey after) fuel [] ctx (.pin 0) = some term) := by
+  obtain ⟨x,hx,px⟩ := Option.bind_eq_some_iff.mp recovered.1
+  obtain ⟨y,hy,qy⟩ := Option.bind_eq_some_iff.mp recovered.2
+  exact NativeCommCopiedPath.root_equiv before_wf comm_fire rfl hx hy px qy distinct
+    path_checked (by simp [rootPorts]) ctx
+
 def expected : Term := .lam (.app (.app (.var 0)
   (.app (.lam (.app (.var 0) (.var 0))) (.lam (.var 0))))
   (.app (.lam (.app (.var 0) (.var 0))) (.lam (.var 0))))
@@ -88,6 +111,6 @@ theorem before_read : NativeBalancedFanRead.rawRead before.net (labelKey before)
 
 theorem after_read : ∃ fuel, NativeBalancedFanRead.rawRead after.net (labelKey after) fuel []
     (fun _ => []) (.pin 0) = some expected :=
-  (root_equiv (fun _ => [])).mp ⟨100,before_read⟩
+  (root_equiv_by_path (fun _ => [])).mp ⟨100,before_read⟩
 
 end S8S10.PortOrigin.NativeCommCopiedRepeated
