@@ -139,3 +139,23 @@ input leaves may already have been consumed.
 ```sh
 python3 scripts/verify.py modules S8S10.NativeCommInputOrigin --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
 ```
+
+## Copied requests whose inner key is original
+
+`NativeCommSingleCopy.root_equiv_single_copy` removes the same key and
+consumer premises when the non-front request has key
+`copy(outer, row, input name)`. The outer key may itself be nested.
+`compiled_birth` traces the live row back to the actual COMM that consumed
+the original negative input, with newborn ID `base + row`. Once born,
+the row cannot be inherited without consuming it, or recreated by consuming
+the original input a second time. The proof uses the full extraction history,
+not injectivity of the decoder from full producer trees to interpreted keys.
+
+The existing ten-step compiled trace checks both live rows and derives their
+consumer exclusion via this theorem. This witness uses an explicit oracle;
+it does not certify public pairing. An inner key that is itself a copy is
+not covered by this single-copy result.
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeCommSingleCopy S8S10.NativeCommSingleCopyRepeated --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 65
+```

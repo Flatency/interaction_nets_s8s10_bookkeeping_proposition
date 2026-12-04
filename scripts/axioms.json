@@ -84,5 +84,19 @@
   {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.compiled_input_origin"},
   {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.no_positive_mentions"},
   {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.meeting_distinct"},
-  {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.root_equiv_original_request"}
+  {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.root_equiv_original_request"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.row_mentions"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.copy_shape"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.output_cases"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.before_row"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.live_row_unique"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.output_birth"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.actual_birth"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.compiled_birth"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.no_positive_row"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.no_consumers"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.meeting_distinct"},
+  {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.root_equiv_single_copy"},
+  {"module": "S8S10.NativeCommSingleCopyRepeated", "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.recovered_rows"},
+  {"module": "S8S10.NativeCommSingleCopyRepeated", "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.no_positive_consumers"}
 ]
