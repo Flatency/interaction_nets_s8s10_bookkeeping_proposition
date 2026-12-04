@@ -1,0 +1,70 @@
+[
+  {
+    "module": "S8S10.NativeKeyedSkeletonTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSkeletonTransport.positions_map"
+  },
+  {
+    "module": "S8S10.NativeKeyedSkeletonTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSkeletonTransport.path_skip"
+  },
+  {
+    "module": "S8S10.NativeKeyedSkeletonTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSkeletonTransport.readsAt_transport"
+  },
+  {
+    "module": "S8S10.NativeKeyedSkeletonTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSkeletonTransport.root_transport"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.old_fan_away"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.new_fan_old"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.fire_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.requested_rules"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdminTrace.of_nfrc"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdminTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdminTrace.controls"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.Regression.propagation"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.Regression.old_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.Regression.rotation_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.Regression.rotation_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.Regression.frc_keyed"
+  }
+]
