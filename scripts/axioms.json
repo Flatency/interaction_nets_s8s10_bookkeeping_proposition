@@ -42,5 +42,19 @@
   {"module": "S8S10.NativeAnnLastKeyed", "declaration": "S8S10.PortOrigin.NativeAnnLastKeyed.projects"},
   {"module": "S8S10.NativeReadCorridorTransfer", "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.forward"},
   {"module": "S8S10.NativeReadCorridorTransfer", "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.backward"},
-  {"module": "S8S10.NativeAnnLastTransfer", "declaration": "S8S10.PortOrigin.NativeAnnLastTransfer.root_equiv"}
+  {"module": "S8S10.NativeAnnLastTransfer", "declaration": "S8S10.PortOrigin.NativeAnnLastTransfer.root_equiv"},
+  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.keys"},
+  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.checkpoints"},
+  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.initial_read"},
+  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.source_reduces"},
+  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.checkpoint_conversion"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_development"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.retained_requests"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.classical_cells"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.lexical_diagonal"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_selected"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_choice_exclusive"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_replay"},
+  {"module": "S8S10.NativeAnnLastSource", "declaration": "S8S10.PortOrigin.NativeAnnLastSource.source_justified"},
+  {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.ann_root_equiv"}
 ]
