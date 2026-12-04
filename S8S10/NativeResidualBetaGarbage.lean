@@ -1,4 +1,5 @@
 import S8S10.NativePrefixPublicRead
+import S8S10.NativeRetainedFanKeyStability
 
 namespace S8S10.PortOrigin.NativeResidualBetaGarbage
 
@@ -6,17 +7,6 @@ open LampingReadbackConstruction (Component Wiring nextNode discover number node
 open RootComponentProjection (Visible names part row)
 open NativeRetainedFanNames (record labelKey)
 open LampingPublicCriterion (retained)
-
-/-- Extending the actual history by a native firing leaves each surviving
-    node's full producer tree unchanged. -/
-theorem record_survives (fire : RefFire o r f s) (node : (n,a) ∈ r.net.nodes)
-    (hp : n ≠ f.positiveId) (hn : n ≠ f.negativeId) : record s n a = record r n a := by
-  have src : s.source? = r.source? := congrArg (fun g => Readback.graphInput? (graphOf g)) fire.initialNet_eq
-  have past : s.past = f :: r.past := by cases fire; rfl
-  have first : f.before = r.net := by cases fire; rfl
-  have bound := r.net.lt_nextId_of_mem node
-  simp [record,src,CompleteMeetingKeys.vertex,SourcePlacementRecovery.placement,fire.initialNet_eq,
-    past,TotalProducerHistory.extract,first,bound,hp,hn,guard]
 
 private theorem side (wf : r.net.WellFormed nativeSignature [pol]) (fire : RefFire o r f s)
     (off : f.positiveId ∉ names r.net) : f.negativeId ∉ names r.net := by
