@@ -25,6 +25,24 @@ Lean 已表述 `HasBookkeeping` 和 `MeetsSpec`，并验证了参考契约的等
 - [Lean 研究命题 `HasBookkeeping`](S8S10/ClassicalReferenceSpecification.lean)
 - [候选机器的语义和成本条件 `MeetsSpec`](S8S10/Problem.lean)
 
+## 候选机的前缀成本证书
+
+[PrefixCostCertificate.lean](S8S10/PrefixCostCertificate.lean) 为已有的
+`CostBound` 提供一个充分条件。给每个可达物理图指定一个仅用于证明的非负势能。
+初始预算支付初始管理节点和初始势能；每次物理交互支付一步及其新建的全部
+管理节点，只有提交原生交互的步骤才获得固定额度。逐步验证这一不等式即可：
+
+- 对每个有限前缀（包括发散输入的前缀）按已提交的原生步数计费；结合候选机的 `Refinement`，该步数等于实际投影到参考网的结构步数；
+- 排除从可达状态起无限运行却再无原生提交的纯管理循环；
+- 结合候选机的 `Refinement` 推出原有的停机 `CostBound`，并在初始预算线性时推出 `LinearAmortized`。
+
+证书不是候选算法，不证明参考机正确，不计标签位数或规则内部算术成本。
+只检查本模块及依赖可运行：
+
+```sh
+lake build +S8S10.PrefixCostCertificate
+```
+
 ## 构建
 
 用 Elan 管理 Lean 工具链。在克隆后的仓库根目录运行以下命令。
