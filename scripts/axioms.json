@@ -66,5 +66,7 @@
   {"module": "S8S10.NativeAnnBetaExchangeWitness", "declaration": "S8S10.PortOrigin.NativeAnnBetaExchangeWitness.inferred"},
   {"module": "S8S10.NativeBetaReadableDevelopment", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.root_develop"},
   {"module": "S8S10.NativeBetaReadableDevelopment", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.compiled_frames"},
-  {"module": "S8S10.NativeBetaMultiplicityWitness", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.Witness.second_read"}
+  {"module": "S8S10.NativeBetaMultiplicityWitness", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.Witness.second_read"},
+  {"module": "S8S10.NativeAnnGeneralBetaExchange", "declaration": "S8S10.PortOrigin.NativeAnnGeneralBetaExchange.keyed_trace"},
+  {"module": "S8S10.NativeAnnGeneralBetaWitness", "declaration": "S8S10.PortOrigin.NativeAnnGeneralBetaWitness.inferred"}
 ]
