@@ -1,0 +1,11 @@
+name = "s8s10-bk"
+version = "0.1.0"
+defaultTargets = ["S8S10"]
+
+[[require]]
+name = "lamping"
+git = "https://github.com/Flatency/lamping-formalization.git"
+rev = "935e193d1eda846c580f21f1b288277bb18d9d61"
+
+[[lean_lib]]
+name = "S8S10"

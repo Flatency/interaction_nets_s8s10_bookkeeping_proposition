@@ -1,0 +1,15 @@
+{"version": "1.1.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/Flatency/lamping-formalization.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "935e193d1eda846c580f21f1b288277bb18d9d61",
+   "name": "lamping",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "935e193d1eda846c580f21f1b288277bb18d9d61",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "«s8s10-bk»",
+ "lakeDir": ".lake"}
