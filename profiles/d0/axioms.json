@@ -1,0 +1,142 @@
+[
+  {
+    "module": "S8S10.NativeCommD0Fixture",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Fixture.history_decoded"
+  },
+  {
+    "module": "S8S10.NativeCommD0Fixture",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Fixture.no_extra_cross"
+  },
+  {
+    "module": "S8S10.NativeCommD0Shapes",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Shapes.no_return"
+  },
+  {
+    "module": "S8S10.NativeCommD0Shapes",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Shapes.no_native"
+  },
+  {
+    "module": "S8S10.NativeCommD0Shapes",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Shapes.no_birth"
+  },
+  {
+    "module": "S8S10.NativeCommD0Shapes",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Shapes.no_copy"
+  },
+  {
+    "module": "S8S10.NativeCommD0Shapes",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Shapes.no_residual"
+  },
+  {
+    "module": "S8S10.NativeCommD0Shapes",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Shapes.no_eager"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.actual_window"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.initial_redexes"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.initial_step"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.clear_after"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.local_prefix_nil"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.initial_read"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.local_report_fixed"
+  },
+  {
+    "module": "S8S10.NativeCommD0Local",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Local.local_no_cross"
+  },
+  {
+    "module": "S8S10.NativeCommD0Initial",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Initial.actual_exposure"
+  },
+  {
+    "module": "S8S10.NativeCommD0Initial",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Initial.input_rows"
+  },
+  {
+    "module": "S8S10.NativeCommD0Initial",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Initial.computed_fixed"
+  },
+  {
+    "module": "S8S10.NativeCommD0Initial",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Initial.computed_no_cross"
+  },
+  {
+    "module": "S8S10.NativeCommD0Initial",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Initial.computed_diagonal"
+  },
+  {
+    "module": "S8S10.NativeCommD0Grouped",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Grouped.scoped_wire"
+  },
+  {
+    "module": "S8S10.NativeCommD0Grouped",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Grouped.no_graph_cross"
+  },
+  {
+    "module": "S8S10.NativeCommD0Ann",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Ann.no_raw_cross"
+  },
+  {
+    "module": "S8S10.NativeCommD0Ann",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Ann.no_raw_comm"
+  },
+  {
+    "module": "S8S10.NativeCommD0Ann",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Ann.confirmed_report"
+  },
+  {
+    "module": "S8S10.NativeCommD0Ann",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Ann.selects_iff"
+  },
+  {
+    "module": "S8S10.NativeCommD0Ann",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Ann.public_ann"
+  },
+  {
+    "module": "S8S10.NativeCommD0Ann",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Ann.public_prefix_ann"
+  },
+  {
+    "module": "S8S10.NativeCommD0Lift",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Lift.named"
+  },
+  {
+    "module": "S8S10.NativeCommD0Lift",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Lift.public_ann"
+  },
+  {
+    "module": "S8S10.NativeCommD0Lift",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Lift.public_prefix_ann"
+  },
+  {
+    "module": "S8S10.CompleteMeetingLegacy",
+    "declaration": "S8S10.PortOrigin.CompleteMeetingKeys.old_key_eq"
+  },
+  {
+    "module": "S8S10.CompleteKeyReferenceCore",
+    "declaration": "S8S10.PortOrigin.CompleteKeyReference.report_iff"
+  },
+  {
+    "module": "S8S10.NativeCommD0Lift",
+    "declaration": "S8S10.PortOrigin.NativeCommD0Lift.justifies_iff"
+  }
+]

@@ -1,0 +1,2882 @@
+{
+  "S8S10.AffineOccurrenceTransport": {
+    "source_sha256": "9bd628c1d0181b98f49b7d4f02d611ee56038ab6e1c11c1da49b6482d2321c65",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingProjection\n"
+      },
+      {
+        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "4974e6368d15c4f9985cfc9fe74f2e2b4a7de75c596462803a3eeefcd9367ab6"
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "sha256": "d3b10030fabde1e129ea8242764b6b15255ccf988e12483d15e111d5aac569aa"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "f1ebab6c47c79ec8ceada04364ca18e0b4128e150d94f858d335e8be56f03db3"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "sha256": "669af0c24175e1fffd40e31bdee654a700d80b35c42e436924b4d5af208b424d"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "sha256": "bfb67566d592d5561da316fc67b74ce91996fb154a2e088140936cf55c4e6fab"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "sha256": "b57f4ac7880712846c44175c628ece0e05bd232ec405988958672d640839cbca"
+      },
+      {
+        "start": 118,
+        "end": 122,
+        "sha256": "af691a2e86a2b4ed7c8d9d514370615b33baf3ce127826b4aefcff24d712b7bf"
+      },
+      {
+        "start": 169,
+        "end": 170,
+        "sha256": "70c16e4bc1ee1a30e0abb8d4457c8851ef2aeb7f7bdb712c2fd481d50db3d567"
+      }
+    ]
+  },
+  "S8S10.AffineReturnLamping": {
+    "source_sha256": "3196162328a63968435a2405d15fb980c1387dcd9789350a7d521a53dc2a357e",
+    "parts": [
+      {
+        "scaffold": "import S8S10.AffineReturnPorts\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingCheckpointWires\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "cf946135e722ecd785a22029f7059311da787964f1a88d0c647bf0e3084efdd2"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "sha256": "90df6ea3ca290e760f70d641b36c75062b49f46bf0ecc6706d1dc735be287b26"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "sha256": "1b4b88e1771e1fe5921e638a847aa6e39c6189470bd4a4ed5ac71e57dbc761ed"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "sha256": "88169ac558f81eafbae061a5879a62a27fcb7c13c85b4ec510f09c7764f60606"
+      }
+    ]
+  },
+  "S8S10.AffineReturnPorts": {
+    "source_sha256": "85cd6846fcee5164d0f82e7ab2ae6ffc5ab9e49117aa59fb1684b0f3536527ce",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "d75924c515029abe92a508321f3b622bba14aa655c6d0ca684082bc471ab46cb"
+      },
+      {
+        "scaffold": "import S8S10.MultiOwnerBodyReturn\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "6e5ebfbae796e3f494324eed6ddc1e9c3e41bc2dedb9937d1112d9c79ebb89d1"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "sha256": "f3f71d2079b5bbd8f01d0f54018626da476bc2a35e97f164fe31a4f49231442f"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "sha256": "7683fa78027b2b7f2bd1b0d193cfe26c0cd4fc654c951333de0c7c366f713211"
+      },
+      {
+        "scaffold": "open AffineOccurrenceTransport (where? residual?)\n"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "1dd47d5e4e775fa52067b826a41dc6faf203f8884b230e076fed482c954e5e6d"
+      },
+      {
+        "scaffold": "open VariablePortReference (Ports)\n"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "sha256": "8691925c09fc814094d132f0bba8f9116d0e6aa06a7b279be81a4566e185b596"
+      },
+      {
+        "start": 28,
+        "end": 36,
+        "sha256": "20260025fe54a6899c2f0245af430cea48ea74ab07f325b7850c65614e3f7ac7"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "sha256": "edd42c4a3c4774b617a9421d7bf5d66eb9f2bff71f7d190b4e8cb2bf32bf96c2"
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "sha256": "61de0b03c5c3ee16b2011c9fd5889d019503c45b62d9a3b407615c517b54a077"
+      },
+      {
+        "start": 96,
+        "end": 107,
+        "sha256": "c67fc365c619d846a804a04e710e49a6265a4b86468a71405fd9cc01b2d8695e"
+      },
+      {
+        "start": 165,
+        "end": 166,
+        "sha256": "231d0b2192ea839c2a7ddc4b12f1158a744ba8414f52a33d33c1b986703986e3"
+      }
+    ]
+  },
+  "S8S10.BinderReturnReference": {
+    "source_sha256": "d7096ddc692c01a888828b64984656dde6330f6aa238eb0399623048d39ba317",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "8433df989cf5bfa5120553edde36ca0c3a4923aa99af063d30e1731d15409eb1"
+      },
+      {
+        "scaffold": "import S8S10.IdentityCallerWindow\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "d37b72a2ffff7489a3164d04053c2147c4b03b6794d6c83da42fd9f67bcc06c7"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "a697bb4d66b8c3e48d4f0be0739a7186fc7da97acb4092403e0059e39e807783"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "5061d4c2d8819b99980576ed7c9f87ed2b8c6285dc72017c2151b85041af80b1"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "sha256": "db217849e83fd17c967617572fbc8438f5b47bab45f324f859c7f552320fec15"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "sha256": "e27f8b70d321b1e39742d682b5a22b608f6bf5085f768a30f9bcf2ed12b72a3f"
+      },
+      {
+        "start": 154,
+        "end": 155,
+        "sha256": "88c6f96fc0cf6d24c4abc2759cf3359a04c2e3550f233c4658f321047d8e21e0"
+      }
+    ]
+  },
+  "S8S10.BinderSocketBirth": {
+    "source_sha256": "fd4c93c56c0c4640f17c65a599d2de107e147789e4c626dc4d659cc4bfc324fc",
+    "parts": [
+      {
+        "scaffold": "import S8S10.VariablePortReference\n"
+      },
+      {
+        "scaffold": "import S8S10.InputGraphBindingLookup\n"
+      },
+      {
+        "scaffold": "import S8S10.VariableHistorySeed\n"
+      },
+      {
+        "scaffold": "import S8S10.DescendantWindowSpec\n"
+      },
+      {
+        "scaffold": "import S8S10.NativeBinderSocketRead\n"
+      },
+      {
+        "scaffold": "import S8S10.IntervalSocketResiduals\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "c7794979e5a3e646146c2d123f1662d6987d3a7f77371b9e4796b75c7507d75d"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "bfb4463cce88a2a1619d4244cd1453be0389d7a81b726bfc01fb07e9eb73bf9d"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "sha256": "f1ebab6c47c79ec8ceada04364ca18e0b4128e150d94f858d335e8be56f03db3"
+      },
+      {
+        "scaffold": "open Source (subtermAt)\n"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "c8f02277d7ae0339b812b7a0f08e66e644f29f990194cd44917daf8077a63595"
+      },
+      {
+        "start": 14,
+        "end": 14,
+        "sha256": "723c25ce7c3fefbf54f9d716a9ec6e85e6d16b9162528c7cc6e993bcb158fc28"
+      },
+      {
+        "scaffold": "open Source (Addr)\n"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "sha256": "9ef0605985c8911bb165fe547c69558664c5ac4d52a60f43b3d5d9ad3a628b4c"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "2f232251f9766c7501a5aee1e208a84cbff04bea81d854bd812b56c9f6b063a6"
+      },
+      {
+        "start": 18,
+        "end": 38,
+        "sha256": "0d63383dfd2854e8e5e35a9704faabf7c40dc85a26bccbfa0a5be15dcb46fc82"
+      },
+      {
+        "start": 38,
+        "end": 52,
+        "sha256": "149f49f52c2f10b30b98c20c8705f097ce3b17d24ff2ffc7cfcdbc6a6f76a215"
+      },
+      {
+        "start": 67,
+        "end": 78,
+        "sha256": "30edd1bad2b7afdc351957376ff3886018c91f431c71d6fa6403f76b21ed341b"
+      },
+      {
+        "start": 261,
+        "end": 265,
+        "sha256": "1a8eaf046cb6a46991828202c807a1170e649f2d8745bb8167f8432c7ccd596a"
+      },
+      {
+        "start": 280,
+        "end": 280,
+        "sha256": "3780e079d398d7f9afed17797418f7837909a4ba095af7f1e4a9b69003fa4162"
+      },
+      {
+        "start": 286,
+        "end": 286,
+        "sha256": "73915930158c5ef7cdaa6317f8ccd4603ad6a62030aea4649b98d50d981ff5bf"
+      }
+    ]
+  },
+  "S8S10.BinderSubtreeReference": {
+    "source_sha256": "d8aca3f93929ba9fa48eca36cd28a05625a201e8ad07548b886f12cfac304f70",
+    "parts": [
+      {
+        "scaffold": "import S8S10.BinderSocketBirth\n"
+      },
+      {
+        "scaffold": "import S8S10.InputGraphSocketBindings\n"
+      },
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "03ef5d9b3439f972001999041c4110a8ffbdbf791b23bc61f7c1ea365cd3a41d"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "8d63d72487c82563fd80ccdb9daf5326b0dd43d740ed4cf45e53c20ff372c9e1"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "sha256": "5061d4c2d8819b99980576ed7c9f87ed2b8c6285dc72017c2151b85041af80b1"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "sha256": "1d2e254361ed795cbe0ab3a0cbe3309ae99355a1bcc74236fbf71c73a7da1771"
+      },
+      {
+        "start": 166,
+        "end": 167,
+        "sha256": "b3af6920c80dafa58d2bebbbba82f225683c76f9496a4db1d20f145e6db87d95"
+      }
+    ]
+  },
+  "S8S10.BodyReportExtension": {
+    "source_sha256": "bb6be06124822c253f71ac6815b2c84207a62cc87a62faedca3c32972645b353",
+    "parts": [
+      {
+        "start": 1,
+        "end": 2,
+        "sha256": "dee4df8438fc46e8a95934f71dca721ef1201fa14fd4d136fc8cb2b3721edcb2"
+      },
+      {
+        "scaffold": "import S8S10.GroupedResidualReports\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "6bc1f5cec074340b2e0cbc4a93d5b4dc121c9fa2e14b404625f11dbaa21eeba6"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "sha256": "d5df218fd62fe000a40c03e57e8219617257512368480078e0a4764c8bce04e1"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "sha256": "0ba5a356bf1923baa5730183813b9e54cffa596c808e61f47f281e3c2e33f666"
+      },
+      {
+        "start": 89,
+        "end": 90,
+        "sha256": "a6cd45e3a52dba8fe9e949c38c21838db88a6fab799962cf318605cb09d4068d"
+      }
+    ]
+  },
+  "S8S10.BodyReturnDomain": {
+    "source_sha256": "6b4d541d50aafac581b4b769a5fff2372cd45b21d0dda389f79ceef4b846a8ee",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceSocketPins\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "dfdc64e6b1d86ebb4231a3c6d60e018c3e1fa81c3ad420ed9b897fc61dae75d5"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
+      },
+      {
+        "start": 66,
+        "end": 71,
+        "sha256": "753b8792582c41f3d826b984e7035a704cf6595632a298aea84fdf66add6741e"
+      },
+      {
+        "start": 140,
+        "end": 141,
+        "sha256": "8e37f1e506753d63a476869b67b1d571f9b43924acc8f975b70d5455168c7fe9"
+      }
+    ]
+  },
+  "S8S10.BodyReturnExposure": {
+    "source_sha256": "4f2c9b801f66cd20c990f7eab32d2a062fa236ead1ba67e8b59e67ef4054848a",
+    "parts": [
+      {
+        "scaffold": "import S8S10.MultiOwnerBodyReturn\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "3adaec7129b812ab45b74e0ce94e766de5cc64314780a5b579192c7eb6d5dfe5"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "sha256": "64c0b0213ad520df9939e243860a2de79f977ce519e71af88d6d006c19b7b46b"
+      },
+      {
+        "start": 16,
+        "end": 38,
+        "sha256": "997948e480c10ccc4b8c90514db29adcc0c4726aa799dd0f6a340c7ff0e47d44"
+      },
+      {
+        "start": 100,
+        "end": 101,
+        "sha256": "2d5432a1740081ac0412c763e2bb3392d9015633e9f27ff260d074bbc95dbfa0"
+      }
+    ]
+  },
+  "S8S10.BodyReturnPorts": {
+    "source_sha256": "8aaaaaf8d482b1a298d7a28e73f78fa039f05b611f4b973cc28bdf7e9eefffc6",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceSocketPins\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "25082134beaa23471a528c49549ce72e9aae7a8143749837448730534702146f"
+      },
+      {
+        "scaffold": "open Source (Addr)\n"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "sha256": "343140dd45d27a2cc77e9acb6121dbbb05aa3e76d5b700aef2bb6422c83b20e2"
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "sha256": "143ea68054403eb86227ad0d89583d18496e4ab6766df72b3749f023d7598041"
+      },
+      {
+        "start": 79,
+        "end": 80,
+        "sha256": "f55ddd32af9c954e14b9ba6676d5924a6b9ebbadb007c0185017f18ce38a2cdd"
+      }
+    ]
+  },
+  "S8S10.CheckpointCopyWords": {
+    "source_sha256": "1b7ac8403634cef79ec17395d05b8d68bab520359cbf0dc032654e8dff9c740d",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "4dac56d3cabdcca6a534fed96ae18807969005f98adaa36905db354c8eeb5194"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "bfb4463cce88a2a1619d4244cd1453be0389d7a81b726bfc01fb07e9eb73bf9d"
+      },
+      {
+        "scaffold": "open SourceMarkWords (origins code)\n"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "f1ebab6c47c79ec8ceada04364ca18e0b4128e150d94f858d335e8be56f03db3"
+      },
+      {
+        "start": 92,
+        "end": 95,
+        "sha256": "c8e1235ae19337dc620a4f213c5bc98e6264b0fcc3b006f2a158262394cf15cd"
+      },
+      {
+        "start": 138,
+        "end": 139,
+        "sha256": "bf290ec8f2a87fe134d04f4c20d7a0cb3bf5b1c3d6ffddc76bfaf8566147096b"
+      }
+    ]
+  },
+  "S8S10.CopiedProducerReports": {
+    "source_sha256": "12c88a78c5517b0d384f59d3a0b428ebc6a8506040b7d211d5a47f5796f12908",
+    "parts": [
+      {
+        "scaffold": "import Lamping.Lambda.CompleteFamilies\n"
+      },
+      {
+        "scaffold": "import S8S10.DynamicCopySockets\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingSourceTableReader\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingProjection\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "582b484009f1fd174c09c8f1450a89dcc9462a2f1ebaf54aa74cc4e833713051"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "f79ad5d8746755637e8a40304a8a372ca445b616ab5a95ea7ea891f035140c65"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "c4b259d6969b2ce11f11d1a482e0e18f22fc714e2fb3525e4b59bbb4abff7d3e"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "sha256": "8cdfdc872e1a4886573164c5662e5196343f47cc74ca87b0275739d478f2547e"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "sha256": "4a39ca638e0853b25a0a25604f4e7fae35e62c158679957321edac35cdccb9e8"
+      },
+      {
+        "start": 117,
+        "end": 118,
+        "sha256": "c451d4042eb2d4131f76a78cd51fb4750525cee8016a528189f0cad9bd1d4594"
+      }
+    ]
+  },
+  "S8S10.CopiedReturnCalls": {
+    "source_sha256": "d72195fe59cea4d6c88bb2741d327b13bdb1f1e2169f6fb83954203eb600302d",
+    "parts": [
+      {
+        "scaffold": "import S8S10.CopiedProducerReports\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "8e971788add3eaec492ca7b65cd595fd5ac9eb32a360d0902d7ffd71c47faab8"
+      },
+      {
+        "scaffold": "open ProducerBindingTransport (Key)\n"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "c25a178f871730d1afb8a02e8d7bcea6adee5c3ddde9c8f3ada7a16ef307288c"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "sha256": "54e1ee4ec1950524a00f299d088d9d39ad2d62cd179f8f18f178e0cb89a7f256"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "sha256": "672fea31c31c4eb2f93f96ea336c30bb442492b46a3fcc7c863b5c1962fcb3df"
+      }
+    ]
+  },
+  "S8S10.CopiedReturnReference": {
+    "source_sha256": "2813fc0f8a4f5abc1eed490196fac5ca59e8f2fe9ce17cd832a65bbd7730e8df",
+    "parts": [
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "45815f93e77a6f8e7c9edbc0074110d1bf2a823a58ffa9d5aa1f0a3721398dcb"
+      },
+      {
+        "scaffold": "import S8S10.BinderReturnReference\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "e576a45c49e44ff8630fe9c6f7904977dbff265ea944ec5a6b6fb0866c8de569"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "sha256": "162ce18c686c16a0cd04d2752aead920eecfe2568f9dce2eb32dca9a0b6b2995"
+      },
+      {
+        "start": 128,
+        "end": 129,
+        "sha256": "31ec94312e22088912cd741515d02cb9bd0f1ecb7a3f0f09e0a05b500bdd2a3e"
+      }
+    ]
+  },
+  "S8S10.CopiedSocketSources": {
+    "source_sha256": "97d69a92acc12955855c3ad114ee6ece82a5e0c8509a9bff776ca9d1a0a1a387",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedRequestOrigins\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "8b29d5af0c15a4ef6226cea8da16eb7860dd55eed4b8456a74c850b0757d4695"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "sha256": "9108d87a86f429b141cebbeeac75066608b1f36cdd83bd8389c969b47e7cbb73"
+      },
+      {
+        "start": 125,
+        "end": 126,
+        "sha256": "25f5d3e5a63a7a1361f56cd15931576eade7408d56c06c8800bc2903281e14d2"
+      }
+    ]
+  },
+  "S8S10.DescendantWindowSpec": {
+    "source_sha256": "5846570e5b50bc9a5478a4d66be245929ddc5c18e21918c91d7f0362e37bad74",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceReportSchedules\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "4a478a78ae1889604b331155a3dcea29f54260ee54a6d92d0e406abb720be55b"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 36,
+        "end": 38,
+        "sha256": "ecf684428232e259482ef99db2ff176c24ad6ecea871e1f0b0976fab67688ccf"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "sha256": "16d8abb5ed5584cec4b0838f8302af55dfbe4eaa212370ba39fa44dccf969f1b"
+      }
+    ]
+  },
+  "S8S10.DynamicCopySockets": {
+    "source_sha256": "db5a6f66ebbaf951ae695119872c61063621796b053dc1363c54c323c90f5412",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingProducerPorts\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingJoinedPorts\n"
+      },
+      {
+        "scaffold": "import S8S10.ProducerBindingTransport\n"
+      },
+      {
+        "scaffold": "import S8S10.DynamicBinderPorts\n"
+      },
+      {
+        "scaffold": "import S8S10.GroupedRequestOrigins\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "3cd79bcfca40dc912f62fc66ff10e7073cf6b783035e53322a2c56630d186903"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "bfb4463cce88a2a1619d4244cd1453be0389d7a81b726bfc01fb07e9eb73bf9d"
+      },
+      {
+        "scaffold": "open SourceMarkWords (address? code)\n"
+      },
+      {
+        "scaffold": "open ProducerBindingTransport (Key)\n"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "sha256": "00985e14e22c6dd484b96e3f6440b0e75cc7a3c78612d6086ac6fbc5aa520c54"
+      },
+      {
+        "start": 17,
+        "end": 74,
+        "sha256": "91ab1466470cae90926a13f21416cba8f39b13d15a58f6c90e7e2fadf8770566"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "start": 78,
+        "end": 103,
+        "sha256": "dde43025b21dea81077441e4fd29adcd1e08194c08b4e19b450ee548e30e9150"
+      },
+      {
+        "start": 249,
+        "end": 249,
+        "sha256": "ed63dc809d2e3cd4b0f8d4f2b6aa54bc32c84f20493720691c9fc34d4197da49"
+      }
+    ]
+  },
+  "S8S10.EagerBodyPins": {
+    "source_sha256": "9b3102b93c3836bf4c48673f36820be0c87c2b83b20df9cf0f3912d0ff456025",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedResidualPins\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "3c2eaf6081c12fd8fc8ae2fc690bfb93a2aeae5fb2944b34e9a20a982b7f8365"
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "sha256": "405f3fc8d4ccb65a6b685071ee863f7885e0fe6eb86e6d239957bb9d18d2a0cc"
+      },
+      {
+        "start": 16,
+        "end": 37,
+        "sha256": "afb812c6ef794f1191df891c99404dae17ab6103ea389dac1fcfed676085a583"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "sha256": "40fa087b38936dc0a554d0c5f15d89f8aeb70a28f24a2078e041ef6581039dd6"
+      },
+      {
+        "start": 76,
+        "end": 89,
+        "sha256": "f934818c331d210adb82aca4a92d9c31741bd7d75ee38620d0de4cc3a94926c4"
+      },
+      {
+        "start": 135,
+        "end": 155,
+        "sha256": "b188dd452e9921ca5b4dbb4956779592fa6d1dd6ccbf399347dd0ef3949627ad"
+      },
+      {
+        "start": 291,
+        "end": 292,
+        "sha256": "730060dd2acc507f08c6084ae790ffbba2b168cdd18520e7a5d42bdc8872c17c"
+      }
+    ]
+  },
+  "S8S10.EagerBodySources": {
+    "source_sha256": "0ee5101d2b6b2116bf3a9e754a093c68e26a8ae37bf26dade4ad7a32493d35e5",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedResidualSource\n"
+      },
+      {
+        "scaffold": "import S8S10.SparseBindingEvidence\n"
+      },
+      {
+        "scaffold": "import S8S10.CheckpointCopyWords\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "3c8229bed024bb76d75b39da033df134cc2417682025f5e675666f0f8014a501"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "bfb4463cce88a2a1619d4244cd1453be0389d7a81b726bfc01fb07e9eb73bf9d"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "d35fd53b0685fd962e0eb80d16be4005e06d6dc692765b90c2798f86c1a6374d"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "723c25ce7c3fefbf54f9d716a9ec6e85e6d16b9162528c7cc6e993bcb158fc28"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "sha256": "0cf2402933c20c0952fef62af84984af0f731d158275c2527bbb9fd2b7761631"
+      },
+      {
+        "start": 30,
+        "end": 33,
+        "sha256": "2df5d518fef51693a509a63916351ad2e2e724ac16958bdf4731686bc9af3eb0"
+      },
+      {
+        "start": 191,
+        "end": 191,
+        "sha256": "6885ecac6514181ba199feee9de08c8b5d781b0c9fa045e151c0fbc239ed1ff3"
+      }
+    ]
+  },
+  "S8S10.FirstForkCertificate": {
+    "source_sha256": "1c492283867872375763a462c972ab4a0ab1caf9f2cd6aeeb8c12db3d8e5823c",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedSocketDomain\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "c3188c9dfcde5b65fb95288b33c729a61045cfa46ddb0247bec39634b5d645ac"
+      },
+      {
+        "scaffold": "open GroupedLambdaSockets (locate read cells)\n"
+      },
+      {
+        "start": 16,
+        "end": 16,
+        "sha256": "e47a6a627b4b63e06aa30bc157a370f7aa622c621d3cf54e387bfbd1ac46b758"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "sha256": "2a9b47fe1ac064821c9eecf29ec97de62c374a94e6bb230560b06ac4945b9c06"
+      },
+      {
+        "start": 146,
+        "end": 147,
+        "sha256": "53578cecf00da591802be67078239118a6576bf94756a8fab406aeac5b3f76a1"
+      }
+    ]
+  },
+  "S8S10.FrozenSocketOrigins": {
+    "source_sha256": "2a6c83feb501da115dc2901894c2fd2f3eabcb45d2e6108419ffc3c31a3287a0",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceSocketPins\n"
+      },
+      {
+        "scaffold": "import S8S10.SubdividedSourcePorts\n"
+      },
+      {
+        "scaffold": "import S8S10.CopiedSocketSources\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "293b4ecffef8e9ee439d40aec4e67b88db2a62c22ff0e4ff614b2c6162dddd2d"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "sha256": "a6efda9254e9e61930a6842b6c8a60c65f9d0792e72da1a0cd0087f01f0b8ffb"
+      },
+      {
+        "start": 14,
+        "end": 51,
+        "sha256": "63251336ff2dbe2379da013dadcec8016fdfe68fe0b53e77731abd0f9cd97e98"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "sha256": "3cc8f0963c4f63b8a54816c16c89b3d4cf8eb4590e5f147a9005069441da2e85"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "sha256": "322dac417f2ee778276be4017f9872745bbcfce83b3bd83db7a04dfea4f75515"
+      },
+      {
+        "start": 151,
+        "end": 151,
+        "sha256": "24d4c8c1609ab83c14c17ab0b3f713005900c84a6a58e619fc7a4b23381ec96d"
+      }
+    ]
+  },
+  "S8S10.GateChildOrigin": {
+    "source_sha256": "0c03f07c467345514b8fe80d650525dbca746df5fe47dbf4fd5c8e1335f44a79",
+    "parts": [
+      {
+        "scaffold": "import S8S10.EagerBodySources\n"
+      },
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "9c6ee9f62e163bddfd19a3f5ecdeed9a8536ccf6307261c41c2f57f1dbe1046f"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "68b6dbb8fe5a9a771e0902ab91269ab6419f7f10657843eefd3ba7506883a1b8"
+      },
+      {
+        "scaffold": "open Development (Marked)\n"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "723c25ce7c3fefbf54f9d716a9ec6e85e6d16b9162528c7cc6e993bcb158fc28"
+      },
+      {
+        "start": 101,
+        "end": 103,
+        "sha256": "df8f1259fe3c1973f4398211a2fb52d6a21a02c5cb650788a920a86f6aac5168"
+      },
+      {
+        "start": 107,
+        "end": 109,
+        "sha256": "f6d45e8ff08aca29c4d211a2f100570ca5481bdab985acfc369063ec842bfc5c"
+      },
+      {
+        "start": 196,
+        "end": 197,
+        "sha256": "49eb85500040e40699b76929f16e44bc5e372cff200453ce3017c4e69e48e02d"
+      }
+    ]
+  },
+  "S8S10.GateOperandFront": {
+    "source_sha256": "1d2bc29ede93f90dc0f04be57d3757b243d228d8222eb58da539b0ca4150866f",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedSocketBirth\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "0b706b2b67134f28262f53464191a9d2bd3590a3b97deb132d7e62bef637e38b"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "sha256": "c41701661f69a97b52dda4a8de147a33623b3f0c95e19097c8a5ac17d910dc52"
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "sha256": "1735d7d07e81dc16310e08583834888a5141f0d48473feec0f9b6e0aed1593ce"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "sha256": "0c79dbb207ec1c1601faadc935179d72d78e7710447e67b1fbdb76079775b4a7"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "sha256": "af95325ddcee0e0653b4e6ffd804541091762b3c7218cb117a8bf6d5805caf5d"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "sha256": "f02b06f473f6b76b884fa14eb3e6eae3654207f8038fb48c9328be7ecb545556"
+      },
+      {
+        "start": 230,
+        "end": 231,
+        "sha256": "4c2988a3cab4147d1d35f89a8007544d3637703c486302808070ba8a7ae9e97c"
+      }
+    ]
+  },
+  "S8S10.GateOperandSource": {
+    "source_sha256": "f5124ca67432e4bd1a8fce42374c3c4a595c87cf1142edc6d60fca3c8ea33b53",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SparseGroupedSource\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "9d3c6a5dba7ccb254e15b0a5f4ce492b2a3cd34f550acf9b168fbddb7299191d"
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "sha256": "589f65b320ceaab7591330a8ef6c26ffa4081f7f8ea767cd52e791ed9b5c3395"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "sha256": "657ae15dc189fbf4ad1cf7f9a42c3607f4543023c2e99f2a98e8a5e2b5628538"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "sha256": "07931c41f2fffa981c54926cbb27b56cb61d7d973edaa7551eb0815093373e4b"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "sha256": "f5b5d8f60ba8edb81da64d79b979848c9762447eb992a61ad5e8a058f63bbc12"
+      },
+      {
+        "start": 256,
+        "end": 257,
+        "sha256": "9836e92f564600bea3b9d2a31f3c784cb25bf3cf19f972605a68b1e3e593ae8b"
+      }
+    ]
+  },
+  "S8S10.GeneralPortReference": {
+    "source_sha256": "e5e65843d54ebe213eee5351919eb7097fa919e7cd79fb20a5ee9914c8d63e0a",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SparseReferenceSchedules\n"
+      },
+      {
+        "scaffold": "import S8S10.PortHistoryDecoder\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "a1e25c1a1e41376d2853040a9f6d77867a87786c5a5ac2154c013a741bf43edf"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "sha256": "5061d4c2d8819b99980576ed7c9f87ed2b8c6285dc72017c2151b85041af80b1"
+      },
+      {
+        "scaffold": "open PositiveReportSupport (confirmed)\n"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "sha256": "beec325d153152b2252138c8fa11f6201ad1fa35cc18e462de8833b3c68033c5"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "sha256": "bedffcb36d0c4f824c486a2d6c485c2f99b79ba01969d0151ce6390792773900"
+      }
+    ]
+  },
+  "S8S10.GroupedLambdaSockets": {
+    "source_sha256": "f9570b5464bf7c71fb1e5d00eed34bc0e7d3605a47e29aaa6e2f85b7449dd034",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "0d7dbcdd72f405201549aca90aa29060086615f6cb3bc8628144c6cfcff21686"
+      },
+      {
+        "scaffold": "import S8S10.FrozenSocketOrigins\n"
+      },
+      {
+        "start": 4,
+        "end": 88,
+        "sha256": "68e3da167312cc5e84fd052f8d75b3b648bee791d594cb99d7b8b3809c95eeea"
+      }
+    ]
+  },
+  "S8S10.GroupedResidualPins": {
+    "source_sha256": "0b0d185021737b316af5847040f34a4882ba87d3b1904fb15b1b112977c6abc6",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedLambdaSockets\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "662431ca251f30c7be4428116bd0c71ae823f43dbb1710d26991556227787c5d"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "sha256": "f9410c06a1ac7b75f974c37f4db755b7eed98aac50757e961b754956d0191b31"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "sha256": "acc72ad034181322e66ebfa4fe72cd9cf5dc6d1efb0517e76f9c4f0456032ffd"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "sha256": "2d52f3fbae3325a896b0169c8c95a6417c8cf38407d0446d3cf8809c1ed1efa1"
+      },
+      {
+        "start": 91,
+        "end": 112,
+        "sha256": "531332b3351bc4b10c0dc0017710258ac94b308711a1bd1a478516a923aa2bc7"
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "sha256": "80e92172f2813a354078a5aecd9f782f74c7302c807a1c85eceaddcd1bf08eef"
+      },
+      {
+        "start": 165,
+        "end": 171,
+        "sha256": "5bb9c9609d4aa14d2dc7eb5fa94f3d8dacede9ab5ebf09a008b18c6dd6eb4281"
+      },
+      {
+        "start": 231,
+        "end": 231,
+        "sha256": "3a180756f8525c20ebbeea183e3371faf3302c6bef0f8d6d1d02299bd8286ffe"
+      }
+    ]
+  },
+  "S8S10.GroupedResidualReports": {
+    "source_sha256": "0e0014fa64f1bcc74296eb47d508b60075df4a19777594fb3477647b4f311ef9",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LocalCutHistory\n"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "sha256": "d7bf5027a7602a8a07933aabc1dc9bb016649f8272337756c55c00c3a2b400b1"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "567ff324965c2e4938bc62a7d9c1a1012d9a4ffeb30099d442b14d3c132e8b9d"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "c4b259d6969b2ce11f11d1a482e0e18f22fc714e2fb3525e4b59bbb4abff7d3e"
+      },
+      {
+        "scaffold": "open GroupedResidualSource (cells)\n"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "d00ae562bf3bebaeef17bcd4e0e5054321ee270e21a37c2c6da6d311f4e4a0cb"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "sha256": "a5b88994a307f36263e92517870e8afea908ba2bf725555cf13c511f8ae9fc89"
+      },
+      {
+        "start": 92,
+        "end": 93,
+        "sha256": "92f6c212008b0b92b801effe8efb0d367f80458371be27d5c84a7bbadec7a15f"
+      }
+    ]
+  },
+  "S8S10.GroupedResidualSource": {
+    "source_sha256": "cc072e27ec623876f67b77ef2a808029f21c52a6681d8b67d38bac38142cf823",
+    "parts": [
+      {
+        "scaffold": "import S8S10.AffineReturnPorts\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "2ad9245d502fc757496e41f4978f273e97dfacc9d1f612949ba8450f4cd6a8a0"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "sha256": "eb2de024c372997c63e2f6b90eb58e7368e9152089761691e3594654abe205cd"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "sha256": "0d48d6383b9cffcf475a9be1978c48adfc2ff81aec0a72484c085d39be1ece6d"
+      },
+      {
+        "start": 16,
+        "end": 30,
+        "sha256": "40965c725858fd8e518ec2e0c36b43c42e78c554f4d322af2009f6a63dfc6246"
+      },
+      {
+        "start": 162,
+        "end": 163,
+        "sha256": "db3816a4ce60e2b6d8131fca50e012cd274cf87be3cc2aaafe5418ced4a5a611"
+      }
+    ]
+  },
+  "S8S10.GroupedSocketBirth": {
+    "source_sha256": "ca7f778b4633e16ee4333c315dc3acb2ca4f18a4b0021e5506b72eed12229d06",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "b41e88b6b681525b2dc7f68f34fcd071c68902911deaa9ae757ee1bf50a9470b"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "4d36385d0422d9732c5469ad354d3a8516d5f816ffc9743dc86c9102ced1509a"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "6d4edd1f92726f68100444c6579c855190e79e540f85fd1acadeb2e7d3b48c97"
+      },
+      {
+        "scaffold": "open GroupedLambdaSockets (Axis)\n"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "sha256": "a1e8795ce3fe4776a3a0f4db29ee9ebf6d61becdf129c76d7ace4bc6efef7b18"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "sha256": "8a4665b05f8ea78309344ffa902dedda270def79adb32169a93745b9234679af"
+      }
+    ]
+  },
+  "S8S10.GroupedSocketDomain": {
+    "source_sha256": "ffb519028126348605990f4e099345fa445c53a2fdcd39d6365afdccae8577f0",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "b41e88b6b681525b2dc7f68f34fcd071c68902911deaa9ae757ee1bf50a9470b"
+      },
+      {
+        "scaffold": "import S8S10.LambdaSocketGeometry\n"
+      },
+      {
+        "start": 3,
+        "end": 126,
+        "sha256": "d61331e386eb1bc4432bf27c731600bdb3c99808dfe85ab56c94193268cd11a8"
+      }
+    ]
+  },
+  "S8S10.GroupedSocketLamping": {
+    "source_sha256": "54b3f75dd881e26e5370f3787cacad487304c722d6c4ebd8c18f83f1de5562c7",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "1b2a80ef5a75baeb0d1e74b83876023a31dfbf065fbf733295214e00b7b5f714"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "3b45d2b99ad47b11921d18e9e5181207664cfc58b4499aa1b7e6b666e747f37c"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "sha256": "7f3ea271a0901e532fed5660109a3bfb90a06003b77452970b1bd8318394c23b"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "sha256": "9f7099c4336bafad68c041f2c95fc8b2453d5c46c7d239c6ade2752f318f4bff"
+      },
+      {
+        "start": 34,
+        "end": 36,
+        "sha256": "6920df69934b881440aa15035f9c993f2b01a535e146f20570bbdfa2c85c1fcd"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "sha256": "208036f2580371eaf0dd7bcdb649f9da0d8b152485a40c076cf92b4b58a3dc99"
+      }
+    ]
+  },
+  "S8S10.HistoryWireReference": {
+    "source_sha256": "660f523de41a66bc6e2cc4b53942f32387b0e7547a3c941651de331ba81e8333",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceVariableHistory\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "3927b6de1d20136596c4ef9b9d65a4dfee8e13dcd05120a2a516424c96e0b50a"
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "sha256": "a1e09131ff34fa5fc567cd3055f8c4ee8afa54adf663dbb49906574851491cbd"
+      },
+      {
+        "start": 17,
+        "end": 69,
+        "sha256": "9e4edca95e2d580abe8ae809ccdc4b777b5b9a345287150092e579acee241092"
+      },
+      {
+        "start": 110,
+        "end": 111,
+        "sha256": "e9b37d41ed35139eb9c74250115254930da1f01a0a3196b48ab1846c7b418d56"
+      }
+    ]
+  },
+  "S8S10.IdentityCallerWindow": {
+    "source_sha256": "651591ba79bb2d7ddab80d46c46182e995a3005eb63152cff4d203f7cc4ce5af",
+    "parts": [
+      {
+        "scaffold": "import S8S10.BodyReturnExposure\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "4de1d6fb441be89a0c2ef7468b2ccece853dbf4af62e8931208020e4b4b98f45"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "sha256": "cdd6fa38d06164b6afd0c1ba3db26f04dd8b5241cb37687886af4f2ad84f8240"
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "sha256": "42f80ae7b914fff1cc49826d20f67c6958095c7b1848d65e4bcf2ae52c77f5d3"
+      },
+      {
+        "start": 56,
+        "end": 75,
+        "sha256": "600e535f348d4f98997efbf1dee3405e59cbf8cfb18275fe680803e75d99ea6d"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "sha256": "eaf7629ec830dc99cad58051e588281999becc64d99e9c32a6b5bf5b62f52ceb"
+      },
+      {
+        "start": 101,
+        "end": 102,
+        "sha256": "bbda133a6b95552a968ecc6fb05bc1632ddb6904fd10b0d0df0bc5965450a682"
+      }
+    ]
+  },
+  "S8S10.InputGraphBindingLookup": {
+    "source_sha256": "f6f5d13f52c6aeb2cce664bf7f48c5a67a47bc7f7222f9a00e30c3c3c3086c13",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "0667a3835cb9c036aabf45e300026d59a5a867c112c7b7fe5966197db25a0d4f"
+      },
+      {
+        "scaffold": "import S8S10.LexicalSubterm\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "fe4551a61c7bede3055a3dfbfd4037c190bd219a1f57c6ff7d140e973abc10d6"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "sha256": "74612e9df1d3fadcaefb13f8931f8cdb75a60e878e549e2336410faf88d23060"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "fb051eb0b6cbd2dd68fc2a8da08e4e6df8639efe1bcb1bd441cc1314df91c74e"
+      },
+      {
+        "start": 17,
+        "end": 49,
+        "sha256": "74d6167e211cba0aa0dc5d348ac698727823962def5d69e01685d3c5beabeea4"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "sha256": "603a10f5552ecf844b083327426a0c2e28fb92d88e7502418a7c5c7a107af8ce"
+      }
+    ]
+  },
+  "S8S10.InputGraphSocketBindings": {
+    "source_sha256": "a791cd8675e1e79ae0f384f7a28a143404e3320a6c86fedb67f5eb079508b062",
+    "parts": [
+      {
+        "scaffold": "import S8S10.InputGraphBindingLookup\n"
+      },
+      {
+        "scaffold": "import S8S10.VariableHistorySeed\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "2c1c20c7d007fefb61cd58f9d67717b06fa9c1d8acf3a520fa714047ce4c5f70"
+      },
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "4b9a43da1e51f741ecdcde3bd8a900cec8c2c33b5ba54fdea9af3e4707db46c6"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "29a6e2b426f95f24064b8cdd64a7e7255f5d35206bfe1288bfd140a5ab1008c7"
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "sha256": "1b55ba2afe10f13e89a968f08bcc9a4e82dececf6cc282f777654537ef134f09"
+      },
+      {
+        "scaffold": "open VariableHistorySearch (State start advance)\n"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "sha256": "c69eeb640756fb929cbc0d53be83c1f790ec62ce310cb7bb0e2ce89e444f4a75"
+      },
+      {
+        "start": 22,
+        "end": 26,
+        "sha256": "ab0535895f68ed9e7490867912ba0a1a710dd27c83e55350e433405f4c3e1c9a"
+      },
+      {
+        "start": 49,
+        "end": 58,
+        "sha256": "166e1b3205305b510e6cde9ffe5b0a970f2916a74703862fa33567bbd3dbcdbe"
+      },
+      {
+        "start": 61,
+        "end": 69,
+        "sha256": "6a473261c7df9d21aac109bae64550ab8ccc14eb22590b34195783e3af0cc858"
+      },
+      {
+        "start": 82,
+        "end": 86,
+        "sha256": "3f3abbf0dee41eb82d89d9f5b2523f63009429ecb7f57e9e804900ae33043c9c"
+      },
+      {
+        "start": 94,
+        "end": 97,
+        "sha256": "adcc4470cd76739e1eab6057264f697e6fb7f87acebbce13a1d2642076bdb08c"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "sha256": "8fe8b23ec8669763d9e92795073a69d1b3c462eac3d4dac2ba4b9c7d7c1a9030"
+      },
+      {
+        "start": 123,
+        "end": 124,
+        "sha256": "242371e4c5352d656c1b642a430cb7238a42f83783c3b8a8299d8d5cb15a098c"
+      }
+    ]
+  },
+  "S8S10.IntervalSocketResiduals": {
+    "source_sha256": "34b8aa850329e0775427129f003f65d2cebbb52adc04d7306103f463d354a4c7",
+    "parts": [
+      {
+        "scaffold": "import S8S10.FrozenSocketOrigins\n"
+      },
+      {
+        "scaffold": "import S8S10.ProducerBindingTransport\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "e002173febf1139a990f59ab1644ffd45733638ae2d7177bcc66c3e9ee296198"
+      },
+      {
+        "scaffold": "open Development (Mark)\n"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "sha256": "44a47437186728dc73b1d7c4d9d9bf325958228ed490c93b93d66d795de5c7e2"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "2f232251f9766c7501a5aee1e208a84cbff04bea81d854bd812b56c9f6b063a6"
+      },
+      {
+        "start": 13,
+        "end": 46,
+        "sha256": "4a6488befad46408e7b9cdbf2b7512f865d20fbde455a1801f83ad1b61ace8a2"
+      },
+      {
+        "start": 160,
+        "end": 161,
+        "sha256": "899e4c675aa02b5fead08bd92aa2d6d442e0f10357829590aaca07c7584de1c9"
+      }
+    ]
+  },
+  "S8S10.LambdaSocketGeometry": {
+    "source_sha256": "29caa7a15a981bfeea891ec911a367cc306138a026f3d43c0667783b9b7900b0",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "08651e16634c4f10d9f2a54b79882b9fb463d887a201d5c6f923ae61d6362623"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "06acef22b550670cecc60eaf8a05234c1e62a1e524432db236c9a422400f51a3"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "sha256": "7fcff55f7f2f89fd757bf6bad2b65096f9e12348872ba5ab4a15c0748d16ad24"
+      },
+      {
+        "start": 33,
+        "end": 66,
+        "sha256": "a9a5078549bbb673a16bcf345e3c946910dd7240250e1be0016fca0d68cd1949"
+      },
+      {
+        "start": 105,
+        "end": 106,
+        "sha256": "f5457d962be1b631d1d4c6e712058e1e4406b4b88d456348b8ea6ea017f7cde0"
+      }
+    ]
+  },
+  "S8S10.LambdaSocketRows": {
+    "source_sha256": "1ff6d3ca03db5b4bf68a411d6623c30ae22558578addf1cb26ae00cdd26761cc",
+    "parts": [
+      {
+        "scaffold": "import S8S10.VariablePortReference\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "e5deeae5eee7bc5a0196c334d0048fffd28ca718bf74e81f5ad7dacf82d9ca83"
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "sha256": "0d74a50483a94873ce19adcaab7c6685f208be6aa5419514513b42e22cdb02b4"
+      },
+      {
+        "start": 15,
+        "end": 80,
+        "sha256": "6936697d257aaecf4750dbcb72e05133c8b0554df76e6e9774fb0c913a77415f"
+      },
+      {
+        "start": 83,
+        "end": 105,
+        "sha256": "3ad585a956f9723c4f1cb24e1e06c4978851bb381f69cdf1b5d28ce397f7efa4"
+      },
+      {
+        "start": 120,
+        "end": 123,
+        "sha256": "0b4eed0f888b36395379dc9bdd4c73524598b45121b3ad7b2884c30ff41a5f79"
+      },
+      {
+        "start": 123,
+        "end": 124,
+        "sha256": "174ec7bc31ad9f399ed85c6a32c4535778fed1e46e2d345798e67b5ecd463a5a"
+      }
+    ]
+  },
+  "S8S10.LampingBinderCut": {
+    "source_sha256": "3442095f3b4961d27c7cdb96db9084e4ec0627c373923f7b68e9a302bc7197d5",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "c2a580cd9ba076240d65ec2c735daa798bdadc31b3b5f840106506b3ab3e253f"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "565c1bebb89fd41c7733223fb955d2ec253695ab9dc4ee07faf73232dd8675ac"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "sha256": "de177636017c62608eb1fb9a1ac16663d766504927c314daa9b60cd41db56cc7"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "sha256": "5514cc1a090a40cd74d9ac0ccc7a500d651da11a49665faadf8605c99c3ee542"
+      },
+      {
+        "start": 14,
+        "end": 48,
+        "sha256": "530a3275e5908c3b263179ac8d74f8cb61618a17c8ba0f830202f34d9657b5c2"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "sha256": "8c31e858afefef7cb1febe8660c912b499a8f1bc2c92f69287bfe840f98f71d1"
+      },
+      {
+        "start": 168,
+        "end": 168,
+        "sha256": "fc609d1f720f98383debcafb6474db3bfa0846912b3d101906c21250c6fe9bc9"
+      }
+    ]
+  },
+  "S8S10.LampingCheckpointWires": {
+    "source_sha256": "0cba10a37701586315c5e576d7b4b5428daf150a3d356607512d9db89d3534cb",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "fd6869fcc3feddb37224718437e3275f470de533df13de4761766218171056f2"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "c8bf711c3dd45dd18ff5460fbefb0c7ed7fc4cb57ed0fb8e561a788f8330c1b1"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "sha256": "d830331503a6234688ced472d0c1ee941f6a978050954288832c631dd278854b"
+      },
+      {
+        "start": 15,
+        "end": 102,
+        "sha256": "c336fe2ca11f22c2472ee9482cbcc6125818e9ce87bfc7e80e5cbe9c738008bc"
+      },
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "sha256": "aeecc5af0f65722b21958cc0ab0c331ce5d6b03371f3523507e77788d7ade60b"
+      },
+      {
+        "start": 219,
+        "end": 219,
+        "sha256": "c725a761878192a0c542b8a61cea128e36d047412ccc66df80b587390d5787f3"
+      }
+    ]
+  },
+  "S8S10.LampingCommonCut": {
+    "source_sha256": "b5921bc91deb1425d994309fc6d8c8a1bf011b8f18741fe004c04c2418edfe00",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "66102cbecdcb85ebfd6b045d7e47de183d4933056c97472bf4412e88990622d9"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "c38be9ed6e9761a577155530d2c2662e7e570e364f4177fc710f6fbbde1a0d41"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "22cf1fa37463a751b304908482419d6874322b72a94d481bbd2824d659efe436"
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "sha256": "4488ce1cf45e942c3af01dece5bdfe1892d693988ad0a92696a648e808d7b73d"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "sha256": "1702c05d08b098d95cdd50dc6ce2c02464478cd2144e6e1dee0e5830b64e537e"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "sha256": "c13458c03d22c71b6bb537bdb5bab1052eec546c23102bb203d7c15dff102654"
+      }
+    ]
+  },
+  "S8S10.LampingContactReadings": {
+    "source_sha256": "b45301977e09139670d23fa7f7dd447f687e7234d35e9e8f3e25d330a1015b71",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingPrefixObservation\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "7b4f2f133283ecb48963683ed6b221706c318f4269a5bf70be995f711a60b335"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "0726c553818f95e85d263ed94d5580dbe3ee2b0ad12512f5590b1d2d0f8fb64a"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "cce7896c8db6627146ff4607989bf566d4a5494301434815991ce01be8013975"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "sha256": "63fad300f7440889c268a61ba3e0805076de3d625e37ff1d99047628456b85df"
+      },
+      {
+        "start": 250,
+        "end": 251,
+        "sha256": "f664183c445a6a7ca8486122fd4a03695c0882f919b73a02afb2481545bf056f"
+      }
+    ]
+  },
+  "S8S10.LampingJoinedPorts": {
+    "source_sha256": "e9e5b8af3a6b507ffc8845ecb0e72d4863260c29bbb672bcbe87888e14565871",
+    "parts": [
+      {
+        "scaffold": "import S8S10.FiniteSourceHistory\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "9499599156e6c756caecdcea9a6ef4cb2a89772131baaab21fd891ac7d799e28"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "db37f173b3b8aced8e7abeb1c24162fec7c5d34f7ff57fe92914b6a8202245e9"
+      },
+      {
+        "scaffold": "open FiniteSourceHistory (initial addresses)\n"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "sha256": "b3a4b9e5309d7cefad07d434bf8945c1a7a8b9bf8fca0d783712c32ccd232850"
+      },
+      {
+        "start": 323,
+        "end": 324,
+        "sha256": "bebf89215cb70f9982a2a2bdb5f28824ea36e005577212dcf3387d87bda07dd6"
+      }
+    ]
+  },
+  "S8S10.LampingPrefixObservation": {
+    "source_sha256": "db730af2e846770bce0473850ba39d44bbf60cc4e4eb972b5f426be587bcb7ee",
+    "parts": [
+      {
+        "scaffold": "import S8S10.FiniteSourceHistory\n"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "sha256": "9d633c54539697e98e02b5d0cac4b294ccb1cbe2f0a41948c13ca4cd753e9db3"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "sha256": "be5237ac5d9860b6bd3926fa84a1ea858426201ae8a37a700ef905f8644c3e73"
+      },
+      {
+        "start": 203,
+        "end": 204,
+        "sha256": "c4df772c2a9f2b930655cf7d9a64e288e3be4d50707fa8317505e1607a72c8e1"
+      }
+    ]
+  },
+  "S8S10.LampingProducerPorts": {
+    "source_sha256": "edfb4857d771f804572efbce2e011025ce379726539485bb265d0a936a170fdc",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "2d96922f8c888a960e5c67e5641b0ce3afc289bcb1850cf3f18593a7a5aa2d9a"
+      },
+      {
+        "scaffold": "open Source (Addr)\n"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "bfb4463cce88a2a1619d4244cd1453be0389d7a81b726bfc01fb07e9eb73bf9d"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "5f3a06b0cde6eb125d3dbc8d188be42292e63bf4226d35bc62fb9bbee75d7fb8"
+      },
+      {
+        "start": 146,
+        "end": 151,
+        "sha256": "8fbcf4ef6b36bf416113f493c1457b9b5998c6a502ba358bb5c3ce558daf1357"
+      },
+      {
+        "start": 316,
+        "end": 317,
+        "sha256": "ac94d1bcc902be883e830a15e8dba70df9875f79ef0d19347dc93a9228b2f35f"
+      }
+    ]
+  },
+  "S8S10.LampingResidualOrigins": {
+    "source_sha256": "993d8df4cab59144f38752f0481aa4af444676244d4777786aa97435afbea0e1",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "ac7dae28ba516a9c0d4dce9080dcc23ee690ec12dcd7c75b7932d3bf205686e0"
+      },
+      {
+        "scaffold": "open Development (Marked Mark)\n"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "sha256": "0726c553818f95e85d263ed94d5580dbe3ee2b0ad12512f5590b1d2d0f8fb64a"
+      },
+      {
+        "start": 145,
+        "end": 146,
+        "sha256": "4095f2966db66a315296661b9f6f6bf3bc66aa1cd4d43120b95002839e9631af"
+      },
+      {
+        "start": 375,
+        "end": 376,
+        "sha256": "ea0b55110ac78e601c06131e4ada8dfa86d9d9d8a7ef6d1a80e33252355d9161"
+      }
+    ]
+  },
+  "S8S10.LampingResidualSockets": {
+    "source_sha256": "5beb8b4a25abd35477767344cd1ca0e2a9b18ecab51fa06d905435532fa54316",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "c2a580cd9ba076240d65ec2c735daa798bdadc31b3b5f840106506b3ab3e253f"
+      },
+      {
+        "scaffold": "import S8S10.LampingResidualOrigins\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "6096823b00f3f487bdc203189d65211044f3fcc9e92e88a753a09037a581c63d"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "sha256": "8a48a8c43a4ee06965e65ab70376d4bbc8b6acb3fec47e2dd0b49530986fdf65"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "sha256": "ac60540ee4dce7da5c9f829a8908295add618e51aa8620e5d558a114b181322d"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "sha256": "199f95de24ed4f987cef864cf2f6b9c034064a2e768b0a9fc253b3d30f0c4c88"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "sha256": "a3244827d06f4f9b94fba7355f5f0395771a0aa90dd83d93649edf3e121fcf1b"
+      },
+      {
+        "start": 141,
+        "end": 142,
+        "sha256": "665aa7860c6f310a0be12dd29af612315374d4c36d26643f39e33761f1addff6"
+      }
+    ]
+  },
+  "S8S10.LampingRootFanBindings": {
+    "source_sha256": "78768850776ffcef425cb73356cd795e7141a1819214397bc3696e6c98842ce1",
+    "parts": [
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "bc9082f8f5f15cc64b8419937ff4482f4741a1c2b971fda71da77067f7abb158"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "8ed5da4e5cd0e50df57947b846e2ca0a5559a7e03705494409c9725dff02e4ae"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "sha256": "559ff559adb48e7ef7135d55b091e4e55c07d80481ee316ba8855b249762a3e9"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "sha256": "3bc733b1e03460a7bfe1931f77f7d09a674089726ab6c4c918442a1a54d9f00b"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "sha256": "37c5c451bc6e0a68b8fa713b0f9a69dcf005683ff7a58cf78cf394013fa05c5b"
+      },
+      {
+        "start": 25,
+        "end": 51,
+        "sha256": "d4fc697793d6a19a6d47ea7e45ed050f40c556e5c7501c324e04885343aad737"
+      },
+      {
+        "start": 103,
+        "end": 122,
+        "sha256": "0eecff02f0d0fc8c074cbec12febe2f86a1757a63e2e250b87ab6141ce94c5fc"
+      },
+      {
+        "start": 159,
+        "end": 171,
+        "sha256": "c205e14df1bdb4bd856605cc444711550aa3845b58b19e3790742ec424491881"
+      },
+      {
+        "start": 204,
+        "end": 205,
+        "sha256": "e259df505c1bd21ac0fd16a04b59a2edb8d9565d2e20b6ab833a5d3f9cb83545"
+      }
+    ]
+  },
+  "S8S10.LampingSourceTableReader": {
+    "source_sha256": "00b958f489e07428643a0b7f2678a816d8593124acd38e9e331b98f8cdf22137",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingContactReadings\n"
+      },
+      {
+        "scaffold": "import S8S10.SparseBindingEvidence\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "abc901e88e9c93c859e1e3dd29a633f82082f67def74ca0b3c1140d985328679"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "0726c553818f95e85d263ed94d5580dbe3ee2b0ad12512f5590b1d2d0f8fb64a"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "1b70ad074a2bbc6bca7178509c47810f80cd9a7d3023d5d3c55ce6498e73c758"
+      },
+      {
+        "start": 14,
+        "end": 14,
+        "sha256": "dfa51720226263a8186b40b962a7ef5cf3cd1a09c4ca03790f70bb200fa8cd80"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "sha256": "3ee867ef61f4d3e2062c7d82da2370037a3060fa171972a412e007e1176b7a21"
+      },
+      {
+        "start": 214,
+        "end": 215,
+        "sha256": "e53da92b8add96fdd8a6d7a686dfe31545e773483692e13c99b6e28dac149152"
+      }
+    ]
+  },
+  "S8S10.LocalCutHistory": {
+    "source_sha256": "d6bbeb015b71b0e1561c851cd33e788d1d8f42bc04dc6ed0874335dcd83c8d56",
+    "parts": [
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "507b04bd080cef3814046975f0cf0c936c92f914989bdb9aeeaaee6d916e7d87"
+      },
+      {
+        "scaffold": "import S8S10.ResidualInitialCut\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingSourceTableReader\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "331862f6801bb3d45d7d3075c561d1536ae1282a7ae35b3de50f2f48af14fe4c"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "sha256": "abc9c1ba5c095c6179d486165bf459d57a163e2e9680c4be295d84e488532ac2"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "sha256": "6faa70639efb9f8715dd745b38a12b93d76fd5602f0eb678964e6d59b2ba1bf6"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "a7f9a071a53b8e396456415b383b5fb78191c448efb3509ad8419eb497d59211"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "sha256": "6650a09b2fc9957080fae3b71d1180343fa9322d0a5eab31d77c7fb83935fe80"
+      },
+      {
+        "start": 153,
+        "end": 158,
+        "sha256": "247c97896ca2d8e1600a1078806a0f4c0d5f46b311295175caf63223a002bb73"
+      },
+      {
+        "start": 187,
+        "end": 189,
+        "sha256": "af24fb069d4c80ed0f19c6ba6b6e56ab7f841822f262c3954e32fd281c54d259"
+      },
+      {
+        "start": 214,
+        "end": 214,
+        "sha256": "9c6dd1607e25a82f092deee6397870188d5c141032b391a6dd5ff3173d378f48"
+      }
+    ]
+  },
+  "S8S10.MarkedScopeOrder": {
+    "source_sha256": "16827017a8b9097d488af5a14ce7cd9aea459b4ef61748b314f6ca6a71ecfdd3",
+    "parts": [
+      {
+        "scaffold": "import S8S10.CompiledForkBeta\n"
+      },
+      {
+        "scaffold": "import S8S10.DynamicBinderPorts\n"
+      },
+      {
+        "start": 2,
+        "end": 244,
+        "sha256": "0be82d6eeddff93afeb52417e70f82cd6a3d27780bcd75dece9b7d31359be6aa"
+      }
+    ]
+  },
+  "S8S10.MultiOwnerBodyReturn": {
+    "source_sha256": "0e432253590ae504e1fd4c032d28ae95d1dd974f0ffa2fe1890ea517e57566ab",
+    "parts": [
+      {
+        "scaffold": "import S8S10.BodyReturnPorts\n"
+      },
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "e82fd57f495df899075e52b09eac73fc9269161cf60845f9e0b8a810378337bf"
+      },
+      {
+        "scaffold": "import S8S10.BodyReturnDomain\n"
+      },
+      {
+        "scaffold": "import S8S10.FrozenSocketOrigins\n"
+      },
+      {
+        "scaffold": "import S8S10.ProducerBindingTransport\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "ddd2f8699854d47e3bdb83e8f6331064b50d18988855c67bb07baa989fb087f0"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "042899192f7654eb0bcec8d6c77537acaa52f9f0de405ccededb55ec5235ba07"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "sha256": "dd3d420355eaaee4fed6a70ac0a78f9ce36069cf85ee4a3a56b85b3472248708"
+      },
+      {
+        "start": 13,
+        "end": 31,
+        "sha256": "60d258d3e1c720a241081cf89ee7dfe50206ce4946ddcb95eb9da83caa85a5a6"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "sha256": "4ae9b2f6e23eb6f05c749c83f9d67fa93466e7e8c8552289aa94fd7c862dc3e4"
+      },
+      {
+        "start": 46,
+        "end": 77,
+        "sha256": "45b3a37014fe74beeb2b729a8b81fb50dd928d1189945fb32178bfffd4f445f4"
+      },
+      {
+        "start": 116,
+        "end": 118,
+        "sha256": "e9f2b1f458e545ae25ab01bad1a309f844ba0e50fd47daf1263c09bd48da2379"
+      },
+      {
+        "start": 127,
+        "end": 127,
+        "sha256": "c8b3dd26c8ef089005df163024a236bbdc00f0ca54e1f437937e37b4b139b62d"
+      }
+    ]
+  },
+  "S8S10.NativeBinderSocketRead": {
+    "source_sha256": "d78ba85dc4276b33cc9bf68a385640c30808d4ba429fdaf18789d5ff2589724e",
+    "parts": [
+      {
+        "scaffold": "import S8S10.VariableHistorySeed\n"
+      },
+      {
+        "scaffold": "import S8S10.InputGraphBindingLookup\n"
+      },
+      {
+        "scaffold": "import S8S10.FrozenSocketOrigins\n"
+      },
+      {
+        "scaffold": "import S8S10.ProducerBindingTransport\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "8dba271e2f6b7f908d5705728daa6378459b08db516e78881e91fc9005ffd173"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "0726c553818f95e85d263ed94d5580dbe3ee2b0ad12512f5590b1d2d0f8fb64a"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "sha256": "c4b259d6969b2ce11f11d1a482e0e18f22fc714e2fb3525e4b59bbb4abff7d3e"
+      },
+      {
+        "scaffold": "open VariableHistorySearch (State Valid)\n"
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "sha256": "895543aa800ce13eec7e9a0b8e820f2b96ebf6f389656e85359b3ac6ae5a4956"
+      },
+      {
+        "start": 13,
+        "end": 44,
+        "sha256": "51d795003bd3e02ea772c2209826e7f0e4b322600d115423ae4ab57d36400da1"
+      },
+      {
+        "start": 44,
+        "end": 61,
+        "sha256": "0581bf53e0d07d9baaf3de68b3c1f7e889c96a6af93278e563aa5584f9d05ac4"
+      },
+      {
+        "start": 72,
+        "end": 74,
+        "sha256": "5f1771d1906d224cc057d8de828c68306047b450bbd39d0042860bb1bd9bed85"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "sha256": "c08966f02fe091ea15bdcceef5ee658173022eb5843ccbc2ab73d53820f021e1"
+      },
+      {
+        "start": 120,
+        "end": 120,
+        "sha256": "165529f44167eb7b3fe33262c3911f2539ef0464f645557a7a49e9049103ed1f"
+      }
+    ]
+  },
+  "S8S10.OldGroupedCutAgreement": {
+    "source_sha256": "14d0652e74ff2383a9abeefb499d6305dd591e5e2adf511de52f95042dce3c4c",
+    "parts": [
+      {
+        "scaffold": "import S8S10.MarkedScopeOrder\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "2869622b443fb5dd29fb56b44268f9a607cd5783e2a0d62338a0b57c9d60301d"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "sha256": "0726c553818f95e85d263ed94d5580dbe3ee2b0ad12512f5590b1d2d0f8fb64a"
+      },
+      {
+        "start": 117,
+        "end": 162,
+        "sha256": "8802558a1fca6739cc45aa7b653d31d9153e1bf5b3ebd79b8d6a8060e2f52817"
+      },
+      {
+        "start": 293,
+        "end": 294,
+        "sha256": "6d15fc72e464a7ba08ae9d5f55a09ef4c9f5907fc2ac59f96ee3dbb5d47da535"
+      }
+    ]
+  },
+  "S8S10.PortHistory": {
+    "source_sha256": "5bee380f1ccf8da1711dda0f01ff576991c6bea16c575014445ca824cf4e4d32",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GateChildOrigin\n"
+      },
+      {
+        "scaffold": "import S8S10.SparseBindingEvidence\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "9d2886cbb2d661a58ea021b85a3caf6be0a978f3ec02e98421a39889da68f913"
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "sha256": "030571676e848ac896c843f3b94b0562166330757f3bc241596ecc2aea613bc8"
+      },
+      {
+        "start": 14,
+        "end": 27,
+        "sha256": "10da45aa036905c2f5ad92d167ae7d986ca85e79a094557ddbb09e239d15fd2c"
+      },
+      {
+        "start": 41,
+        "end": 65,
+        "sha256": "93ad63b642d29c62b079054de45e583643b60562ef0fcb274fd8c06eb8752c2f"
+      },
+      {
+        "start": 71,
+        "end": 79,
+        "sha256": "6586818768668223d994b6daa5452bada5fd3a14d3e8645efd395bef005887d1"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "sha256": "4236bfa7f458c4a290b809bd7d6a1b45749bbef7e169a909812bfd2ffb0c6755"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "sha256": "07458571de1ca3df82ca93ec7f10576a869ed0835b5ee894bd6c0b870e947408"
+      }
+    ]
+  },
+  "S8S10.PortHistoryDecoder": {
+    "source_sha256": "995de9b719342631303ddbd643662f57172b8124cffb1d76be84b19d3b993736",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "ccc01bfd1084f27596963015c0cd82eed7cd3e9739f9e98ad1e056c0122a8f59"
+      },
+      {
+        "scaffold": "import S8S10.GateOperandFront\n"
+      },
+      {
+        "scaffold": "import S8S10.GroupedResidualPins\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "f0ed4976429d5f110c7a78cfbae3d1cfd893830ea6b40bd6aa19d87467471a83"
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "sha256": "9168f158d34eca4b365850784ab1fadbf59cac363d1b294b12dce82db588a1e7"
+      },
+      {
+        "start": 12,
+        "end": 37,
+        "sha256": "5b76104ff2e9b6290cd9b8f5820ab36506643ed46e186fd1adbd68a4aa4b94d6"
+      },
+      {
+        "start": 145,
+        "end": 147,
+        "sha256": "959f8a7a7298834eaae676fba7538388616b4df528ee7fff8b79e7b08fd1177d"
+      },
+      {
+        "start": 156,
+        "end": 158,
+        "sha256": "ab61728e85d7f5247d86cc96c9cb9ddd7111adf3f6365a2544b373336606f8ca"
+      },
+      {
+        "start": 275,
+        "end": 276,
+        "sha256": "a1e76e15ee221e4a19a65d28427efd2776062880701b2232f91fe7d38fa3d8cb"
+      }
+    ]
+  },
+  "S8S10.PositiveReportSupport": {
+    "source_sha256": "d3315a39a57b7c5e5be00e09009f20ed8817b91499659ba2dcd8198006e0075f",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceReportSchedules\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "2e610bb04d73264147cd61a1b91a4d04c77444e59138690750dfb355f2326fde"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "scaffold": "open ProducerBindingTransport (Key)\n"
+      },
+      {
+        "scaffold": "open BindingChoice (binding)\n"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "sha256": "beb55283ff776ce6a96502851bd449c811817a4a74159d6a0a758c2243348ee9"
+      },
+      {
+        "start": 135,
+        "end": 136,
+        "sha256": "8dd27e9b90ac444343894f2ec958cbb72b378a84ceb625839dbd7ba1a6647187"
+      }
+    ]
+  },
+  "S8S10.ResidualCutReference": {
+    "source_sha256": "90341f8924d1cf329212f68a7a3903defc1f9d8a48ec6b0fc1613b24e9495e30",
+    "parts": [
+      {
+        "scaffold": "import S8S10.CopiedReturnReference\n"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "sha256": "8f389bdf0b299189b54fb3f4fa3607366f09d91960a10e5e9d7a871d301c6680"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "804bc06ac23e748d2c81ccf3b3074d5101664f08f5ae5fe130edff766eba23bf"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "sha256": "68d8002e6bec04e8f1da7204878241aed8b0acb4644ae47a7adc2b6db7478df1"
+      }
+    ]
+  },
+  "S8S10.ResidualInitialCut": {
+    "source_sha256": "a0607606452417a25674f67465f78b6d584bed8d62a62b752ce7ec25758a9345",
+    "parts": [
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "2b789785140c2b9f5a0b77ed9062a0fb6cf5c7a2c400d3ca46c69cec66aec6fc"
+      },
+      {
+        "scaffold": "import S8S10.LampingBinderCut\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingContactReadings\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "f6f84d7ac9ad49ee2c2e470969b986d7919451a2ecc35b0cf3cb30254982c828"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "sha256": "e83b347683e2ba7c4f1369334c74ba7ef3765e3d4e5a66845f2db3c6bfada7c6"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "sha256": "2ca3b48117bde68d32f677babf752bf2447fb9beb4f1801d38572a57b95245dc"
+      },
+      {
+        "start": 18,
+        "end": 39,
+        "sha256": "fd827cb8c754d6511c2c74494bf2417891d7d02f2fa0c73929791b0d4f89fb1b"
+      },
+      {
+        "start": 154,
+        "end": 155,
+        "sha256": "5871c287c0436acde5305080e147e654dfc2d4a768ad3b3803584c0be34354a9"
+      }
+    ]
+  },
+  "S8S10.SocketRowLamping": {
+    "source_sha256": "3167881c6f437ec42edc084c7251dd8b4fc4e88a12da77fb67a23d0c32fb92db",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingCheckpointWires\n"
+      },
+      {
+        "scaffold": "import S8S10.LambdaSocketRows\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "164234b20f372d992a63c0a5125785f159709a83369517a7deb4c2e365931037"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "150e463f2fd34ab140e870ec376ce211772429888e6d7f570e6aa98d49852497"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "sha256": "552b2015c156819836b2e1c18d259170a8e1f8cca90a51d39b862e5ee07657bf"
+      },
+      {
+        "start": 14,
+        "end": 41,
+        "sha256": "8afc0548d96f53f3ae845923f609325e88f2ead509214927103018d0336366cd"
+      },
+      {
+        "start": 61,
+        "end": 64,
+        "sha256": "2dabd7323dbbcbfb2720b93b47f166c05b78244f5a8800023f7b55a909a117d6"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "sha256": "d9deec8fe4397bff8eb122f8cd187f1040c283e813767ba0881a7bae7bd31935"
+      }
+    ]
+  },
+  "S8S10.SourceCopyOwner": {
+    "source_sha256": "d87ff11e995d6aded8ea8ac1f8f4e9acd76dc7f1bfa2d0ac73cb5784db2fdd0c",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "4e092b9bf708ece7e399e7e75afc44546b2753f9d96253872458fec28a8f37fd"
+      },
+      {
+        "scaffold": "import S8S10.VariablePortReference\n"
+      },
+      {
+        "start": 3,
+        "end": 113,
+        "sha256": "6287a1fe1dcb648bcebc7273b85d62b9cf5ae77854327480a4fb2ad05784c209"
+      }
+    ]
+  },
+  "S8S10.SourceSocketPins": {
+    "source_sha256": "56c5910d6eb668dc4630243fce955f0896b395eb7b7033f5429833faeedd5580",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedRequestOrigins\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "163517df430ac94a32241b3c81d928e93a84a0609116b6646e486d3a7ffc46e0"
+      },
+      {
+        "scaffold": "open Development (Mark)\n"
+      },
+      {
+        "start": 54,
+        "end": 57,
+        "sha256": "841625315702eae8d4b29d75fa39e1d44f1f5049fa9e5ce255e8d82c2173435d"
+      },
+      {
+        "start": 155,
+        "end": 156,
+        "sha256": "bb4e8aee4daada23790cc6d31cb2504d0d5653fd6825f844f6c107122cb04170"
+      }
+    ]
+  },
+  "S8S10.SourceVariableHistory": {
+    "source_sha256": "cfbcd4c9ab8d2ae768ff0863ce4a667ccd546a63439996d2f8eec7575945c919",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "b5d34394bd080b705140ce7c80bbf817a6ccccdadb21a42ff1510778c0b3f407"
+      },
+      {
+        "scaffold": "import S8S10.SurvivingPortBindings\n"
+      },
+      {
+        "start": 3,
+        "end": 127,
+        "sha256": "481257673d6c0735a2e8bafa798705a774599401626d3496034a44572223dd6a"
+      }
+    ]
+  },
+  "S8S10.SparseBindingEvidence": {
+    "source_sha256": "ede6bd5ac1ec07d75f613f71511cca4f9e3cf573be167844e741e8d1b1a2bcbf",
+    "parts": [
+      {
+        "start": 2,
+        "end": 2,
+        "sha256": "de48b136269438341f209629d52ed99ec8fd5b8e4ca14d9405f296c415b3cd74"
+      },
+      {
+        "scaffold": "import S8S10.DescendantWindowSpec\n"
+      },
+      {
+        "scaffold": "import S8S10.PositiveReportSupport\n"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "ddd25c84104852a384d0aceb3d6657e0b39132237750a9fe75b2e1ad4adcfb77"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "scaffold": "open GroupedLambdaSockets (fromKey)\n"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "28671c67523ef36b8c58794f9c3596750d9229eaf4d5bc65657d5cc12cbe0abb"
+      },
+      {
+        "scaffold": "open SparseGroupedSource (wires reports)\n"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "5061d4c2d8819b99980576ed7c9f87ed2b8c6285dc72017c2151b85041af80b1"
+      },
+      {
+        "scaffold": "open BindingChoice (binding)\n"
+      },
+      {
+        "start": 18,
+        "end": 29,
+        "sha256": "f3958c7147938330b49ff13570c6da937fb6710eb6b171a95c51a7112cc07ac7"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "sha256": "18e12b19723318a0825560b2485436244d36f708c62ef22856bd9bf9f75f6a94"
+      }
+    ]
+  },
+  "S8S10.SparseForkSeparation": {
+    "source_sha256": "a821e278ad2cda3a3d3d46b748bc05c51b70618d0f3e133301ec3ab480096b63",
+    "parts": [
+      {
+        "start": 1,
+        "end": 2,
+        "sha256": "2f1fe106cc7d21af2eace63c69c619c904d7e35f3713cf04e0ed509fa46437dc"
+      },
+      {
+        "scaffold": "import S8S10.GroupedSocketDomain\n"
+      },
+      {
+        "scaffold": "import S8S10.LambdaSocketGeometry\n"
+      },
+      {
+        "scaffold": "import S8S10.LexicalSubterm\n"
+      },
+      {
+        "start": 4,
+        "end": 122,
+        "sha256": "4c2a233db757fa1c744e7e5d7981b13a0c94f6db76098d99dea44eb7f16ecb65"
+      },
+      {
+        "start": 165,
+        "end": 166,
+        "sha256": "05a6583134981309fa503aa8f0ca2a0d4ab6d39288832336b85d52989fa71379"
+      }
+    ]
+  },
+  "S8S10.SparseGroupedSource": {
+    "source_sha256": "46fdcd432e1cae889c8ee4020619819d3e2135d21b90d1ea5c0368e9168ca04d",
+    "parts": [
+      {
+        "scaffold": "import S8S10.GroupedLambdaSockets\n"
+      },
+      {
+        "scaffold": "import S8S10.LambdaSocketRows\n"
+      },
+      {
+        "scaffold": "import S8S10.SourceReportSchedules\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "70af37cbed9b91c4294ad30cab535eae1685765a78737a02bcda2083246b0b07"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "sha256": "7a2a245d074a7d8ca1b746aedb4762fca81a468439f731e8f1f7783966b31cf9"
+      },
+      {
+        "scaffold": "open SourceReportSchedules (Reports)\n"
+      },
+      {
+        "scaffold": "open BindingChoice (binding)\n"
+      },
+      {
+        "start": 15,
+        "end": 92,
+        "sha256": "69e96379431df9e2dd711ba66fe2255051ed722396d6b0d82d7e4f45ef3d1268"
+      },
+      {
+        "start": 196,
+        "end": 197,
+        "sha256": "512bc56e0138c88bb32f5ed1f25f0f12d7295964e505a20d1c1a38a70d2a7d56"
+      }
+    ]
+  },
+  "S8S10.SparseReferenceSchedules": {
+    "source_sha256": "6bf0eef8a6b40f1ce771590fda0968afde331845277668bafc7e8478454d740b",
+    "parts": [
+      {
+        "scaffold": "import S8S10.BodyReportExtension\n"
+      },
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "31897c5c462db9c4591ca5e3eb814e34bf8111bcc20919c9a051c88dbdd41ef8"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "ea5cf8462fb4e64df9efe618950ef2063d9f053d9133b880a1f37245ec28a1c4"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "sha256": "3f63b6f9e96970515a108a67fb30c115b775bbed67c1903dccacecca2605dfe1"
+      },
+      {
+        "scaffold": "open PositiveReportSupport (confirmed)\n"
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "sha256": "fa13f89510140073a0333fc4df4a551f6ce9fdd9b4242acecbd0d7f9afa4a291"
+      },
+      {
+        "start": 167,
+        "end": 168,
+        "sha256": "114d7d455fe8af088d6931186d17ddcd7ae6f1b0ca58bc49069036ede29f52e0"
+      }
+    ]
+  },
+  "S8S10.SubdividedSourcePorts": {
+    "source_sha256": "7a2f12d34c413e6d9c0fae06611982ff5dc12ac78a2d37ea05b3e202bbc0f0b4",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SocketCausality\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "c530ab42ada705c8d72468cdd1d9fd72bbaa049b4976d6b22e42d785d82f433e"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "0726c553818f95e85d263ed94d5580dbe3ee2b0ad12512f5590b1d2d0f8fb64a"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "sha256": "5287bbffed786ec6e5e42bc007d4f23f9217e83c370ae8e6b82cc13eb103c89d"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "sha256": "ff393eab38030aacb01f9b98e818645229e8e8fc7d8736b3c74edb62b9623817"
+      },
+      {
+        "start": 150,
+        "end": 151,
+        "sha256": "c64d1782b7622981d2fab4837b87eef77e90a5803f6d9e5f9318e64063b80c79"
+      }
+    ]
+  },
+  "S8S10.SurvivingMarkedWires": {
+    "source_sha256": "da53bedc4a9dc357092471089c0162d982fb11ee501f2f6a455cc779e0b7bfde",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "e82fd57f495df899075e52b09eac73fc9269161cf60845f9e0b8a810378337bf"
+      },
+      {
+        "start": 3,
+        "end": 119,
+        "sha256": "8a2cba56c8e00b7fd2d4bc6cfdd3b54960bb9197b204d01a3becf502a16c3594"
+      }
+    ]
+  },
+  "S8S10.SurvivingPortBindings": {
+    "source_sha256": "9a26564a52794d8e931f3b8ea47fa4327e5148260e9fff421a33884313e92f52",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "a9c707a35e502f6a8c8acccafc9e00d9ece668984808e311cec0bae8c9f9ef27"
+      },
+      {
+        "start": 3,
+        "end": 159,
+        "sha256": "8cc9bba6fd1661fab695f982336a089f21737125755b18cd2eaf15b1725e7f1a"
+      },
+      {
+        "start": 233,
+        "end": 233,
+        "sha256": "e1b5e0d1a9dbf0af959bf1b6a0dc9eba7240db52289a7d31a294bc87635e908c"
+      }
+    ]
+  },
+  "S8S10.VariableCopyBirth": {
+    "source_sha256": "2ebd6f689d122659e86367a6dfd21cfa75489868049f9d25c3ad501d90e2bd10",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "e161aa355af8374545d7f8f51e6f62f2d752b211687b60bb6dc3c9600bc2ce69"
+      },
+      {
+        "start": 3,
+        "end": 145,
+        "sha256": "60beaa420e99e58c95d601fd50ed57f95b4a4a6bd94cafec8bb356b9705c8eda"
+      }
+    ]
+  },
+  "S8S10.VariableHistorySearch": {
+    "source_sha256": "09d93caa07548aeea6a10cd0abb73ae47720c047d98f9669c4f3f34f14bcf0ef",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "468c50d28e0834451ffdca86b8c1cb2df02c8e64dc41589c6e19a4ac6aaa6cda"
+      },
+      {
+        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "f952c5f84e7a0718f271195419fc8c415430a4faefe8b7f72cd70da9b7779b44"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "sha256": "5641982a83a4f97e7d04a0dff514db87cf447a9dcc39f357adcf85eec94e1b6f"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "sha256": "65c31d9e03cde27ac6b9e9d6987609c12c75fb97ac263868082a1145e4a9807f"
+      },
+      {
+        "scaffold": "open VariableCopyBirth (Var)\n"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "sha256": "4e39a67cc1258026353237acf4be67918a58c778791621dc5460a237f4768f3b"
+      },
+      {
+        "start": 37,
+        "end": 39,
+        "sha256": "a60fcca3e58cbe740834afd3b1583fc4063f3ecf2b516d5462fdbbb668d3e9e9"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "sha256": "b3e41c07d9b67e09467b4575598ca1825f2b800c0e5146c113f824bd586a3620"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "sha256": "bbc1a4eae30cd130a15ceaf0cae080520a0175dc892a0aa62d132442b1d61b98"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "sha256": "b67b8c064d71bba2d9f78c9507a0fdc9e07ab94185313692aeb32a25346f6c8f"
+      },
+      {
+        "start": 158,
+        "end": 158,
+        "sha256": "8ba90340520f0d9b7d91c1f625c85b689b07e9b0dad899ff1e429096896762e4"
+      }
+    ]
+  },
+  "S8S10.VariableHistorySeed": {
+    "source_sha256": "05153d41e4716cb4849792ecf2ebfb75a8cb34123daabb9591ec1c33f6d9328c",
+    "parts": [
+      {
+        "start": 1,
+        "end": 1,
+        "sha256": "af1f182921b75f29f2e774c0ef6a71b58517ee43c36f48fca024dbf17f942986"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "sha256": "31221389d13a58cd0db4fa74346c0e9b8c7eb31f08ae4dd2f360db5c508dc8e1"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "65ed141132a076365246d4b92a71d31acf249364099623200569edb333dd278a"
+      },
+      {
+        "scaffold": "open VariableHistorySearch (State)\n"
+      },
+      {
+        "scaffold": "open Source (Addr)\n"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "sha256": "64bf6097c58d52bf98775f0f1dbc15893b9b20b78e52f04c11895c27b4257ca4"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "sha256": "93cb64ed091a31a185fe7493ec85ba39655f823548980cb91d6d6dcc16da2c61"
+      },
+      {
+        "start": 29,
+        "end": 32,
+        "sha256": "1877da727517fc26e7c41c9868fbcd7101a9e2cf86f44c7192bdfd414ecd793d"
+      },
+      {
+        "start": 157,
+        "end": 158,
+        "sha256": "0bbb8b6605cd87a91e839e028d6717e41a81189c1aefeb84f7555f30191aae00"
+      }
+    ]
+  },
+  "S8S10.VariablePortReference": {
+    "source_sha256": "d88eee6157881471fc6ec9755fbab309c10c1beb6124a9ded9e878f028a045c3",
+    "parts": [
+      {
+        "scaffold": "import S8S10.SourceHistoryPrefix\n"
+      },
+      {
+        "scaffold": "import S8S10.LexicalSubterm\n"
+      },
+      {
+        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
+      },
+      {
+        "scaffold": "import S8S10.SourceReportSchedules\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingProjection\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "7173017bbdd0232cc7a7e8b276b23cec8f0114afce6015809401db65d3c02690"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "sha256": "1df4343f0f12d8344f723601fd5db00c963be4d3fa47365855b85c0e6f39a8f8"
+      },
+      {
+        "start": 14,
+        "end": 92,
+        "sha256": "b9554b536899b1a9884689833b64b3c573c2df0158c3926a564fddf7e42e9ec1"
+      },
+      {
+        "start": 102,
+        "end": 149,
+        "sha256": "fdec33a2dee365574935c76ebd35b2e41ee53c7a15b57416ca03bd07a140a7a0"
+      },
+      {
+        "start": 178,
+        "end": 179,
+        "sha256": "ad6bbfd1084da2174d2eb039c50f439928102e66872d7f84e0773d25dc2e0815"
+      }
+    ]
+  }
+}
