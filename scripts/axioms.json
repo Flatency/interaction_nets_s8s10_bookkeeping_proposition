@@ -104,5 +104,18 @@
   {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.actual_use_compatible"},
   {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.actual_use_reachable"},
   {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.copied_compatible"},
-  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.copied_boundary"}
+  {"module": "S8S10.NativeKeyedObservedHistory", "declaration": "S8S10.PortOrigin.NativeKeyedObservedKeys.History.copied_boundary"},
+  {"module": "S8S10.NativeKeyedBetaFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.steps_map"},
+  {"module": "S8S10.NativeKeyedBetaFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.steps_append"},
+  {"module": "S8S10.NativeKeyedBetaFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.check_iff"},
+  {"module": "S8S10.NativeKeyedBetaFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.keep_move"},
+  {"module": "S8S10.NativeKeyedBetaFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.develop"},
+  {"module": "S8S10.NativeKeyedBetaFrontier", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.root_develop"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.frontier_count"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.second_develops"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.zero_read"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.two_read"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.reachable"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.copied_count"},
+  {"module": "S8S10.NativeKeyedBetaFrontierRegression", "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.Regression.copied_develops"}
 ]
