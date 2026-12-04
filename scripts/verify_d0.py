@@ -6,7 +6,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REMAP = {"S8S10." + n: "S8S10." + n + "Core" for n in (
     "PropagatedSocket", "CopiedSubtreeWires", "SocketCausality",
-    "ProducerBindingTransport", "SourceReportSchedules", "SourceTableSemantics")}
+    "ProducerBindingTransport", "SourceReportSchedules", "SourceTableSemantics",
+    "PositiveReportSupport", "DescendantWindowSpec")}
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()

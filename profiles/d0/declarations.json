@@ -628,32 +628,6 @@
       }
     ]
   },
-  "S8S10.DescendantWindowSpec": {
-    "source_sha256": "5846570e5b50bc9a5478a4d66be245929ddc5c18e21918c91d7f0362e37bad74",
-    "parts": [
-      {
-        "scaffold": "import S8S10.SourceReportSchedules\n"
-      },
-      {
-        "start": 4,
-        "end": 4,
-        "sha256": "4a478a78ae1889604b331155a3dcea29f54260ee54a6d92d0e406abb720be55b"
-      },
-      {
-        "scaffold": "open SourceReportSchedules (Reports)\n"
-      },
-      {
-        "start": 36,
-        "end": 38,
-        "sha256": "ecf684428232e259482ef99db2ff176c24ad6ecea871e1f0b0976fab67688ccf"
-      },
-      {
-        "start": 62,
-        "end": 63,
-        "sha256": "16d8abb5ed5584cec4b0838f8302af55dfbe4eaa212370ba39fa44dccf969f1b"
-      }
-    ]
-  },
   "S8S10.DynamicCopySockets": {
     "source_sha256": "db5a6f66ebbaf951ae695119872c61063621796b053dc1363c54c323c90f5412",
     "parts": [
@@ -2282,38 +2256,6 @@
       }
     ]
   },
-  "S8S10.PositiveReportSupport": {
-    "source_sha256": "d3315a39a57b7c5e5be00e09009f20ed8817b91499659ba2dcd8198006e0075f",
-    "parts": [
-      {
-        "scaffold": "import S8S10.SourceReportSchedules\n"
-      },
-      {
-        "start": 5,
-        "end": 5,
-        "sha256": "2e610bb04d73264147cd61a1b91a4d04c77444e59138690750dfb355f2326fde"
-      },
-      {
-        "scaffold": "open SourceReportSchedules (Reports)\n"
-      },
-      {
-        "scaffold": "open ProducerBindingTransport (Key)\n"
-      },
-      {
-        "scaffold": "open BindingChoice (binding)\n"
-      },
-      {
-        "start": 17,
-        "end": 22,
-        "sha256": "beb55283ff776ce6a96502851bd449c811817a4a74159d6a0a758c2243348ee9"
-      },
-      {
-        "start": 135,
-        "end": 136,
-        "sha256": "8dd27e9b90ac444343894f2ec958cbb72b378a84ceb625839dbd7ba1a6647187"
-      }
-    ]
-  },
   "S8S10.ResidualCutReference": {
     "source_sha256": "90341f8924d1cf329212f68a7a3903defc1f9d8a48ec6b0fc1613b24e9495e30",
     "parts": [
@@ -2835,47 +2777,45 @@
     ]
   },
   "S8S10.VariablePortReference": {
-    "source_sha256": "d88eee6157881471fc6ec9755fbab309c10c1beb6124a9ded9e878f028a045c3",
+    "source_sha256": "a8c9e41c871004f884764b0354be18c597dc677585b1fc842bb23253c7e23c22",
     "parts": [
       {
-        "scaffold": "import S8S10.SourceHistoryPrefix\n"
+        "scaffold": "import S8S10.VariablePortReferenceCore\n"
       },
       {
         "scaffold": "import S8S10.LexicalSubterm\n"
       },
       {
-        "scaffold": "import S8S10.SourceSnapshotOrigins\n"
-      },
-      {
-        "scaffold": "import S8S10.SourceReportSchedules\n"
+        "scaffold": "import S8S10.SourceHistoryPrefix\n"
       },
       {
         "scaffold": "import S8S10.LampingProjection\n"
       },
       {
-        "start": 3,
-        "end": 3,
-        "sha256": "7173017bbdd0232cc7a7e8b276b23cec8f0114afce6015809401db65d3c02690"
+        "scaffold": "namespace S8S10.PortOrigin.VariablePortReference\n"
       },
       {
-        "start": 5,
-        "end": 10,
-        "sha256": "1df4343f0f12d8344f723601fd5db00c963be4d3fa47365855b85c0e6f39a8f8"
+        "scaffold": "open Source (Addr binderAt)\n"
       },
       {
-        "start": 14,
-        "end": 92,
-        "sha256": "b9554b536899b1a9884689833b64b3c573c2df0158c3926a564fddf7e42e9ec1"
+        "scaffold": "open Development (Mark Marked)\n"
       },
       {
-        "start": 102,
-        "end": 149,
-        "sha256": "fdec33a2dee365574935c76ebd35b2e41ee53c7a15b57416ca03bd07a140a7a0"
+        "scaffold": "open RepeatedSource (markAt)\n"
       },
       {
-        "start": 178,
-        "end": 179,
-        "sha256": "ad6bbfd1084da2174d2eb039c50f439928102e66872d7f84e0773d25dc2e0815"
+        "scaffold": "open SourceMarkWords (address? code)\n"
+      },
+      {
+        "scaffold": "open FiniteSourceHistory (initial run)\n"
+      },
+      {
+        "start": 15,
+        "end": 37,
+        "sha256": "f44389d3e70ae47091dcdf79072d5af3a4afdc5335835fb0fa221311a1bce98a"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.VariablePortReference\n"
       }
     ]
   }

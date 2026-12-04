@@ -158,5 +158,25 @@
   {
     "module": "S8S10.NativeCommD0PublicRead",
     "declaration": "S8S10.PortOrigin.NativeCommD0PublicRead.public_read_contrast"
+  },
+  {
+    "module": "S8S10.VariablePortReferenceCore",
+    "declaration": "S8S10.PortOrigin.VariablePortReference.owner_iff"
+  },
+  {
+    "module": "S8S10.VariablePortReferenceCore",
+    "declaration": "S8S10.PortOrigin.VariablePortReference.consistent"
+  },
+  {
+    "module": "S8S10.PositiveReportSupportCore",
+    "declaration": "S8S10.PortOrigin.PositiveReportSupport.ann_iff"
+  },
+  {
+    "module": "S8S10.PositiveReportSupportCore",
+    "declaration": "S8S10.PortOrigin.PositiveReportSupport.consistent"
+  },
+  {
+    "module": "S8S10.PositiveReportSupportCore",
+    "declaration": "S8S10.PortOrigin.PositiveReportSupport.loses_coverage_iff"
   }
 ]
