@@ -2,6 +2,7 @@ import S8S10.NativeAnnSplice
 import S8S10.NativeAnnEntryGeometry
 import S8S10.NativeAnnRetainedLayer
 import S8S10.NativeReadCorridorTransfer
+import S8S10.NativeRetainedFanKeyStability
 
 /-! One-layer ANN simulation for the executable keyed reader.
 The same-key assumption concerns the two old fans, not a pairing selector.
@@ -148,5 +149,20 @@ theorem fire_root_equiv [DecidableEq K] {oldKey key : Nat → Tag → K}
     (∃ k, NativeBalancedFanRead.rawRead s.net key k [] ctx (.pin 0) = some t) :=
   NativeReadCorridorTransfer.iff_readable (fire_layers wf step ann same keys)
     (show Survivor r.net [.neg] f.positiveId f.negativeId (.pin 0) from ⟨trivial,rfl⟩)
+
+/-- For the actual retained-key reader, the surviving-key premise is
+derived from the firing itself. The only key condition left for ANN
+is agreement of the contacting fans before the firing. -/
+theorem fire_actual_root_equiv
+    (wf : r.net.WellFormed nativeSignature [.neg]) (step : RefFire o r f s)
+    (ann : f.action = actionOf .dupPos .dupNeg true)
+    (same : NativeRetainedFanNames.labelKey r f.positiveId .dupPos =
+      NativeRetainedFanNames.labelKey r f.negativeId .dupNeg)
+    (ctx : Context (Option LampingReadbackConstruction.ForkKey)) :
+    (∃ k, NativeBalancedFanRead.rawRead r.net (NativeRetainedFanNames.labelKey r)
+        k [] ctx (.pin 0) = some t) ↔
+    (∃ k, NativeBalancedFanRead.rawRead s.net (NativeRetainedFanNames.labelKey s)
+        k [] ctx (.pin 0) = some t) :=
+  fire_root_equiv wf step ann same (NativeRetainedFanNames.retained_labelKeys step) ctx
 
 end S8S10.PortOrigin.NativeAnnLayerAdapter

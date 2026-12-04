@@ -59,5 +59,7 @@
   {"module": "S8S10.NativeAnnLastRetained", "declaration": "S8S10.PortOrigin.NativeAnnLastRetained.ann_root_equiv"},
   {"module": "S8S10.NativeAnnEntryGeometry", "declaration": "S8S10.PortOrigin.NativeAnnEntryGeometry.open_route"},
   {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.layer_exact"},
-  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_root_equiv"}
+  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_root_equiv"},
+  {"module": "S8S10.NativeRetainedFanKeyStability", "declaration": "S8S10.PortOrigin.NativeRetainedFanNames.labelKey_survives"},
+  {"module": "S8S10.NativeAnnLayerAdapter", "declaration": "S8S10.PortOrigin.NativeAnnLayerAdapter.fire_actual_root_equiv"}
 ]
