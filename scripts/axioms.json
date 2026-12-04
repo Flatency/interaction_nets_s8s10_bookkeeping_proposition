@@ -690,5 +690,113 @@
   {
     "module": "S8S10.NativeCommSameKeyWitness",
     "declaration": "S8S10.PortOrigin.NativeCommSameKeyWitness.finite_read_failure"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontKeys",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontKeys.record_nonfront_unique"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontKeys",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontKeys.other_labelKey_excludes"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontKeys",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontKeys.other_labelKey_ne"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontKeys",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontKeys.request_labelKey"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontPath",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontPath.retained_request_stack"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontPath",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontPath.Descend.stack"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontPath",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontPath.Path.stack"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontPath",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontPath.Path.selected"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontPath",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontPath.Path.no_wrong_head"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBody",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBody.Shape.of_tree"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBody",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBody.Shape.to_body"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBody",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBody.certificate"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBody",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBody.iff_readable"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.request_record"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.request_decoded"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.internal_decoded"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.binder_front_decoded"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.body_front_decoded"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.distinct_fronts_same_key"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.body_shape"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.automatic_certificate"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.branch_equiv"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.restored_read"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.entry_layers"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.reachable_invariant"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.no_reachable_wrong_head"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontWitness.wrong_local_unreachable"
   }
 ]
