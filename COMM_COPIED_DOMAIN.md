@@ -159,3 +159,28 @@ not covered by this single-copy result.
 ```sh
 python3 scripts/verify.py modules S8S10.NativeCommSingleCopy S8S10.NativeCommSingleCopyRepeated --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 65
 ```
+
+## General non-front consumer isolation
+
+`NativeCommNonfrontIsolation.live_nonfront_unique` generalizes the
+original and single-copy arguments. For an injective initial seed, a
+current successfully decoded non-front key q can occur as a structural
+subkey only of its own current producer key. The proof inducts on the
+actual newest-first extraction history, simultaneously for all q:
+the decoder either gives an original input or an actual COMM row whose
+inner key was non-front before birth. Inheriting a surviving q would
+require consuming it, and constructing a new copy does not duplicate
+an old non-front record. The proof does not assume that decoding is
+injective on the full producer trees.
+
+Hence `root_equiv_nonfront` removes key inequality and consumer exclusion
+for **all** successfully decoded non-front requests at actual well-formed
+COMM firings. The inner key may have any nesting depth. The theorem
+compares finite root-read results under arbitrary initial stacks and the
+previously proved arbitrary auxiliary matching/feedback. It does not
+establish successful decoding, validate public pairing or cover same-key
+front=true COMM.
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeCommNonfrontIsolation --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 65
+```

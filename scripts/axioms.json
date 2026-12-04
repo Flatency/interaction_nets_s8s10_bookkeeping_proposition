@@ -98,5 +98,15 @@
   {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.meeting_distinct"},
   {"module": "S8S10.NativeCommSingleCopy", "declaration": "S8S10.PortOrigin.NativeCommSingleCopy.root_equiv_single_copy"},
   {"module": "S8S10.NativeCommSingleCopyRepeated", "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.recovered_rows"},
-  {"module": "S8S10.NativeCommSingleCopyRepeated", "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.no_positive_consumers"}
+  {"module": "S8S10.NativeCommSingleCopyRepeated", "declaration": "S8S10.PortOrigin.NativeCommSingleCopyRepeated.no_positive_consumers"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.copy_shape"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.live_nonfront_unique"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.nonfront_cases"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.actual_birth"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.compiled_birth"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.live_nonfront_exact"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.no_positive_contains"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.no_consumers"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.meeting_distinct"},
+  {"module": "S8S10.NativeCommNonfrontIsolation", "declaration": "S8S10.PortOrigin.NativeCommNonfrontIsolation.root_equiv_nonfront"}
 ]
