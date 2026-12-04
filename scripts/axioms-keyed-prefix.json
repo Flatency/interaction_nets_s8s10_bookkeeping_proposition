@@ -1,0 +1,18 @@
+[
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.compatible_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.Regression.observed_but_unused"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.Regression.replay"
+  }
+]
