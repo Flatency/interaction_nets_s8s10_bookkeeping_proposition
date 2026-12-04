@@ -39,5 +39,8 @@
   {"module": "S8S10.NativeAnnSplice", "declaration": "S8S10.PortOrigin.NativeAnnSplice.crossed"},
   {"module": "S8S10.NativeAnnSplice", "declaration": "S8S10.PortOrigin.NativeAnnSplice.installed_move"},
   {"module": "S8S10.NativeAnnLastWitness", "declaration": "S8S10.PortOrigin.NativeAnnLastWitness.unreadable_root"},
-  {"module": "S8S10.NativeAnnLastKeyed", "declaration": "S8S10.PortOrigin.NativeAnnLastKeyed.projects"}
+  {"module": "S8S10.NativeAnnLastKeyed", "declaration": "S8S10.PortOrigin.NativeAnnLastKeyed.projects"},
+  {"module": "S8S10.NativeReadCorridorTransfer", "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.forward"},
+  {"module": "S8S10.NativeReadCorridorTransfer", "declaration": "S8S10.PortOrigin.NativeReadCorridorTransfer.backward"},
+  {"module": "S8S10.NativeAnnLastTransfer", "declaration": "S8S10.PortOrigin.NativeAnnLastTransfer.root_equiv"}
 ]
