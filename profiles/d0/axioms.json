@@ -138,5 +138,25 @@
   {
     "module": "S8S10.NativeCommD0Lift",
     "declaration": "S8S10.PortOrigin.NativeCommD0Lift.justifies_iff"
+  },
+  {
+    "module": "S8S10.NativeCommD0PublicRead",
+    "declaration": "S8S10.PortOrigin.NativeCommD0PublicRead.gate"
+  },
+  {
+    "module": "S8S10.NativeCommD0PublicRead",
+    "declaration": "S8S10.PortOrigin.NativeCommD0PublicRead.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeCommD0PublicRead",
+    "declaration": "S8S10.PortOrigin.NativeCommD0PublicRead.post_read"
+  },
+  {
+    "module": "S8S10.NativeCommD0PublicRead",
+    "declaration": "S8S10.PortOrigin.NativeCommD0PublicRead.denies_alternate_comm"
+  },
+  {
+    "module": "S8S10.NativeCommD0PublicRead",
+    "declaration": "S8S10.PortOrigin.NativeCommD0PublicRead.public_read_contrast"
   }
 ]

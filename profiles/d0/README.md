@@ -33,6 +33,14 @@ It is not treated as the public source rule. The public conclusions use `Fires`
 and the actual full report definitions. This resolves this one same-key contact;
 it is not a universal same-key theorem or a general decoder-totality theorem.
 
+The follow-up module `NativeCommD0PublicRead` consumes that actual public
+edge with the generic `NativeFanPublicTrace.root_equiv_step` theorem. Its
+gate uses the original retained producer keys. It derives the successful
+post-ANN reader result from the pre-read rather than evaluating the post-net.
+For contrast, the exact alternate COMM is a real `RefFire` but not a
+`Fires` edge under D0, and it destroys the finite read of the same result.
+All of these conclusions concern this single actual contact.
+
 ## Genuine Core cuts
 
 Seven Core modules move existing declarations, retaining their namespace,
@@ -102,6 +110,11 @@ For the actual Core target, use a separate output and
 `--target S8S10.CompleteKeyReferenceCore`; the same entry point then checks only
 the original Core source closure and its two bridge axioms. The target source
 is always scheduled for a check on a fresh run.
+
+The default target above audits 35 declarations. To also check the
+public-read transfer and the alternate-COMM contrast, add
+`--target S8S10.NativeCommD0PublicRead` and use a fresh output directory.
+That complete profile audits 40 declarations.
 
 ## Remaining integration boundary
 
