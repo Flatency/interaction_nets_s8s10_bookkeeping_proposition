@@ -30,5 +30,7 @@
   {"module": "S8S10.NativeBetaEnvironmentWitness", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.Witness.root_read"},
   {"module": "S8S10.NativeBetaBinderDelete", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.read_delete_checked"},
   {"module": "S8S10.NativeBetaBinderDelete", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.retained_delete"},
-  {"module": "S8S10.NativeBetaBinderDeleteExamples", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.Examples.compiled_branches"}
+  {"module": "S8S10.NativeBetaBinderDeleteExamples", "declaration": "S8S10.PortOrigin.NativeBetaBinderDelete.Examples.compiled_branches"},
+  {"module": "S8S10.NativeBetaBodySubstitution", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.read_substitute"},
+  {"module": "S8S10.NativeBetaBodySubstitutionWitness", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.Witness.root_read"}
 ]
