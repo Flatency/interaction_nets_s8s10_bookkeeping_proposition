@@ -24,5 +24,8 @@
   {"module": "S8S10.NativeResidualBetaNonDirectWitness", "declaration": "S8S10.PortOrigin.NativeResidualBetaNonDirect.Witness.root_correspondence"},
   {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.commonUse_sound"},
   {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.repeated_before_choice"},
-  {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.contact_common_owner"}
+  {"module": "S8S10.NativeRequestSourceBinding", "declaration": "S8S10.PortOrigin.NativeRequestSourceBinding.contact_common_owner"},
+  {"module": "S8S10.NativeBetaEnvironmentRename", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.read_rename"},
+  {"module": "S8S10.NativeBetaEnvironmentRename", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.transfer_rename"},
+  {"module": "S8S10.NativeBetaEnvironmentWitness", "declaration": "S8S10.PortOrigin.NativeBetaEnvironmentRename.Witness.root_read"}
 ]
