@@ -1,3 +1,4 @@
+import S8S10.OpenSourceTableCertificates
 import S8S10.LampingPinHistories
 import S8S10.LampingJoinedPorts
 import S8S10.OpenLampingFamily
@@ -95,24 +96,18 @@ theorem bindings (l : Lambda.ParallelStep posMembers (encode afterOuter.erase) x
   simp only [Lambda.ParallelHistory.single_derivation] at eq
   exact (congrFun (congrFun (congrFun (congrFun eq i) j) v) b).trans (all_addresses i j v b)
 
-private def births (r : RefState) (p n : Nat) :=
-  LampingContactTransport.directBirth spread 2 7 6 r.past p && LampingContactTransport.directBirth spread 3 12 11 r.past n
-
-set_option maxRecDepth 50000 in
-set_option maxHeartbeats 0 in
-private theorem first_births : First.check births 11 Trace.openStart = true := by decide +kernel
+/- Reuse the complete first-producer certificate; only its canonical key
+    needs identification with the source name used below. -/
+set_option maxRecDepth 100000 in
+private theorem canonical_named : ProducerBindingTransport.key Trace.openMeet 18 23 = some name := by
+  decide +kernel
 
 theorem named_at_first (pre : Schedule.Steps (RefStep o) k Trace.openStart r) (first : Trace.NoEarlierFan r)
     (live : HistoryOracle.LiveFan r p n) : ProducerBindingTransport.key r p n = some name := by
-  obtain ⟨pos,neg⟩ := Bool.and_eq_true_iff.mp
-    (((First.check_sound first_births o).at_first (First.before_of_history pre first) live).2)
-  apply ProducerBindingTransport.key_iff.mpr
-  simp only [SocketCausality.atNode,RefState.initialNet_steps pre]
-  constructor
-  · exact LampingContactTransport.direct_name (by decide +kernel) (by decide +kernel)
-      (rhs := ForkChainLabels.lamPatch) rfl rfl pos
-  · exact LampingContactTransport.direct_name (by decide +kernel) (by decide +kernel)
-      (rhs := ForkChainLabels.lamPatch) rfl rfl neg
+  have named := beq_iff_eq.mp
+    (((First.check_sound OpenSourceTable.Certificate.first_producers o).at_first
+      (First.before_of_history pre first) live).2)
+  exact named.trans canonical_named
 
 /-- The single-cut check can read all sockets, yet misses every binding.
     The two-cut probe uses the same producer name in the same physical state. -/
