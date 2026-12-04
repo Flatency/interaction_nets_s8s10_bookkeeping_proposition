@@ -1,0 +1,9 @@
+[
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.segment"},
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.silentBound"},
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.noInfiniteSilent"},
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.prefix"},
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.referencePrefix"},
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.costBound"},
+  {"module": "S8S10.PrefixCostCertificate", "declaration": "S8S10.PrefixCost.Certificate.linearAmortized"}
+]
