@@ -101,5 +101,18 @@
   {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.reads_at_exact_fuels"},
   {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.branch_equiv"},
   {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.restored_read"},
-  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.keys_are_present"}
+  {"module": "S8S10.NativeLamBodyTreeWitness", "declaration": "S8S10.PortOrigin.NativeLamBodyTreeWitness.keys_are_present"},
+  {"module": "S8S10.NativeLamFanStack", "declaration": "S8S10.PortOrigin.NativeLamFanStack.marker_consumed"},
+  {"module": "S8S10.NativeLamFanStack", "declaration": "S8S10.PortOrigin.NativeLamFanStack.empty_vs_marker"},
+  {"module": "S8S10.NativeLamFanBodyPorts", "declaration": "S8S10.PortOrigin.NativeLamFanBodyPorts.retained_action_layers"},
+  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.Body.of_tree"},
+  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.Body.same_key_pair"},
+  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.body_layer"},
+  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.alignment"},
+  {"module": "S8S10.NativeLamFanBodyRead", "declaration": "S8S10.PortOrigin.NativeLamFanBodyRead.iff_readable"},
+  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.body_certificate"},
+  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.branch_equiv"},
+  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.reads_at_exact_fuels"},
+  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.restored_read"},
+  {"module": "S8S10.NativeLamFanBodyWitness", "declaration": "S8S10.PortOrigin.NativeLamFanBodyWitness.wrong_request_head"}
 ]
