@@ -80,5 +80,9 @@
   {"module": "S8S10.NativeCommScopedRoot", "declaration": "S8S10.PortOrigin.NativeCommScopedRoot.root_equiv"},
   {"module": "S8S10.NativeCommScopedWitness", "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.no_exclusion_domain"},
   {"module": "S8S10.NativeCommScopedWitness", "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.root_equiv"},
-  {"module": "S8S10.NativeCommScopedWitness", "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.reads"}
+  {"module": "S8S10.NativeCommScopedWitness", "declaration": "S8S10.PortOrigin.NativeCommScopedWitness.reads"},
+  {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.compiled_input_origin"},
+  {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.no_positive_mentions"},
+  {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.meeting_distinct"},
+  {"module": "S8S10.NativeCommInputOrigin", "declaration": "S8S10.PortOrigin.NativeCommInputOrigin.root_equiv_original_request"}
 ]

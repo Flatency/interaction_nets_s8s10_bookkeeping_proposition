@@ -116,3 +116,26 @@ older redistributed bit, still require a stronger source/path invariant.
 ```sh
 python3 scripts/verify.py modules S8S10.NativeCommScopedRoot S8S10.NativeCommScopedWitness --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
 ```
+
+## Original non-front requests in compiler history
+
+`NativeCommInputOrigin.compiled_input_origin` identifies a negative request
+whose recovered key is `(.input name, false)` with the same original
+negative fan and source seed in the initial compilation. The recovered
+producer tree is the original input. A different live fan whose producer
+tree contained that name would have required consuming this still-live
+input. Actual extraction freshness and injectivity of compiler seed names
+rule that out. This forbids the name even inside nested copy keys of
+positive fans.
+
+Thus `root_equiv_original_request` proves whole-root keyed readback
+preservation across actual COMM of such an original request. Once the
+actual records decode, both key distinctness and positive-consumer
+exclusion follow; neither is a separate hypothesis. This does not certify
+that the public reports permit the COMM. A negative request whose key is
+already a copy is outside the freshness argument because its original
+input leaves may already have been consumed.
+
+```sh
+python3 scripts/verify.py modules S8S10.NativeCommInputOrigin --toolchain-bin /path/to/lean-4.24.0-linux/bin --threads 1 --timeout 60
+```
