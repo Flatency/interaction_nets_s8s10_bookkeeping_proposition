@@ -66,5 +66,21 @@
   {
     "module": "S8S10.NativeKeyedScopedPathRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedScopedPathRegression.local_installed"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedAlignment.insert_scope"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.scoped_cut"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.counted_development"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.public_certificate"
   }
 ]

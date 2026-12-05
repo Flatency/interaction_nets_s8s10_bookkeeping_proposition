@@ -32,3 +32,24 @@ Neither regression proves that arbitrary mixed histories supply scoped
 witnesses, or closes task ②.
 
 Audit manifest: `profiles/scoped-beta.json`.
+
+## Separate physical alignment from scope insertion
+
+`NativeKeyedScopedAlignment.insert_scope` uses the existing relational
+reader with the unextended caller scope on both sides. It permits
+different physical hops and matching abstractions with distinct owner
+numbers. After alignment, lexical insertion uses the owner queries on
+the **target** path, not the source path. This avoids duplicating the
+relational reader induction with a renaming index. Wire safety is
+likewise a requirement on the target route only.
+
+`NativeKeyedInsertedScopeRegression.public_certificate` applies this to
+a compiled term obtained by placing both uses below a retained binder:
+`λh.(λx.(h x) x)(λz.(λu.λw.u u) z)`. Both reachable caller copies read
+the open operand at index zero; the actual four substitution sites
+require index one in their extra scope. The whole public prefix is
+proved without pairing reports. The scoped old cut read is derived by
+alignment and target-owner exclusion, not evaluated as the expected
+result. This fixture does not require divergent physical itineraries
+between the argument and its substitution. The separate local alternate
+path regression still carries no compiled reachability claim.
