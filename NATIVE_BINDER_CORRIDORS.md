@@ -39,3 +39,13 @@ new active fan meeting need not be executed or admitted to follow
 the read path. This is a local leaf result, not preservation of all
 root branches or general satisfaction of the last-write condition.
 Two extra scoped axiom checks cover this proof and public regression.
+
+The installed path is now counted as a sequence of transparent steps.
+The terminal copied-binder read uses its old de Bruijn index under
+an explicit fresh-owner relabeling of the old lexical frame. Mapping
+that frame preserves exactly the singleton index; the real cursor
+path then constructs successful finite readback. In the public δδ
+client both branches read variable 0 under their corresponding
+copied owner with no target-read premise. This only proves the local
+leaf under the old last-write and valid lexical-frame conditions.
+The corridor profile now includes 15 scoped transitive axiom checks.
