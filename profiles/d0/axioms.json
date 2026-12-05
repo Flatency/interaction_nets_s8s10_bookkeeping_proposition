@@ -542,5 +542,29 @@
   {
     "module": "S8S10.PublicFrontReportBoundary",
     "declaration": "S8S10.PortOrigin.PublicFrontReportBoundary.public_lam_front_report"
+  },
+  {
+    "module": "S8S10.CompleteKeyCheckedProgress",
+    "declaration": "S8S10.Schedule.CheckedProgress.terminal_extension"
+  },
+  {
+    "module": "S8S10.CompleteKeyCheckedProgress",
+    "declaration": "S8S10.PortOrigin.CompleteKeyCheckedProgress.prefix_bound"
+  },
+  {
+    "module": "S8S10.CompleteKeyCheckedProgress",
+    "declaration": "S8S10.PortOrigin.CompleteKeyCheckedProgress.no_active_of_terminal"
+  },
+  {
+    "module": "S8S10.CompleteKeyCheckedProgress",
+    "declaration": "S8S10.PortOrigin.CompleteKeyCheckedProgress.certified_halt"
+  },
+  {
+    "module": "S8S10.CompleteKeyCheckedProgress",
+    "declaration": "S8S10.PortOrigin.CompleteKeyCheckedProgress.certified_halt_read"
+  },
+  {
+    "module": "S8S10.CompleteKeyCheckedProgress",
+    "declaration": "S8S10.PortOrigin.CompleteKeyCheckedProgress.ordinary_sound"
   }
 ]
