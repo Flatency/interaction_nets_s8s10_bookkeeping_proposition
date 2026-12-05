@@ -506,5 +506,17 @@
   {
     "module": "S8S10.RepeatedPublicSchedules",
     "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.all_schedules_read"
+  },
+  {
+    "module": "S8S10.PublicOriginalForkCommGate",
+    "declaration": "S8S10.PortOrigin.PublicOriginalForkCommGate.input_nonfront"
+  },
+  {
+    "module": "S8S10.PublicOriginalForkCommGate",
+    "declaration": "S8S10.PortOrigin.PublicOriginalForkCommGate.birth_choices"
+  },
+  {
+    "module": "S8S10.PublicOriginalForkCommGate",
+    "declaration": "S8S10.PortOrigin.PublicOriginalForkCommGate.birth_root_equiv"
   }
 ]
