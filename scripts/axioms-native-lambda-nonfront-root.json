@@ -1,0 +1,82 @@
+[
+  {
+    "module": "S8S10.NativeLamLatestCopiedFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamLatestCopiedFrame.Tracked.transport"
+  },
+  {
+    "module": "S8S10.NativeLamLatestCopiedFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamLatestCopiedFrame.Tracked.retained_cons"
+  },
+  {
+    "module": "S8S10.NativeLamLatestCopiedFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamLatestCopiedFrame.Tracked.copied_cons"
+  },
+  {
+    "module": "S8S10.NativeLamLatestCopiedFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamLatestCopiedFrame.Tracked.choice_of_count_one"
+  },
+  {
+    "module": "S8S10.NativeLamLatestCopiedFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamLatestCopiedFrame.count_one_of_binder_success"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.Isolated.retained_stack"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.tracked_binder_choice"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.check_of_isolated"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.nonfront_isolated"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.nonfront_check"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.boundary_of_isolated"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontRead",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontRead.boundary_forward"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.actual_nonfront"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.old_root"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.copied_binder_trace"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.copied_binder_terminal"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.source_derived_leaf_head"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.whole_word_match"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.paired_entry"
+  },
+  {
+    "module": "S8S10.NativeLamNonfrontBoundaryWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamNonfrontBoundaryWitness.root_transferred"
+  }
+]

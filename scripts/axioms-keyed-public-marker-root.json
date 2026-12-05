@@ -1,0 +1,22 @@
+[
+  {
+    "module": "S8S10.NativeKeyedPublicMarkerRoot",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicMarkerRoot.prefix_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicMarkerRoot",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicMarkerRoot.marked_copy_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicMarkerRoot",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicMarkerRoot.last_ready"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicMarkerRoot",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicMarkerRoot.dispatcher"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicMarkerRoot",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicMarkerRoot.preserves"
+  }
+]

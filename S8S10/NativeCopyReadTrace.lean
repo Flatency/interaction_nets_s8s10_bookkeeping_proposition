@@ -1,3 +1,4 @@
+import S8S10.NativeCheckpointFrames
 import S8S10.FrozenCopyRead
 import S8S10.NativePrefixPublicRead
 import S8S10.RetainedRootTransport
@@ -19,9 +20,6 @@ theorem copy_step (wf : r.net.WellFormed nativeSignature [pol]) (fire : RefFire 
     rw [FrozenCopyRead.native_patch] at rule
     cases rule
     exact FrozenCopyRead.root_at_fuel wf active fuel
-
-abbrev beta : Action := ⟨.lam,.app,none⟩
-abbrev lambdaCopy : Action := ⟨.lam,.dupNeg,none⟩
 
 /-- Exhaust the legal native tag table using only the physical action. -/
 private theorem cases_of_fire (fire : RefFire o r f u) :

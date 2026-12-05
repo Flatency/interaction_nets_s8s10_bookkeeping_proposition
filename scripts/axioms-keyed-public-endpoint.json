@@ -1,0 +1,66 @@
+[
+  {
+    "module": "S8S10.NativeKeyedPublicEndpoint",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Checks.append"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpoint",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.step"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpoint",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpoint",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.compiled_conversion"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpointRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.all_ready"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpointRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.ordinary_endpoint"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpointRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.verified_endpoint"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpointRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.RepeatedOwner.prefix_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpointRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.RepeatedOwner.last_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicEndpointRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.RepeatedOwner.copied"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.prefix_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.beta_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.last_ready"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.public_limit"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.dispatcher"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.exact_two"
+  }
+]

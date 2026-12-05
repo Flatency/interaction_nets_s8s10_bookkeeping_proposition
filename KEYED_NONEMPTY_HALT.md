@@ -24,9 +24,12 @@ For any reader, supplying these three specific `Justifies` facts turns that
 same recorded prefix into an original public trace. Its endpoint is then a
 public ordinary halt and every successful ordinary observation is beta
 convertible to the source. The other 18 total frames need no pairing
-report; the no-active-pair proof is for the whole graph.
+report; the no-active-pair proof is for the whole graph. The unchanged coverage
+predicate is false: the second frame is a lambda copy in the rooted
+component after the first beta. Its exact definitions and characterization have
+a lightweight import, `NativeCheckpointFrames`.
 
 This does not assert that all three reports exist for D0 and does not
 prove general public coverage, candidate correctness, or a scheduling
 guarantee. It isolates a fixed end-to-end regression without treating
-`RefFire` as `Fires`. Lean 4.24.0 and 11 scoped axiom checks.
+`RefFire` as `Fires`. Lean 4.24.0 and 14 scoped axiom checks.

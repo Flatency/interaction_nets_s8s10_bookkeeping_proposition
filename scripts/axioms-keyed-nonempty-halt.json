@@ -42,5 +42,17 @@
   {
     "module": "S8S10.NativeKeyedNonemptyHalt",
     "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.public_halt_conversion"
+  },
+  {
+    "module": "S8S10.NativeCheckpointFrames",
+    "declaration": "S8S10.PortOrigin.NativeCheckpointCoverage.uncovered_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.outside_old_coverage"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.public_uncovered_conversion"
   }
 ]

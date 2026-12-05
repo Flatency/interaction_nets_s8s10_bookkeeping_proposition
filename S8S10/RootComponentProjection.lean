@@ -1,3 +1,4 @@
+import S8S10.NativeRootDiscovery
 import S8S10.LampingReadbackConstruction
 import S8S10.PassiveReadNormal
 import S8S10.ContractInventory
@@ -6,10 +7,6 @@ import S8S10.ReadbackSockets
 namespace S8S10.PortOrigin.RootComponentProjection
 
 open LampingReadbackConstruction
-
-/-- Native names in the very order used to build the public reader's rows. -/
-def names (g : Net Tag) :=
-  discover (Readback.mate g) g.nodes.length (((Readback.mate g (.pin 0)).bind nodeOf).toList)
 
 def mark (g : Net Tag) (key : Nat → Tag → K) : Net (Tag × K) :=
   ⟨g.nodes.map (fun (n,t) => (n,(t,key n t))),g.wires⟩
