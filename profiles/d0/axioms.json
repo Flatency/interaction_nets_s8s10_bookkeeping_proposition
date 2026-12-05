@@ -302,5 +302,33 @@
   {
     "module": "S8S10.BodyReturnExistingSites",
     "declaration": "S8S10.PortOrigin.BodyReturnExistingSites.repeated_origin_shapes"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.recovered"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.negative_nonfront"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.gate"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.root_equiv"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.old_read"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.new_read"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicRoot",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.public_read_boundary"
   }
 ]
