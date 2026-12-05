@@ -1,0 +1,62 @@
+[
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.app_fronts_of_inputs"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.core_of_inputs"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.frontier_of_inputs"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.preserve"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.compiled"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.beta_birth_free"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.ann_birth_free"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.erasure_birth_free"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.mixed_frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.BoundedSites.provides"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.Regression.not_beta_only"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.Regression.residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.Regression.actual_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedBirthFreeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBirthFreeHistory.Regression.two"
+  }
+]

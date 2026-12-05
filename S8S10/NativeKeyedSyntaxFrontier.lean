@@ -92,6 +92,32 @@ theorem residual_of_bodies [DecidableEq K] {key : Nat → Tag → K}
           exact ih (path.append (.follow select mv .here)) read
   exact go .here old
 
+/-- The provider at actual outermost sites works with any history
+establishing the negative input-producer invariant before the copy. -/
+theorem frontier_of_inputs (closed : source.Closed)
+    (pre : Schedule.Trace (RefFire o) fs (refInit A source) r)
+    (inputs : NativeKeyedInputFanHistory.InputFans r)
+    (step : RefFire o r f s)
+    (rule : f.action.positive = .lam ∧ f.action.negative = .dupNeg)
+    (request : labelKey r f.negativeId .dupNeg = some name)
+    (app : (appId,.app) ∈ r.net.nodes)
+    (outerBody : r.net.HasWire (.port f.positiveId 2) (.port appId 2))
+    (use : r.net.HasWire (.port j 1) (.port f.positiveId 1))
+    (away : (Endpoint.port j 1).away f.positiveId f.negativeId)
+    (live : ActiveAt nativeSignature s.net i j .lam .app)
+    (old : rawRead s.net (labelKey s) fuel [] ctx (.pin 0) = some t)
+    (syntaxAt : ∀ {env other q},
+      BeforeSelection s.net (labelKey s) j [] ctx (.pin 0) env other q →
+      Readback.mate s.net q = some (.port j 2) →
+      ∃ w, SyntaxAt s.net (i::env) (.port i 2) w) :
+    Residual s.net (labelKey s) i j fuel [] ctx (.pin 0) := by
+  have wf := step.wellFormed (reference_compiled_wellFormed closed pre.steps)
+  apply residual_of_bodies wf live old
+  intro env other q k b a path select body arg
+  obtain ⟨w,tree⟩ := syntaxAt path select
+  exact NativeKeyedSyntaxCut.core_of_inputs closed pre inputs step rule request
+    app outerBody use away live tree body arg
+
 /-- In the one-copy class, one actual SyntaxAt certificate for each
 selected lexical caller suffices for the entire old root frontier.
 Body/argument reads, environment support, and side wire predicates are
@@ -112,12 +138,8 @@ theorem compiled (closed : source.Closed)
       BeforeSelection s.net (labelKey s) j [] ctx (.pin 0) env other q →
       Readback.mate s.net q = some (.port j 2) →
       ∃ w, SyntaxAt s.net (i::env) (.port i 2) w) :
-    Residual s.net (labelKey s) i j fuel [] ctx (.pin 0) := by
-  have wf := step.wellFormed (reference_compiled_wellFormed closed pre.steps)
-  apply residual_of_bodies wf live old
-  intro env other q k b a path select body arg
-  obtain ⟨w,tree⟩ := syntaxAt path select
-  exact NativeKeyedSyntaxCut.compiled_core closed pre onlyBeta step rule request
-    app outerBody use away live tree body arg
+    Residual s.net (labelKey s) i j fuel [] ctx (.pin 0) :=
+  frontier_of_inputs closed pre (NativeKeyedInputFanHistory.compiled closed pre onlyBeta)
+    step rule request app outerBody use away live old syntaxAt
 
 end S8S10.PortOrigin.NativeKeyedSyntaxFrontier
