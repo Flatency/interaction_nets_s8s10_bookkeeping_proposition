@@ -1,0 +1,150 @@
+[
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.positions_map"
+  },
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.read_transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.queries_map"
+  },
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.avoid_transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.dependency_transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.of_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedOwnerTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOwnerTransport.safe_transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.copy_fire"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.beta_fire"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.pretrace"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.wf"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.selected"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.swap_twice"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.ownerMap_injective"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.base_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.paired_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.base_queries"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.paired_avoid"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.inserted_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.paired_dependency"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.body_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.barrier"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.observed"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFrames",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.operand_safe"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.cut_scope"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.cut_avoid"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.actual_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.old_root"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.nonidentity"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.logical_count"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.development"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.internal_query_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.internal_empty_impossible"
+  },
+  {
+    "module": "S8S10.NativeKeyedPairedFramesBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPairedFrames.ordinary_root_impossible"
+  }
+]
