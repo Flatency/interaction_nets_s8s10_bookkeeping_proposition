@@ -1,0 +1,78 @@
+[
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.body_child"
+  },
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.trace_scoped"
+  },
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.entered_body"
+  },
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.root_body"
+  },
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.supplying_aux_body"
+  },
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.root_supply_frame"
+  },
+  {
+    "module": "S8S10.NativeLamBodyScope",
+    "declaration": "S8S10.PortOrigin.NativeLamBodyScope.root_supply_frame_of_steps"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrame.located"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrame.paired_lookup_of_success"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrame",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrame.paired_lookup_from_root"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.pre3"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.root_to_supply"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.supply_scope"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.producer_keys"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.supply_to_query"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.query_mate"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.balanced_suffix"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.query_read"
+  },
+  {
+    "module": "S8S10.NativeLamSupplyFrameWitness",
+    "declaration": "S8S10.PortOrigin.NativeLamSupplyFrameWitness.exact_supply_lookup"
+  }
+]
