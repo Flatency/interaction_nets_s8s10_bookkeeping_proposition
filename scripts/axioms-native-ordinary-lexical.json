@@ -1,0 +1,94 @@
+[
+  {
+    "module": "S8S10.NativeOrdinaryLexicalAncestry",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.of_read"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalAncestry",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.of_root"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalAncestry",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.at_descendant"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalAncestry",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.compiled"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalAncestry",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.compiled_local"
+  },
+  {
+    "module": "S8S10.NativeBinderArgumentReady",
+    "declaration": "S8S10.PortOrigin.NativeBinderArgumentReady.sites"
+  },
+  {
+    "module": "S8S10.NativeBinderArgumentReady",
+    "declaration": "S8S10.PortOrigin.NativeBinderArgumentReady.core"
+  },
+  {
+    "module": "S8S10.NativeBinderArgumentReady",
+    "declaration": "S8S10.PortOrigin.NativeBinderArgumentReady.residual"
+  },
+  {
+    "module": "S8S10.NativeBinderArgumentReady",
+    "declaration": "S8S10.PortOrigin.NativeBinderArgumentReady.compiled_ready"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.admin_fire"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.beta_fire"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.pretrace"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.allowed"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.selected"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.operand_wire"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.operand_owner"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.nonidentity"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.inferred_tree"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.ready"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.supported_suffix"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.old_read"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.logical_count"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryLexicalRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryLexicalAncestry.Regression.two_logical_betas"
+  }
+]

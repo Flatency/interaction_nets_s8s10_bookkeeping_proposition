@@ -1,5 +1,6 @@
 import S8S10.NativeKeyedBinderLastWrite
 import S8S10.NativeKeyedLappCopy
+import S8S10.NativeKeyedOldSyntaxCopy
 
 /-! Frozen copying moves one producer write from the branch entrance
 to the two child entrances. A retained terminal binder corridor need
@@ -26,6 +27,43 @@ theorem StableTail.old [DecidableEq K] {key : Nat → Tag → K}
   induction tail with
   | direct _ _ wire => exact .direct wire
   | via _ _ wire node _ ih => exact .via wire node ih
+
+/-- A negative fan on a compiler binder corridor points to an auxiliary
+port, so its principal cannot belong to the current active pair. A
+retained terminal lambda is also distinct from both LAPP-copy parents
+by its tag. No per-fan survival premise is needed. -/
+theorem StableTail.of_binder_path [DecidableEq K] {key : Nat → Tag → K}
+    (reg : Regular g) (copy : ActiveAt nativeSignature g p n .lapp .dupNeg)
+    (ownerNode : (owner,.lam) ∈ g.nodes) (path : Compiler.BinderReadPath g e (.port owner 1)) :
+    ∃ report, StableTail g key name p n owner e report := by
+  have op : owner ≠ p := by intro eq; subst owner; cases reg.tag_eq ownerNode copy.2.1
+  have on : owner ≠ n := by intro eq; subst owner; cases reg.tag_eq ownerNode copy.2.2.1
+  have go {e z} (path : Compiler.BinderReadPath g e z) (ends : z = .port owner 1) :
+      ∃ report, StableTail g key name p n owner e report := by
+    induction path with
+    | direct wire => exact ⟨none,.direct op on (ends ▸ wire)⟩
+    | @via sink source id slot wire aux fan rest ih =>
+      have hp : id ≠ p := by intro eq; subst id; cases reg.tag_eq fan copy.2.1
+      have hn : id ≠ n := by
+        intro eq
+        subst id
+        exact NativeKeyedOldSyntaxCopy.binder_not_principal reg (ends ▸ rest) copy.2.2.2.2.2.symm
+      obtain ⟨written,suffix⟩ := ih ends
+      rcases aux with rfl|rfl
+      · exact ⟨_,.via (b := false) hp hn wire fan suffix⟩
+      · exact ⟨_,.via (b := true) hp hn wire fan suffix⟩
+  exact go path rfl
+
+theorem StableTail.report_direct [DecidableEq K] {key : Nat → Tag → K}
+    (reg : Regular g) (ownerNode : (owner,.lam) ∈ g.nodes)
+    (wire : g.HasWire e (.port owner 1))
+    (tail : StableTail g key name p n owner e report) : report = none := by
+  cases tail with
+  | direct => rfl
+  | via _ _ other fan _ =>
+    have same := unique_mate reg.unique wire other
+    have own := (Endpoint.port.inj same).1
+    cases reg.tag_eq ownerNode (own.symm ▸ fan)
 
 private theorem route_survives (hp : owner ≠ p) (hn : owner ≠ n) :
     routed g p n (.port owner slot) = some (.port owner slot) := by
@@ -106,5 +144,28 @@ theorem paired_heads [DecidableEq K] {oldKey key : Nat → Tag → K} {j : Bool}
     cases j
     · exact .arg newApp (.follow child newPath)
     · exact .fn newApp (.follow child newPath)
+
+/-- Variant demanding only the actual compiler binder path at a child.
+The active geometry discharges survival of each inspected owner. -/
+theorem paired_heads_on_path [DecidableEq K] {oldKey key : Nat → Tag → K} {j b : Bool}
+    (wf : g.WellFormed nativeSignature bd)
+    (copy : ActiveAt nativeSignature g p n .lapp .dupNeg)
+    (keep : RetainedKeys g p n oldKey key)
+    (front : ∀ side : Bool, key (g.nextId+(2+side.toNat)) .dupNeg = oldKey n .dupNeg)
+    (arm : g.HasWire e (.port n (b.toNat+1))) (r : routed g p n e = some z)
+    (ownerNode : (owner,.lam) ∈ g.nodes)
+    (path : Compiler.BinderReadPath g (.port p (j.toNat+1)) (.port owner 1))
+    (ctx : FanContext.Context K) (env : List Nat) (name : K) :
+    ∃ oldEnd newEnd oldCtx newCtx,
+      Descends (rawMove g oldKey) env ctx e env oldCtx oldEnd ∧
+      Descends (rawMove (output g p n) key) env ctx z env newCtx newEnd ∧
+      (rawMove g oldKey oldEnd oldCtx).1 = .binder owner ∧
+      (rawMove (output g p n) key newEnd newCtx).1 = .binder owner ∧
+      (newCtx name).head? = (oldCtx name).head? := by
+  obtain ⟨_,tail⟩ := StableTail.of_binder_path (key := oldKey) (name := name)
+    (.of_wellFormed wf) copy ownerNode path
+  obtain ⟨oldEnd,newEnd,oldCtx,newCtx,pold,pnew,oldBinder,newBinder,_,same⟩ :=
+    paired_heads wf copy keep front arm r ownerNode tail ctx env
+  exact ⟨oldEnd,newEnd,oldCtx,newCtx,pold,pnew,oldBinder,newBinder,same⟩
 
 end S8S10.PortOrigin.NativeKeyedLappBinderSeam

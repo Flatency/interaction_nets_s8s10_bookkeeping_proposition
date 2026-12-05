@@ -23,10 +23,12 @@ theorem actual_function (b : Bool) (ctx : Context Key) (env : List Nat) :
   have wf := reference_compiled_wellFormed closed pretrace.steps
   have pair : ActiveAt nativeSignature r2.net 7 11 .lapp .dupNeg := by
     unfold ActiveAt Net.HasWire; decide +kernel
-  have tail : StableTail r2.net (labelKey r2) (some originKey) 7 11 1 (.port 7 2) none := by
-    refine .direct (by decide) (by decide) ?_
-    unfold Net.HasWire
-    decide +kernel
+  have owner : (1,.lam) ∈ r2.net.nodes := by decide +kernel
+  have wire : r2.net.HasWire (.port 7 2) (.port 1 1) := by unfold Net.HasWire; decide +kernel
+  have reg := FanNativeWires.Regular.of_wellFormed wf
+  obtain ⟨written,tail⟩ := StableTail.of_binder_path (key := labelKey r2) (name := some originKey)
+    reg pair owner (.direct wire)
+  obtain rfl := StableTail.report_direct reg owner wire tail
   have recorded : NativeKeyedFanControl.Recorded r2 := by
     intro v tag holds
     exact NativeKeyedFanControl.compiled_recorded closed pretrace.steps holds
@@ -38,7 +40,7 @@ theorem actual_function (b : Bool) (ctx : Context Key) (env : List Nat) :
       some (.port (8+b.toNat) 2) := by cases b <;> rfl
   obtain ⟨oldEnd,newEnd,oldCtx,newCtx,oldPath,newPath,oldHit,newHit,report,equal⟩ :=
     paired_heads (oldKey := labelKey r2) (key := labelKey r3) (j := true)
-      wf pair keep fronts oldArm routed (by decide +kernel) tail ctx env
+      wf pair keep fronts oldArm routed owner tail ctx env
   have observed : (oldCtx (some originKey)).head? = some b := by
     rw [report]
     change (FanContext.push (labelKey r2 11 .dupNeg) b ctx (some originKey)).head? = some b

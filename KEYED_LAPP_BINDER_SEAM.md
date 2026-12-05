@@ -20,6 +20,14 @@ fronts. The argument corridor of that example crosses a positive fan;
 it is deliberately not treated as a terminal negative-only binder
 corridor by this proof.
 
-This is a local seam theorem. It does not supply the retained-tail
-certificate in every shared history or prove arbitrary beta soundness.
-Lean 4.24.0: two source modules and four focused transitive axiom checks.
+For an actual compiler binder corridor, the certificate is now
+derived from the active geometry. Every intermediate negative fan's
+principal points to an auxiliary port, so it cannot be the consumed
+negative principal. The retained lambda also has neither of the two
+consumed tags. This leaves the original compiler binder path as the
+only local tail premise.
+
+The theorem is still local: it does not show that every relevant
+shared-history child has such a compiler binder path, or prove
+arbitrary beta soundness. Lean 4.24.0: two source modules and seven
+focused transitive axiom checks.

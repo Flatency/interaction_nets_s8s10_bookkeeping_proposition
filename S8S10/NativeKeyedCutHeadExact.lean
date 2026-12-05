@@ -12,7 +12,7 @@ open NativeKeyedBetaScopeDemand (queried)
 open NativeKeyedUseSurvival (Core)
 open Compiler (SyntaxAt)
 
-private theorem queried_cut_compatible [DecidableEq K] {key : Nat → Tag → K} {startLocals : List Nat}
+theorem queried_cut_compatible [DecidableEq K] {key : Nat → Tag → K} {startLocals : List Nat}
     (path : Descends (rawMove g key) (startLocals ++ i::Γ) ctx e (locals ++ i::Γ) other q)
     (cut : isCut g key i Γ locals other q = true)
     (read : rawRead g key fuel (startLocals ++ i::Γ) ctx e = some t)
