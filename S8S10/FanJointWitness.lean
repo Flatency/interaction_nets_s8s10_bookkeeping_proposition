@@ -1,3 +1,4 @@
+import S8S10.FanJointWitnessCore
 import S8S10.FanBindingPrefix
 
 namespace S8S10.PortOrigin.FanJointWitness
@@ -5,8 +6,6 @@ namespace S8S10.PortOrigin.FanJointWitness
 open Development (Mark Marked)
 open Source (Addr)
 open FiniteSourceHistory (initial run findScript Reach reach_of_run)
-
-abbrev Cells := Bool → Bool → Option (List (Mark × Mark))
 
 /-- The same producer descriptions used by the prefix probe, retaining the
     ordered lists at their four physical coordinates. -/
