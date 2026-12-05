@@ -1,0 +1,82 @@
+[
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.patch_shape"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.wires"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.restore"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.app_layers"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.forward"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.backward"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.birth_records"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.front_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.fire_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.compiled_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.old_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.old_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.post_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.post_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.actual_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.source_beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.Regression.no_pairing"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopyTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopyTrace.compiled_conversion"
+  }
+]
