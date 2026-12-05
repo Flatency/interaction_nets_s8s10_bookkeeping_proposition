@@ -454,5 +454,57 @@
   {
     "module": "S8S10.RepeatedOrdinaryClause",
     "declaration": "S8S10.PortOrigin.RepeatedOrdinaryClause.ordinary_clause"
+  },
+  {
+    "module": "S8S10.CompleteKeyTerminalSchedules",
+    "declaration": "S8S10.PortOrigin.CompleteKeyTerminalSchedules.answer"
+  },
+  {
+    "module": "S8S10.CompleteKeyTerminalSchedules",
+    "declaration": "S8S10.PortOrigin.CompleteKeyTerminalSchedules.replay"
+  },
+  {
+    "module": "S8S10.CompleteKeyTerminalSchedules",
+    "declaration": "S8S10.PortOrigin.CompleteKeyTerminalSchedules.covered"
+  },
+  {
+    "module": "S8S10.CompleteKeyTerminalSchedules",
+    "declaration": "S8S10.PortOrigin.CompleteKeyTerminalSchedules.agrees"
+  },
+  {
+    "module": "S8S10.CompleteKeyTerminalSchedules",
+    "declaration": "S8S10.PortOrigin.CompleteKeyTerminalSchedules.all_schedules"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.coherent"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.fixed_trace"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.agrees"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.waiting_covered"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.prefix_bound"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.no_infinite"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.all_schedules"
+  },
+  {
+    "module": "S8S10.RepeatedPublicSchedules",
+    "declaration": "S8S10.PortOrigin.RepeatedPublicSchedules.all_schedules_read"
   }
 ]
