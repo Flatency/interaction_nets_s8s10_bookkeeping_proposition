@@ -1,0 +1,14 @@
+[
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandSafe",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperandSafe.read_safe"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandSafe",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperandSafe.operand_support"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandSafeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperandSafe.Regression.actual_packet"
+  }
+]
