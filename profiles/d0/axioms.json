@@ -578,5 +578,37 @@
   {
     "module": "S8S10.LappPhysicalRequest",
     "declaration": "S8S10.PortOrigin.LappPhysicalRequest.public_native_root_equiv"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.coherent"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.nonfan_step"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.remaining_iff"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.preserves_of_classes"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.priority_step"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.progress_iff_residual"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.certified_halt_read"
+  },
+  {
+    "module": "S8S10.OriginalD0CheckedProgress",
+    "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.ordinary_sound"
   }
 ]
