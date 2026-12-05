@@ -1,0 +1,10 @@
+[
+  {
+    "module": "S8S10.NativeKeyedCutHeadExact",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutHeadExact.core_iff_cut_heads"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutHeadExactRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutHeadExact.Regression.actual_from_heads"
+  }
+]
