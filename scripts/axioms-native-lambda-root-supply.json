@@ -1,0 +1,82 @@
+[
+  {
+    "module": "S8S10.NativeLamRootSupply",
+    "declaration": "S8S10.PortOrigin.NativeLamRootSupply.run_conservation"
+  },
+  {
+    "module": "S8S10.NativeLamRootSupply",
+    "declaration": "S8S10.PortOrigin.NativeLamRootSupply.conservation"
+  },
+  {
+    "module": "S8S10.NativeLamRootSupply",
+    "declaration": "S8S10.PortOrigin.NativeLamRootSupply.empty_conservation"
+  },
+  {
+    "module": "S8S10.NativeLamRootSupply",
+    "declaration": "S8S10.PortOrigin.NativeLamRootSupply.pop_available_iff"
+  },
+  {
+    "module": "S8S10.NativeLamRootSupply",
+    "declaration": "S8S10.PortOrigin.NativeLamRootSupply.second_pop_iff"
+  },
+  {
+    "module": "S8S10.NativeLamRootSupply",
+    "declaration": "S8S10.PortOrigin.NativeLamRootSupply.no_second_pop"
+  },
+  {
+    "module": "S8S10.NativeLamSurvivingPush",
+    "declaration": "S8S10.PortOrigin.NativeLamSurvivingPush.of_empty"
+  },
+  {
+    "module": "S8S10.NativeLamRootPushOrigin",
+    "declaration": "S8S10.PortOrigin.NativeLamRootPushOrigin.push_geometry"
+  },
+  {
+    "module": "S8S10.NativeLamRootPushOrigin",
+    "declaration": "S8S10.PortOrigin.NativeLamRootPushOrigin.split"
+  },
+  {
+    "module": "S8S10.NativeLamRootPushOrigin",
+    "declaration": "S8S10.PortOrigin.NativeLamRootPushOrigin.first_event"
+  },
+  {
+    "module": "S8S10.NativeLamRootPushOrigin",
+    "declaration": "S8S10.PortOrigin.NativeLamRootPushOrigin.head_origin"
+  },
+  {
+    "module": "S8S10.NativeLamRootPushOrigin",
+    "declaration": "S8S10.PortOrigin.NativeLamRootPushOrigin.pop_has_origin"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.root_to_branch"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.branch_to_function"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.branch_mismatch_fails"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.branch_matching_read"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.branch_success_head"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.branch_readable_iff"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.root_fails_all_contexts"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapObservers",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapObservers.good_bad_root_boundary"
+  }
+]
