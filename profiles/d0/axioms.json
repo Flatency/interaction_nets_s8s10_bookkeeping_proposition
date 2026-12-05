@@ -418,5 +418,21 @@
   {
     "module": "S8S10.RepeatedSecondPublicAnn",
     "declaration": "S8S10.PortOrigin.RepeatedSecondPublicAnn.remaining_reports_iff"
+  },
+  {
+    "module": "S8S10.SeparatedBodyReportUnion",
+    "declaration": "S8S10.PortOrigin.SeparatedBodyReportUnion.no_cross"
+  },
+  {
+    "module": "S8S10.RepeatedFinalPublicAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedFinalPublicAnn.no_raw_cross"
+  },
+  {
+    "module": "S8S10.RepeatedFinalPublicAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedFinalPublicAnn.public_ann"
+  },
+  {
+    "module": "S8S10.RepeatedFinalPublicAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedFinalPublicAnn.ordinary_halt"
   }
 ]
