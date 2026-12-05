@@ -518,5 +518,17 @@
   {
     "module": "S8S10.PublicOriginalForkCommGate",
     "declaration": "S8S10.PortOrigin.PublicOriginalForkCommGate.birth_root_equiv"
+  },
+  {
+    "module": "S8S10.PublicCopiedSplitterGate",
+    "declaration": "S8S10.PortOrigin.PublicCopiedSplitterGate.splitter_history"
+  },
+  {
+    "module": "S8S10.PublicCopiedSplitterGate",
+    "declaration": "S8S10.PortOrigin.PublicCopiedSplitterGate.front_not_splitter"
+  },
+  {
+    "module": "S8S10.PublicCopiedSplitterGate",
+    "declaration": "S8S10.PortOrigin.PublicCopiedSplitterGate.birth_root_equiv"
   }
 ]
