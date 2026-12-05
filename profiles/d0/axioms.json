@@ -530,5 +530,17 @@
   {
     "module": "S8S10.PublicCopiedSplitterGate",
     "declaration": "S8S10.PortOrigin.PublicCopiedSplitterGate.birth_root_equiv"
+  },
+  {
+    "module": "S8S10.PublicFrontReportBoundary",
+    "declaration": "S8S10.PortOrigin.PublicFrontReportBoundary.native_witness"
+  },
+  {
+    "module": "S8S10.PublicFrontReportBoundary",
+    "declaration": "S8S10.PortOrigin.PublicFrontReportBoundary.public_comm_report"
+  },
+  {
+    "module": "S8S10.PublicFrontReportBoundary",
+    "declaration": "S8S10.PortOrigin.PublicFrontReportBoundary.public_lam_front_report"
   }
 ]
