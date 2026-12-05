@@ -1,0 +1,46 @@
+[
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.choice4"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.choice6"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.choice7"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.native_suffix"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.ordinary"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.all_stopped"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.public_suffix"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.public_run"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.three_source"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.public_terminal"
+  },
+  {
+    "module": "S8S10.NativeKeyedNonemptyHalt",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNonemptyHalt.public_halt_conversion"
+  }
+]
