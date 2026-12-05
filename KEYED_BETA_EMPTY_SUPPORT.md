@@ -35,6 +35,15 @@ Nested beta reentry with relevant stack prefixes and other dynamic
 binding cases remain distinct. No coverage predicate or standard
 semantics is changed.
 
+Exact lexical boundary: once the old, fixed view tree is successfully
+read, `rename_safe_iff` proves the lexical support iff inserted frames have
+no queried owner. `rename_read_iff` returns the usual raised de Bruijn term
+when the condition holds; `rename_read_blocked_all` proves failure at
+every fuel when it doesn't. The actual old argument fixture succeeds
+after inserting a duplicate **unqueried** owner, but fails after inserting
+the **queried** owner. These added environments are diagnostics on real
+old geometry, not purported reachable erroneous beta contexts.
+
 Verify with pinned Lean 4.24.0:
 
 ```sh
@@ -42,5 +51,5 @@ python3 scripts/verify.py modules S8S10.NativeKeyedBetaEmptySupport S8S10.Native
 python3 scripts/verify.py audit --manifest scripts/axioms-keyed-beta-empty.json --toolchain-bin /path/to/lean-4.24.0-linux/bin --timeout 120
 ```
 
-Four module checks and eleven scoped transitive-axiom checks were run.
+Four module checks and nineteen scoped transitive-axiom checks were run.
 This is not a default, legacy aggregate or full-library audit.

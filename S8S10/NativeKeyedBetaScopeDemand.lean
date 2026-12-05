@@ -147,4 +147,165 @@ theorem firing_body (wf : r.net.WellFormed nativeSignature bd) (edge : RefFire o
   exact NativeKeyedUseSurvival.firing_body wf edge beta nonidentity oldArg fresh
     (body_core wf live bodyEmpty oldBody argEmpty oldArg fresh avoid) oldBody result away
 
+
+private theorem positions_length_append (a b : List Nat) (n : Nat) :
+    (positions (a ++ b) n).length = (positions a n).length + (positions b n).length := by
+  induction a with
+  | nil => simp [positions]
+  | cons x xs ih =>
+    simp only [List.cons_append,positions_cons,List.length_append,List.length_map,ih]
+    omega
+
+private theorem positions_nonempty (member : n ∈ env) : 0 < (positions env n).length := by
+  induction env with
+  | nil => contradiction
+  | cons x xs ih =>
+    rw [positions_cons,List.length_append,List.length_map]
+    rcases List.mem_cons.mp member with same|tail
+    · simp [same] <;> omega
+    · have h := ih tail
+      omega
+
+private theorem no_inserted_occurrence
+    (old : positions (pre ++ env) n = [idx])
+    (new : positions (pre ++ add ++ env) n = [j]) : n ∉ add := by
+  intro hit
+  have positive := positions_nonempty hit
+  have lenOld := congrArg List.length old
+  have lenNew := congrArg List.length new
+  simp only [positions_length_append,List.length_cons,List.length_nil] at lenOld lenNew
+  omega
+
+/-- For a successful old operand, the existing lexical support is exactly
+avoidance of its actual binder queries by inserted frames. A collision
+would give a second physical occurrence of the same queried owner and
+destroy singleton decoding. -/
+theorem safe_insert_iff (old : NativeBalancedFanRead.decode m fuel (pre ++ env) ctx e = some t) :
+    RenameSafe m fuel (shift pre.length add.length) (pre ++ env) (pre ++ add ++ env) ctx e ↔
+      ∀ n ∈ queried m fuel ctx e, n ∉ add := by
+  refine ⟨?_,safe_insert⟩
+  induction fuel generalizing pre env ctx e t with
+  | zero => contradiction
+  | succ k ih =>
+    intro safe n member
+    obtain ⟨view,next,step⟩ : ∃ view next, m e ctx = (view,next) := ⟨_,_,rfl⟩
+    cases view <;> simp only [queried,RenameSafe,step] at member safe <;>
+      simp only [NativeBalancedFanRead.decode.eq_2,step] at old
+    case stuck => contradiction
+    case binder owner =>
+      obtain rfl := List.mem_singleton.mp member
+      split at old <;> try contradiction
+      rename_i idx found
+      exact no_inserted_occurrence found (safe idx found)
+    case abstraction owner =>
+      obtain ⟨b,yes,_⟩ := Option.map_eq_some_iff.mp old
+      rw [lift_shift] at safe
+      exact ih (pre := owner::pre) yes safe n member
+    case application f a =>
+      obtain ⟨fn,left,rest⟩ := Option.bind_eq_some_iff.mp old
+      obtain ⟨arg,right,_⟩ := Option.map_eq_some_iff.mp rest
+      rcases List.mem_append.mp member with l|r
+      · exact ih left safe.1 n l
+      · exact ih right safe.2 n r
+    case follow q =>
+      exact ih old safe n member
+
+theorem rename_safe_iff (old : NativeBalancedFanRead.decode m fuel env ctx e = some t) :
+    RenameSafe m fuel (fun n => add.length+n) env (add ++ env) ctx e ↔
+      ∀ n ∈ queried m fuel ctx e, n ∉ add := by
+  simpa [shift] using safe_insert_iff (pre := []) (add := add) old
+
+
+private theorem avoid_of_both_reads
+    (old : NativeBalancedFanRead.decode m fuel (pre ++ env) ctx e = some t)
+    (new : NativeBalancedFanRead.decode m fuel (pre ++ add ++ env) ctx e = some u) :
+    ∀ n ∈ queried m fuel ctx e, n ∉ add := by
+  induction fuel generalizing pre env ctx e t u with
+  | zero => contradiction
+  | succ k ih =>
+    intro n member
+    obtain ⟨view,next,step⟩ : ∃ view next, m e ctx = (view,next) := ⟨_,_,rfl⟩
+    cases view <;> simp only [queried,step] at member <;>
+      simp only [NativeBalancedFanRead.decode.eq_2,step] at old new
+    case stuck => contradiction
+    case binder owner =>
+      obtain rfl := List.mem_singleton.mp member
+      split at old <;> try contradiction
+      rename_i idx found
+      split at new <;> try contradiction
+      rename_i j other
+      exact no_inserted_occurrence found other
+    case abstraction owner =>
+      obtain ⟨a,left,_⟩ := Option.map_eq_some_iff.mp old
+      obtain ⟨b,right,_⟩ := Option.map_eq_some_iff.mp new
+      exact ih (pre := owner::pre) left right n member
+    case application f a =>
+      obtain ⟨lf,leftFn,rest⟩ := Option.bind_eq_some_iff.mp old
+      obtain ⟨la,leftArg,_⟩ := Option.map_eq_some_iff.mp rest
+      obtain ⟨rf,rightFn,rest⟩ := Option.bind_eq_some_iff.mp new
+      obtain ⟨ra,rightArg,_⟩ := Option.map_eq_some_iff.mp rest
+      rcases List.mem_append.mp member with l|r
+      · exact ih leftFn rightFn n l
+      · exact ih leftArg rightArg n r
+    case follow q => exact ih old new n member
+
+/-- Exact lexical failure boundary for the old finite view tree. After
+adding frames, the read succeeds at the same fuel iff no queried owner
+is added. In the successful case the result is precisely the usual lift.
+This concerns a fixed graph and context, not a guarantee about actual
+cross-rewrite equality of contexts or ownership. -/
+theorem rename_read_iff (old : NativeBalancedFanRead.decode m fuel env ctx e = some t) :
+    NativeBalancedFanRead.decode m fuel (add ++ env) ctx e =
+      some (t.rename (fun k => add.length+k)) ↔
+      ∀ n ∈ queried m fuel ctx e, n ∉ add := by
+  constructor
+  · intro hit
+    exact avoid_of_both_reads (pre := []) old hit
+  · intro avoid
+    exact NativeKeyedBetaLeaf.rename_read (rename_safe avoid) old
+
+theorem rename_read_blocked (old : NativeBalancedFanRead.decode m fuel env ctx e = some t)
+    (collision : ∃ n ∈ queried m fuel ctx e, n ∈ add) :
+    NativeBalancedFanRead.decode m fuel (add ++ env) ctx e = none := by
+  cases hit : NativeBalancedFanRead.decode m fuel (add ++ env) ctx e with
+  | none => rfl
+  | some u =>
+    obtain ⟨n,query,mem⟩ := collision
+    have avoid := avoid_of_both_reads (pre := []) old hit
+    exact (avoid n query mem).elim
+
+
+theorem queried_mono (le : fuel ≤ more) :
+    queried m fuel ctx e ⊆ queried m more ctx e := by
+  induction fuel generalizing more ctx e with
+  | zero => exact List.nil_subset _
+  | succ k ih =>
+    cases more with
+    | zero => omega
+    | succ l =>
+      have smaller : k ≤ l := Nat.le_of_succ_le_succ le
+      obtain ⟨view,next,step⟩ : ∃ view next, m e ctx = (view,next) := ⟨_,_,rfl⟩
+      cases view <;> simp only [queried,step] <;> first | exact List.Subset.refl _ | skip
+      case abstraction n => exact ih smaller
+      case application f a =>
+        intro n member
+        rcases List.mem_append.mp member with left|right
+        · exact List.mem_append_left _ (ih smaller left)
+        · exact List.mem_append_right _ (ih smaller right)
+      case follow q => exact ih smaller
+
+/-- An inserted queried owner blocks every new fuel, not just the fuel of
+the supplied old successful read. -/
+theorem rename_read_blocked_all (old : NativeBalancedFanRead.decode m fuel env ctx e = some t)
+    (collision : ∃ n ∈ queried m fuel ctx e, n ∈ add) (more : Nat) :
+    NativeBalancedFanRead.decode m more (add ++ env) ctx e = none := by
+  cases hit : NativeBalancedFanRead.decode m more (add ++ env) ctx e with
+  | none => rfl
+  | some u =>
+    obtain ⟨n,query,mem⟩ := collision
+    have reach := queried_mono (Nat.le_max_left fuel more) query
+    have old' := NativeReadCorridorTransfer.mono old (Nat.le_max_left fuel more)
+    have new' := NativeReadCorridorTransfer.mono hit (Nat.le_max_right fuel more)
+    exact ((avoid_of_both_reads (pre := []) old' new') n reach mem).elim
+
 end S8S10.PortOrigin.NativeKeyedBetaScopeDemand

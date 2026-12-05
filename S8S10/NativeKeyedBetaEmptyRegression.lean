@@ -66,4 +66,25 @@ theorem installed : ∃ fuel, rawRead s3.net (labelKey s3) fuel [3,2,1] ctx (.po
       have nil : locals = [] := by simpa using count
       simp [nil]) result (by decide)
 
+
+/-- The actual argument consults owner 2. Extra owner 3, even though
+already in the environment, is unqueried and does not change readability.
+The new de Bruijn index accounts for the inserted frame. -/
+theorem unused_frame : rawRead s2.net key 30 [3,3,2,1] ctx (.port 8 1) = some (.var 2) := by
+  have avoid : ∀ n ∈ NativeKeyedBetaScopeDemand.queried (rawMove s2.net key) 30 ctx (.port 8 1),
+      n ∉ ([3] : List Nat) := by
+    change ∀ n ∈ ([2] : List Nat), n ∉ ([3] : List Nat)
+    simp
+  exact (NativeKeyedBetaScopeDemand.rename_read_iff (add := [3]) arg_read).mpr avoid
+
+/-- Inserting a second occurrence of the actually queried owner blocks
+this local old argument. The inserted environment is an isolated
+diagnostic, not asserted to be reached by an admitted public trace. -/
+theorem queried_frame_blocks (fuel : Nat) : rawRead s2.net key fuel [2,3,2,1] ctx (.port 8 1) = none := by
+  have collision : ∃ n ∈ NativeKeyedBetaScopeDemand.queried (rawMove s2.net key) 30 ctx (.port 8 1),
+      n ∈ ([2] : List Nat) := by
+    change ∃ n ∈ ([2] : List Nat), n ∈ ([2] : List Nat)
+    exact ⟨2,.head _,.head _⟩
+  exact NativeKeyedBetaScopeDemand.rename_read_blocked_all (add := [2]) arg_read collision fuel
+
 end S8S10.PortOrigin.NativeKeyedBetaEmptySupport.Regression

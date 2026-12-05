@@ -42,5 +42,37 @@
   {
     "module": "S8S10.NativeKeyedBetaEmptyRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedBetaEmptySupport.Regression.installed"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaScopeDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaScopeDemand.safe_insert_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaScopeDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaScopeDemand.rename_safe_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaScopeDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaScopeDemand.rename_read_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaScopeDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaScopeDemand.rename_read_blocked"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaScopeDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaScopeDemand.queried_mono"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaScopeDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaScopeDemand.rename_read_blocked_all"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaEmptyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaEmptySupport.Regression.unused_frame"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaEmptyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaEmptySupport.Regression.queried_frame_blocks"
   }
 ]
