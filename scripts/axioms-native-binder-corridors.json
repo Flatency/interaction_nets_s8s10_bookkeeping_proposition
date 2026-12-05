@@ -30,5 +30,13 @@
   {
     "module": "S8S10.NativeBinderCorridorPersistenceRegression",
     "declaration": "S8S10.PortOrigin.NativeBinderCorridorPersistence.Regression.actual_retained"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderLeaf.installed_leaf"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderCorridorRegression",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderCorridor.Regression.actual_selected_binder"
   }
 ]

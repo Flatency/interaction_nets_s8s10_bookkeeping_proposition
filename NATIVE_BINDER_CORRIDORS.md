@@ -24,3 +24,18 @@ newly exposed pairing.
 These are reusable physical transport and boundary results, not a
 source-report confirmation or whole-root soundness theorem.
 Lean 4.24.0: four original source modules and eight scoped audits.
+
+## The installed leaf
+
+The same copied corridor now supplies a finite new reader path to the
+physically selected binder, not merely a graph wire. Its retained
+negative pushes are unchanged. The last-write formula computes the new
+positive front's inspected bit; the actual installer consequently
+takes that branch to the correct new lambda owner.
+
+The actual public δδ instance selects each of its two corresponding
+owners from the old copied-body context with that branch bit. The
+new active fan meeting need not be executed or admitted to follow
+the read path. This is a local leaf result, not preservation of all
+root branches or general satisfaction of the last-write condition.
+Two extra scoped axiom checks cover this proof and public regression.
