@@ -1,0 +1,18 @@
+[
+  {
+    "module": "S8S10.NativeLamSyntaxCheck",
+    "declaration": "S8S10.PortOrigin.NativeLamSyntaxCheck.syntax_check"
+  },
+  {
+    "module": "S8S10.NativeLamSyntaxCheckRegression",
+    "declaration": "S8S10.PortOrigin.NativeLamSyntaxCheck.Regression.root_checked"
+  },
+  {
+    "module": "S8S10.NativeLamSyntaxCheckRegression",
+    "declaration": "S8S10.PortOrigin.NativeLamSyntaxCheck.Regression.old_read"
+  },
+  {
+    "module": "S8S10.NativeLamSyntaxCheckRegression",
+    "declaration": "S8S10.PortOrigin.NativeLamSyntaxCheck.Regression.root_preserved"
+  }
+]
