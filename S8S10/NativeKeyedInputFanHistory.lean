@@ -93,21 +93,17 @@ theorem front_keys (step : RefFire o r f s)
       change ((fork right).map (fun v => (v.1,true))).map Prod.fst = (fork right).map Prod.fst
       cases fork right <;> rfl
 
-/-- A beta-only compiled prefix, then one copy with body attached to an
-APP result: the copied request's negative front is the only surviving
-negative fan with that decoded key. Hence the APP-front barrier follows
-from actual producer history and splice geometry, not a body-path check. -/
-theorem compiled_app_fronts (closed : source.Closed)
+/-- Only uniqueness of the *selected* request's actual decoded name
+is needed by the physical APP-front barrier. -/
+theorem app_fronts_of_sole (closed : source.Closed)
     (pre : Schedule.Trace (RefFire o) fs (refInit A source) r)
-    (onlyBeta : ∀ f ∈ fs, f.action = ⟨.lam,.app,none⟩)
     (step : RefFire o r f s)
     (rule : f.action.positive = .lam ∧ f.action.negative = .dupNeg)
-    (request : labelKey r f.negativeId .dupNeg = some name)
+    (sole : ∀ v, (v,.dupNeg) ∈ r.net.nodes → labelKey r v .dupNeg = some name → v = f.negativeId)
     (app : (a,.app) ∈ r.net.nodes)
     (body : r.net.HasWire (.port f.positiveId 2) (.port a 2)) :
     NativeKeyedSyntaxStack.AppFronts s.net (labelKey s) (some name) := by
   have wf := reference_compiled_wellFormed closed pre.steps
-  have inputs := compiled closed pre onlyBeta
   cases step with
   | @fire p n pos neg rhs live selected =>
     obtain ⟨rfl,rfl⟩ := rule
@@ -120,7 +116,7 @@ theorem compiled_app_fronts (closed : source.Closed)
     rcases FanExchangeGraph.contract_member.mp node with ⟨old,hp,hn⟩ | ⟨slot,born,eq⟩
     · have back := NativeRetainedFanNames.labelKey_survives (o := o)
         (RefFire.fire live (NativeKeyedCopiedOperand.native_patch _)) old hp hn
-      have eq := unique closed pre.steps inputs old live.2.2.1 (back.symm.trans same) request
+      have eq := sole v old (back.symm.trans same)
       exact (hn eq).elim
     · have slotEq : slot = 3 := by
         change (slot,Tag.dupNeg) ∈ [(0,Tag.lam),(1,Tag.lam),(2,Tag.dupPos),(3,Tag.dupNeg)] at born
@@ -131,6 +127,41 @@ theorem compiled_app_fronts (closed : source.Closed)
       apply (FanNativeWires.wire_iff reg live (.inr rfl) (NativeKeyedCopiedOperand.native_patch false) _ _).mpr
       exact .inl ⟨.port p 2,.port a 2,body,by simp [FanNativeWires.route],
         by simp [FanNativeWires.route,ap,an]⟩
+
+/-- If surviving negative fans have input producer records, the
+actual request's copied negative front is the sole survivor with that
+decoded key. Its position on the old APP result is a physical barrier. -/
+theorem app_fronts_of_inputs (closed : source.Closed)
+    (pre : Schedule.Trace (RefFire o) fs (refInit A source) r)
+    (inputs : InputFans r)
+    (step : RefFire o r f s)
+    (rule : f.action.positive = .lam ∧ f.action.negative = .dupNeg)
+    (request : labelKey r f.negativeId .dupNeg = some name)
+    (app : (a,.app) ∈ r.net.nodes)
+    (body : r.net.HasWire (.port f.positiveId 2) (.port a 2)) :
+    NativeKeyedSyntaxStack.AppFronts s.net (labelKey s) (some name) := by
+  have participant : (f.negativeId,.dupNeg) ∈ r.net.nodes := by
+    cases step with
+    | @fire p n pos neg rhs live selected =>
+      obtain rfl := rule.2
+      exact live.2.2.1
+  exact app_fronts_of_sole closed pre step rule
+    (fun _ node matched => unique closed pre.steps inputs node participant matched request) app body
+
+/-- A beta-only compiled prefix, then one copy with body attached to an
+APP result: the copied request's negative front is the only surviving
+negative fan with that decoded key. Hence the APP-front barrier follows
+from actual producer history and splice geometry, not a body-path check. -/
+theorem compiled_app_fronts (closed : source.Closed)
+    (pre : Schedule.Trace (RefFire o) fs (refInit A source) r)
+    (onlyBeta : ∀ f ∈ fs, f.action = ⟨.lam,.app,none⟩)
+    (step : RefFire o r f s)
+    (rule : f.action.positive = .lam ∧ f.action.negative = .dupNeg)
+    (request : labelKey r f.negativeId .dupNeg = some name)
+    (app : (a,.app) ∈ r.net.nodes)
+    (body : r.net.HasWire (.port f.positiveId 2) (.port a 2)) :
+    NativeKeyedSyntaxStack.AppFronts s.net (labelKey s) (some name) :=
+  app_fronts_of_inputs closed pre (compiled closed pre onlyBeta) step rule request app body
 
 /-- Compiled-source entry for the one-copy class. A syntax-certified
 retained body and a successful actual operand suffice for compatibility

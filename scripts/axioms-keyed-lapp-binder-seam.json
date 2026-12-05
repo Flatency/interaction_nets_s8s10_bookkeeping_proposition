@@ -1,0 +1,18 @@
+[
+  {
+    "module": "S8S10.NativeKeyedLappBinderSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappBinderSeam.StableTail.old"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappBinderSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappBinderSeam.StableTail.transport"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappBinderSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappBinderSeam.paired_heads"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappBinderSeamRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappBinderSeam.Regression.actual_function"
+  }
+]

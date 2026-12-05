@@ -1,0 +1,74 @@
+[
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.binder_not_principal"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.binder_retained"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.syntax_retained"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.fire_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.compiled_body_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.compiled_beta_body_compatible"
+  },
+  {
+    "module": "S8S10.NativeSyntaxFreshFrames",
+    "declaration": "S8S10.PortOrigin.NativeSyntaxFreshFrames.insert_fresh"
+  },
+  {
+    "module": "S8S10.NativeSyntaxFreshFrames",
+    "declaration": "S8S10.PortOrigin.NativeSyntaxFreshFrames.fire_with_copy_frame"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.old_body_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.derived_body_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.derived_all_paths"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.before_copy_beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.derived_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.old_copied_owner_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.no_post_operand_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.actual_body_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.actual_body_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedOldSyntaxCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOldSyntaxCopy.Regression.actual_lexical_certificate"
+  }
+]
