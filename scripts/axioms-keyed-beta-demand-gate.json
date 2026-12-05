@@ -1,0 +1,26 @@
+[
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.core_of_sites"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.body_at_reentry"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.frontier_residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_development"
+  }
+]
