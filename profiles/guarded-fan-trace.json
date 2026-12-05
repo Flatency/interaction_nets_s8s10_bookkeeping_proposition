@@ -1,0 +1,58 @@
+[
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.overlap_spec"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.compose_spec"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.summarize_spec"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.restored_head"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.rejected_cross"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.extensional"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.summarize_append"
+  },
+  {
+    "module": "S8S10.GuardedStack",
+    "declaration": "S8S10.PortOrigin.GuardedStack.compose_assoc"
+  },
+  {
+    "module": "S8S10.NativeGuardedFanTrace",
+    "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.exists_guard"
+  },
+  {
+    "module": "S8S10.NativeGuardedFanTrace",
+    "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.summarize_path"
+  },
+  {
+    "module": "S8S10.NativeGuardedFanTrace",
+    "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.pop_socket"
+  },
+  {
+    "module": "S8S10.NativeGuardedFanTrace",
+    "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.move_append"
+  },
+  {
+    "module": "S8S10.NativeGuardedFanTrace",
+    "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.path_append"
+  },
+  {
+    "module": "S8S10.NativeGuardedFanTrace",
+    "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.read_append"
+  }
+]
