@@ -622,5 +622,41 @@
   {
     "module": "S8S10.OriginalD0HaltResidual",
     "declaration": "S8S10.PortOrigin.OriginalD0HaltResidual.ordinary_sound"
+  },
+  {
+    "module": "S8S10.DeltaKCrossBirthRaw",
+    "declaration": "S8S10.PortOrigin.DeltaKCrossBirthRaw.raw_diagonal"
+  },
+  {
+    "module": "S8S10.DeltaKCrossBirthRaw",
+    "declaration": "S8S10.PortOrigin.DeltaKCrossBirthRaw.local_no_cross"
+  },
+  {
+    "module": "S8S10.DeltaKCrossBirthPublic",
+    "declaration": "S8S10.PortOrigin.DeltaKCrossBirthPublic.no_raw_cross"
+  },
+  {
+    "module": "S8S10.DeltaKCrossBirthPublic",
+    "declaration": "S8S10.PortOrigin.DeltaKCrossBirthPublic.confirmed"
+  },
+  {
+    "module": "S8S10.DeltaKCrossBirthPublic",
+    "declaration": "S8S10.PortOrigin.DeltaKCrossBirthPublic.public_ann"
+  },
+  {
+    "module": "S8S10.DeltaKPublicHalt",
+    "declaration": "S8S10.PortOrigin.DeltaKPublicHalt.trace"
+  },
+  {
+    "module": "S8S10.DeltaKPublicHalt",
+    "declaration": "S8S10.PortOrigin.DeltaKPublicHalt.halt"
+  },
+  {
+    "module": "S8S10.DeltaKPublicHalt",
+    "declaration": "S8S10.PortOrigin.DeltaKPublicHalt.ordinary_clause"
+  },
+  {
+    "module": "S8S10.DeltaKPublicHalt",
+    "declaration": "S8S10.PortOrigin.DeltaKPublicHalt.all_schedules"
   }
 ]
