@@ -1,5 +1,6 @@
 import S8S10.NativeKeyedPublicEndpoint
 import S8S10.NativeKeyedCopiedOperandRegression
+import S8S10.NativeKeyedBetaDemandGateRegression
 
 /-! The empty-operand limitation occurs on an actual original public
 trace, for every reader. These three steps do not consult pairing
@@ -30,7 +31,7 @@ theorem last_ready : Ready r2 f2 := by
     obtain ⟨_,read⟩ := seen
     have same := NativeKeyedOrdinaryRead.decode_unique read old_root
     subst term
-    exact ⟨30,old_root,supported⟩
+    exact ⟨30,old_root,NativeKeyedBetaDemandGate.Regression.actual_residual⟩
   · intro wrong
     cases wrong
   · intro wrong
@@ -57,7 +58,7 @@ theorem dispatcher (R : Reader) :
 theorem exact_two (R : Reader) :
     Fires R source r2 f2 r3 ∧
       ∃ out, Steps Term.Beta 2 afterOuter out ∧ Reads r3 (fun _ => []) out := by
-  obtain ⟨out, fuel, steps, read⟩ := beta_develop
+  obtain ⟨out, fuel, steps, read⟩ := NativeKeyedBetaDemandGate.Regression.actual_development
   exact ⟨beta_public R,out,steps,⟨fuel,read⟩⟩
 
 end S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand

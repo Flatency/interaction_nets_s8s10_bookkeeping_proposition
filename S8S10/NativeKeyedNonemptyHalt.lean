@@ -1,6 +1,7 @@
 import S8S10.NativeKeyedBetaDemandGateRegression
 import S8S10.SourceTableSemanticsCore
 import S8S10.NativeKeyedAdminEndpoint
+import S8S10.NativeCheckpointFrames
 
 /-! This named fixture extends the proven nonempty-operand case to an
 ordinary halt. The native suffix is verified independently of public report
@@ -224,11 +225,20 @@ theorem public_terminal (R : Reader) : Schedule.Terminal
   obtain ⟨bit,fire⟩ := edge.1
   exact (ref_terminal_iff (fun _ _ _ => bit) final).mpr all_stopped z ⟨f,fire⟩
 
+/-- The actual second frame copies a lambda inside the root component
+strictly after the first physical beta. Hence the old coverage flag is
+false, regardless of the appended suffix's further work. -/
+theorem outside_old_coverage : NativeCheckpointCoverage.covered ([f0,f1,f2] ++ suffix) = false := by
+  apply (NativeCheckpointCoverage.uncovered_iff _).mpr
+  refine ⟨[], f0, [], f1, [f2] ++ suffix, rfl, rfl, ?_, .inl rfl⟩
+  decide +kernel
+
 theorem public_halt_conversion (named : NamedReports R) :
     Trace (Fires R source) ([f0,f1,f2] ++ suffix) r0 final ∧
-      Schedule.Terminal (Schedule.Unlabelled (Fires R source)) final ∧
+      NoActivePair nativeSignature final.net ∧
+      NativeCheckpointCoverage.covered ([f0,f1,f2] ++ suffix) = false ∧
       ∀ {v}, ReadsRoot final.net v → Quot.mk Term.Beta source = Quot.mk Term.Beta v := by
-  refine ⟨public_run named,public_terminal R,?_⟩
+  refine ⟨public_run named,all_stopped,outside_old_coverage,?_⟩
   intro v seen
   have same := ReadsRoot.unique ordinary seen
   simpa only [same] using NativeKeyedAdminEndpoint.quotient three_source
