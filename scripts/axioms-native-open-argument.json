@@ -1,0 +1,94 @@
+[
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgument",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.outer_queries"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgument",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.operand_safe"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgument",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.sites"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgument",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.residual"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgument",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.compiled_ready"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.closed"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.fire0"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.admin_fire"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.beta_fire"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.pretrace"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.allowed"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.selected"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.operand_application"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.operand_path"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.operand_read"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.query_owner_need_not_be_outer"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.nonidentity"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.inferred_tree"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.ready"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.supported_suffix"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.old_read"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.logical_count"
+  },
+  {
+    "module": "S8S10.NativeOrdinaryOpenArgumentRegression",
+    "declaration": "S8S10.PortOrigin.NativeOrdinaryOpenArgument.Regression.two_logical_betas"
+  }
+]
