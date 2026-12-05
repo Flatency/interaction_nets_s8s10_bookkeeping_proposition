@@ -54,5 +54,45 @@
   {
     "module": "S8S10.NativeGuardedFanTrace",
     "declaration": "S8S10.PortOrigin.NativeGuardedFanTrace.read_append"
+  },
+  {
+    "module": "S8S10.GuardedStackHead",
+    "declaration": "S8S10.PortOrigin.GuardedStack.restrict_spec"
+  },
+  {
+    "module": "S8S10.GuardedStackHead",
+    "declaration": "S8S10.PortOrigin.GuardedStack.forcesHead_spec"
+  },
+  {
+    "module": "S8S10.GuardedStackHead",
+    "declaration": "S8S10.PortOrigin.GuardedStack.shortest_failure"
+  },
+  {
+    "module": "S8S10.GuardedStackHead",
+    "declaration": "S8S10.PortOrigin.GuardedStack.included_iff"
+  },
+  {
+    "module": "S8S10.GuardedStackHead",
+    "declaration": "S8S10.PortOrigin.GuardedStack.head_restored_with_extra"
+  },
+  {
+    "module": "S8S10.NativeGuardedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeGuardedBinderLeaf.forget_run"
+  },
+  {
+    "module": "S8S10.NativeGuardedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeGuardedBinderLeaf.head_at_exit"
+  },
+  {
+    "module": "S8S10.NativeGuardedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeGuardedBinderLeaf.leaf_check"
+  },
+  {
+    "module": "S8S10.NativeGuardedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeGuardedBinderLeaf.installed_leaf"
+  },
+  {
+    "module": "S8S10.NativeGuardedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeGuardedBinderLeaf.old_binder_wire"
   }
 ]

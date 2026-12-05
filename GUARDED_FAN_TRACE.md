@@ -23,3 +23,23 @@ These are proof-side summaries; no runtime bookkeeping or cost claim
 is made.
 
 Audit manifest: `profiles/guarded-fan-trace.json`.
+
+## Copied-binder head and corridor refinement
+
+`GuardedStack.restrict` intersects a path's admitted inputs with a known
+entry prefix without changing any admitted output. `forcesHead_spec`
+checks the resulting output head exactly, including the empty-domain
+case. `shortest_failure` exposes an abstract counterinput when a nonempty
+summary fails the check; this is not a compiled reachability result.
+`included_iff` allows a replacement corridor to admit more inputs if
+both old borders extend the corresponding new borders by the same tail.
+
+`NativeGuardedBinderLeaf.leaf_check` applies the head-only test to a
+witnessed scoped read. A guarded word must erase to the actual path
+events and be admitted at the actual entry. Lexical uniqueness follows
+from the existing successful old read. `installed_leaf` then constructs
+the selected target binder layer using actual lambda-copy routing and
+valid frame pairs. It derives the old binder wire from the actual read. Neither full-stack restoration at this leaf nor a
+successful new read is a premise. Other parts of a read can still need
+full context agreement. The complete-tree dynamic check and universal
+residual progress are not established here.
