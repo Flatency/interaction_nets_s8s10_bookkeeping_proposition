@@ -1,0 +1,34 @@
+[
+  {
+    "module": "S8S10.NativeKeyedErasure",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasure.fire_forward"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasureTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasureTrace.compiled_conversion"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasure.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasure.Regression.real_wires"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasure.Regression.before_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasure.Regression.after_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedErasureRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedErasure.Regression.preserved"
+  }
+]

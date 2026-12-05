@@ -1,0 +1,74 @@
+[
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.exchange_old"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.exchange_left"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.exchange_injective"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.syntax_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.compiled_alignment"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.compiled_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.compiled_normal_alignment"
+  },
+  {
+    "module": "S8S10.NativeKeyedSuccessfulSupport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSuccessfulSupport.stable"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.initial_operand"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.all_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.paired_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.owners_at_success"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.keys_at_success"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.compatible_at_success"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.cut_avoid"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.actual_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopySyntaxAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopySyntaxAlignment.Regression.development"
+  }
+]

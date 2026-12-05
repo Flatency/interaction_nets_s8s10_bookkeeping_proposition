@@ -1,0 +1,78 @@
+[
+  {
+    "module": "S8S10.NativeKeyedCutDependency",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Needs.mem"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependency",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Needs.transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependency",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.transported_exclusion"
+  },
+  {
+    "module": "S8S10.NativeKeyedDependencyAncestry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.strict_count"
+  },
+  {
+    "module": "S8S10.NativeKeyedDependencyAncestry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.path_dependencies"
+  },
+  {
+    "module": "S8S10.NativeKeyedDependencyAncestry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.cut_dependencies"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.dependency"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.every_body_cursor"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.required_owner"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.copied_body_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.copied_body_dependency"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.selected_cut_dependency"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.opposite_branch"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.no_uniform_dependency"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.no_ordinary_dependency"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.ordinary_root_impossible"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.actual_boundary"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.public_prefix"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutDependencyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutDependency.Regression.existing_development"
+  }
+]

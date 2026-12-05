@@ -1,0 +1,62 @@
+[
+  {
+    "module": "S8S10.NativeBinderCorridorPersistence",
+    "declaration": "S8S10.PortOrigin.NativeBinderCorridorPersistence.Corridor.to_binder_path"
+  },
+  {
+    "module": "S8S10.NativeBinderCorridorPersistence",
+    "declaration": "S8S10.PortOrigin.NativeBinderCorridorPersistence.interior_away"
+  },
+  {
+    "module": "S8S10.NativeBinderCorridorPersistence",
+    "declaration": "S8S10.PortOrigin.NativeBinderCorridorPersistence.preserves_step"
+  },
+  {
+    "module": "S8S10.NativeBinderCorridorPersistence",
+    "declaration": "S8S10.PortOrigin.NativeBinderCorridorPersistence.preserves_trace"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderCorridor",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderCorridor.copy_path"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderCorridor",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderCorridor.copy_exposes_fan"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderCorridorRegression",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderCorridor.Regression.actual_rerouted"
+  },
+  {
+    "module": "S8S10.NativeBinderCorridorPersistenceRegression",
+    "declaration": "S8S10.PortOrigin.NativeBinderCorridorPersistence.Regression.actual_retained"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderLeaf.installed_leaf"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderCorridorRegression",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderCorridor.Regression.actual_selected_binder"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderLeaf.Followed.read"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderLeaf.installed_leaf_follow"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderLeaf.positions_replace"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderLeaf",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderLeaf.read_leaf"
+  },
+  {
+    "module": "S8S10.NativeCopiedBinderCorridorRegression",
+    "declaration": "S8S10.PortOrigin.NativeCopiedBinderCorridor.Regression.actual_variable_read"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "module": "S8S10.FrozenCopyWires",
+    "declaration": "S8S10.PortOrigin.FrozenCopyRead.wires"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.patch_shape"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.arm_layers"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.at_fuel"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.birth_records"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.front_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.fire_root_at_fuel"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.compiled_root_at_fuel"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.pretrace"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.old_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.old_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.post_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.no_pairing"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.post_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.actual_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedLappCopyRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLappCopy.Regression.source_beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopyTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopyTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopyTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopyTrace.compiled_conversion"
+  }
+]

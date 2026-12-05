@@ -1,0 +1,94 @@
+[
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.binder_not_app"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.cursor_layer"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.path_silent"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.operand_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.operand_demand"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxStack",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxStack.copied_body_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.initial"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.compiled"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.unique"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.front_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.compiled_app_fronts"
+  },
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.compiled_body_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.beta_prefix"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.beta_only"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.body_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.physical_barrier"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.all_body_paths"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.operand_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.all_body_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedBodyStackHistoryRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBodyStackHistoryRegression.operand_everywhere"
+  }
+]

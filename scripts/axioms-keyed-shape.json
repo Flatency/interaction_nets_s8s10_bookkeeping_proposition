@@ -1,0 +1,74 @@
+[
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.patch"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.dup_key"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.dup_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.compiled_dup"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.compiled_remaining"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.pretrace"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.old_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.old_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.post_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.no_pairing"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.post_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.actual_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedPositiveFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPositiveFanControl.Regression.source_reduces"
+  },
+  {
+    "module": "S8S10.NativeKeyedShapeControls",
+    "declaration": "S8S10.PortOrigin.NativeKeyedShapeControls.root_equiv_without_fan"
+  },
+  {
+    "module": "S8S10.NativeKeyedShapeControls",
+    "declaration": "S8S10.PortOrigin.NativeKeyedShapeControls.root_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedShapeTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedShapeTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedShapeTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedShapeTrace.compiled_conversion"
+  }
+]

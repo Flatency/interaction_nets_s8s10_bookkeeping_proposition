@@ -1,0 +1,18 @@
+[
+  {
+    "module": "S8S10.NativeKeyedTopOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedTopOperand.compatible_iff_head"
+  },
+  {
+    "module": "S8S10.NativeKeyedTopOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedTopOperand.compatible_of_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedTopOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedTopOperand.Regression.path_at_inspected"
+  },
+  {
+    "module": "S8S10.NativeKeyedTopOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedTopOperand.Regression.actual_compatible"
+  }
+]

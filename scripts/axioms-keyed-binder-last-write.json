@@ -1,0 +1,34 @@
+[
+  {
+    "module": "S8S10.NativeKeyedBinderLastWrite",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.of_binder_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWrite",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.actual"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWrite",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.head_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWrite",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.determines"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWrite",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.syntax_factor"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWrite",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.core_iff_last_write"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWriteRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.Regression.real_use_writes_own"
+  },
+  {
+    "module": "S8S10.NativeKeyedBinderLastWriteRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBinderLastWrite.Regression.real_use_spares_operand"
+  }
+]

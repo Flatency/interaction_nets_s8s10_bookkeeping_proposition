@@ -1,0 +1,50 @@
+[
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.run_normalized"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.run_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.run_append"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.uniform_prefix_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.step_edit"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.PathEdits.exact"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.of_descendant"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.compatible_of_uniform"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffects",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.compatible_at_descendant_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffectsRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.Regression.actual_return"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffectsRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.Regression.actual_restores"
+  },
+  {
+    "module": "S8S10.NativeKeyedStackEffectsRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedStackEffects.Regression.replacement_observed"
+  }
+]

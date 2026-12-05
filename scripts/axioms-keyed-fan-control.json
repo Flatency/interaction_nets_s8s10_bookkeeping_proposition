@@ -1,0 +1,70 @@
+[
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.remaining_fan_controls"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.compiled_recorded"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.record_output"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.nfrc_dup_key"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.shape_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.nfrc_dup_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControl",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.compiled_nfrc_dup"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.old_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.old_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.post_unreadable"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.post_keyed"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.actual_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControl.Regression.source_beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControlTrace.forget"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControlTrace.trace"
+  },
+  {
+    "module": "S8S10.NativeKeyedFanControlTrace",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFanControlTrace.compiled_conversion"
+  }
+]

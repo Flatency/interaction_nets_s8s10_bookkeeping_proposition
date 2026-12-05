@@ -1,0 +1,50 @@
+[
+  {
+    "module": "S8S10.NativeKeyedInputFanHistory",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInputFanHistory.app_fronts_of_sole"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.core_of_barrier"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.frontier_of_barrier"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInput",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.retained_of_disjoint"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInput",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.preserve"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInput",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.compiled"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInput",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInputRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.Regression.creates_negative"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInputRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.Regression.key_untouched"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInputRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.Regression.resident"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInputRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.Regression.unique_after_unrelated_copy"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedInputRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedInput.Regression.actual_public_prefix"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "module": "S8S10.NativeKeyedCopiedOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.native_patch"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.layers"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.read_copied_use"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.empty_impossible"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.compiled_empty_impossible"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.compatible_push_other"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.closed"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.fire0"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.fire1"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.fire2"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.pretrace"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.reachable"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.wf1"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.wf2"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.selected_live"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.nonidentity"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.actual_keys"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.source_beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.old_root"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.occurrence_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.operand_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.operand_at_actual_stack"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.producer_separation"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.cut_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.cut_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.operand_at_cut"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.body_empty"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.operand_empty_impossible"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.logical_count"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.supported"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.beta_develop"
+  },
+  {
+    "module": "S8S10.NativeKeyedCopiedOperandRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCopiedOperand.Regression.no_pairing"
+  }
+]
