@@ -1,0 +1,22 @@
+[
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.BeforeSelection.append"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.residual_of_bodies"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.compiled"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontierRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.Regression.compiled_residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxFrontierRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxFrontier.Regression.compiled_development"
+  }
+]
