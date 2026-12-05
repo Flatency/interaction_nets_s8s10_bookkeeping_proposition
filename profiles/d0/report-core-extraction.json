@@ -1,0 +1,34 @@
+{
+  "base_commit": "d24fd15eecadfaf99f32b2a6326399a3bb0ff5b9",
+  "base_tree": "e071595b5d770c53db6db5500a7544076147fc93",
+  "exact_moves": [
+    {
+      "source": "PositiveReportSupport",
+      "destination": "PositiveReportSupportCore",
+      "start": "/-- Candidate mathematical reader",
+      "end": "/-- Every waiting pair",
+      "sha256": "c573d423273e4688f01e6787d65cff2f078e52a535a5961010e9e56bed151443"
+    },
+    {
+      "source": "DescendantWindowSpec",
+      "destination": "DescendantWindowSpecCore",
+      "start": "/-- Other contact kinds",
+      "end": "theorem justifies_eq",
+      "sha256": "108a6b4ace8839b3cdc94296fab7dbebc091f79078099996a819b9a89a2c8d29"
+    },
+    {
+      "source": "VariablePortReference",
+      "destination": "VariablePortReferenceCore",
+      "start": "/-- For a socket transporting",
+      "end": "open LampingProjection",
+      "sha256": "72776d84a563a61aa60ee579f79b2bea4990c972dcb60d78c06f934033881606"
+    },
+    {
+      "source": "VariablePortReference",
+      "destination": "VariablePortReferenceCore",
+      "start": "private theorem lookup_sound",
+      "end": "/-- At a genuine source substitution",
+      "sha256": "34154f090c169bb9a530f949f26dc98ab22acafb4c842396323fee901a50c657"
+    }
+  ]
+}

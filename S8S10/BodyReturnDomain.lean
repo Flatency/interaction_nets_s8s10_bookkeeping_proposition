@@ -1,3 +1,4 @@
+import S8S10.BodyReturnSourceCore
 import S8S10.BodyReturnPorts
 import S8S10.PortDomainReference
 
@@ -61,13 +62,6 @@ theorem inferred_exact (hit : BodyReturnPorts.infer t g left right = some p) :
   simp only [guard,Option.pure_def] at sameCaller
   split at sameCaller <;> try contradiction
   refine ⟨row,col,owner,_,_,_,exact_body ..,atBody,allOwned,?_,?_,joined,_,_,_,_,rfl,rfl,?_,markEq,hrow,hcol,?_,rfl,_,_,rfl⟩ <;> grind
-
-/-- Source data identified before enumerating any four-port table. -/
-structure Focus where
-  row : SourceSocketPins.Request
-  col : SourceSocketPins.Request
-  owner : Mark
-  body : Term
 
 def Focus.domain (f : Focus) := bodyDomain f.row f.col f.owner f.body
 def Focus.table (f : Focus) := BodyReturnPorts.pinsFor f.row f.col f.owner f.body

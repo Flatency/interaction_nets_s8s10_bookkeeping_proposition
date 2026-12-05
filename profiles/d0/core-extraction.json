@@ -1,0 +1,62 @@
+{
+  "base_commit": "9098c7b9c03977a151d12995af1ec862e6348649",
+  "base_tree": "954d85600e4c4028c491aeadf6858f846c6e01f6",
+  "exact_moves": [
+    {
+      "source": "PropagatedSocket",
+      "destination": "PropagatedSocketCore",
+      "start": "namespace S8S10.PortOrigin.PropagatedSocket",
+      "end": "private instance",
+      "sha256": "77d3376e5b9190d3cb200d4555ef2dfe734c80a5387e5ca553e86a71397a8a6a"
+    },
+    {
+      "source": "CopiedSubtreeWires",
+      "destination": "CopiedSubtreeWiresCore",
+      "start": "namespace S8S10.PortOrigin.CopiedSubtreeWires",
+      "end": null,
+      "sha256": "ce7164117e92b698a5db305204ab90fbd55f094904200ce2e3199716e987115a"
+    },
+    {
+      "source": "SocketCausality",
+      "destination": "SocketCausalityCore",
+      "start": "namespace S8S10.PortOrigin.SocketCausality",
+      "end": null,
+      "sha256": "207d242f64a0f3126ccbc17972f121570a7ec57944df4acc2a82fff96a21c872"
+    },
+    {
+      "source": "ProducerBindingTransport",
+      "destination": "ProducerBindingTransportCore",
+      "start": "abbrev Key",
+      "end": "/-- A missing",
+      "sha256": "bed5e5c88b704e140d5f178e71cb34d7491bfd1c3890d997bfa19fddf6b2c458"
+    },
+    {
+      "source": "SourceReportSchedules",
+      "destination": "SourceReportSchedulesCore",
+      "start": "/-- A relation",
+      "end": "/-- Mathematical",
+      "sha256": "998a4238456cf174eafbb3f8e1cb72507c4aa46e6353e1d04cf9787b0b0bf02b"
+    },
+    {
+      "source": "CompleteMeetingKeys",
+      "destination": "CompleteMeetingLegacy",
+      "start": "theorem key_iff",
+      "end": "theorem total",
+      "sha256": "47252170f70992287b06035144cbf5a06b06ca51116256144d14c1b8d14e1119"
+    },
+    {
+      "source": "CompleteMeetingKeys",
+      "destination": "CompleteMeetingLegacy",
+      "start": "/-- Evaluate the partial",
+      "end": "/-- Read BOTH",
+      "sha256": "ca41bfc89dd6ce629e114bd73773a55164aebe4697c7abe012c88a59d4fd33d6"
+    },
+    {
+      "source": "CompleteKeyReference",
+      "destination": "CompleteKeyReferenceCore",
+      "start": "/-- A public port report",
+      "end": "/-- There is a complete",
+      "sha256": "5eebb89fe7cbd115cde43410c1f92333d229e66c2da5d6712fe335e877da0f08"
+    }
+  ]
+}

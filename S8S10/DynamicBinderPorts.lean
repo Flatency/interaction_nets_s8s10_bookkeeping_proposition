@@ -1,3 +1,4 @@
+import S8S10.DynamicBinderPortsCore
 import S8S10.SocketCausality
 import S8S10.SourceEventCells
 
@@ -123,13 +124,6 @@ theorem Window.bound (w : Window s cut owner target rows cols) (fire : step s cu
     ⟨_,by rw [CompiledIdentityWindows.erased_subtree,w.binder]; rfl,(found_use col).2⟩
   have lex := (SourceEventCells.lexical fire w.redex owns (found_use row).2 (found_use row).2).mpr rfl
   exact ⟨lex,by simpa [Window.cell,row,col,SourceEventCells.nestedProbe,SourceEventCells.pairs,List.append_assoc] using lex⟩
-
-theorem under (h : subtree s p = some b) (q : Addr) :
-    markAt s (p ++ q) = markAt b q := by
-  induction p generalizing s with
-  | nil => obtain rfl : s = b := by simpa [subtree] using h
-           rfl
-  | cons dir p ih => cases s <;> cases dir <;> first | exact ih h | cases h
 
 /-- The marks of the variable and binder at the actual post-step addresses.
     These expressions depend only on the decoded auxiliary sockets: moving
