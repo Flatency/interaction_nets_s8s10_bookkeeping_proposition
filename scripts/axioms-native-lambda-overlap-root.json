@@ -1,0 +1,26 @@
+[
+  {
+    "module": "S8S10.NativeLamOverlapEmptyRoot",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapEmptyRoot.root_to_single_body"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapEmptyRoot",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapEmptyRoot.root_to_blocked"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapEmptyRoot",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapEmptyRoot.blocked_layer"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapEmptyRoot",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapEmptyRoot.blocked_read"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapEmptyRoot",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapEmptyRoot.root_fails_when_q_empty"
+  },
+  {
+    "module": "S8S10.NativeLamOverlapEmptyRoot",
+    "declaration": "S8S10.PortOrigin.NativeLamOverlapEmptyRoot.empty_root_boundary"
+  }
+]
