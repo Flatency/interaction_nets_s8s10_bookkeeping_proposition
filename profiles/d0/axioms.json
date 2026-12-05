@@ -330,5 +330,45 @@
   {
     "module": "S8S10.RepeatedBirthPublicRoot",
     "declaration": "S8S10.PortOrigin.RepeatedBirthPublicRoot.public_read_boundary"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixAnn.no_raw_cross"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixAnn.public_prefix"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixCandidate",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixCandidate.request_ids"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixCandidate",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixCandidate.terminal_finish"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixCandidate",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixCandidate.finish_wellFormed"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixCandidate",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixCandidate.finish_read"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixCandidate",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixCandidate.ordinary_halt_of_reports"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixReportGap",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixReportGap.raw_ann"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixReportGap",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixReportGap.first_public_iff_no_cross"
+  },
+  {
+    "module": "S8S10.RepeatedSuffixReportGap",
+    "declaration": "S8S10.PortOrigin.RepeatedSuffixReportGap.no_extra"
   }
 ]
