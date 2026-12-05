@@ -108,12 +108,56 @@ theorem keep_move (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r
     exact wire.elim (fun w => .inl (contract_retains_wire w away na))
       (fun w => .inr (contract_retains_wire w na away))
 
-/-- One real beta, any finite successful old keyed read and its checked
-frontier: derive the new term, exact logical count and actual post-read. -/
-theorem develop (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f s)
+/-- General old selected-occurrence payload on the same finite frontier. -/
+def FrontierBy [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (i j : Nat)
+    (AtApp : Nat → List Nat → FanContext.Context K → Endpoint → Prop) :
+    Nat → List Nat → FanContext.Context K → Endpoint → Prop
+  | 0,_,_,_ => True
+  | k+1,env,ctx,e =>
+    if Readback.mate g e = some (.port j 2) then AtApp k env ctx e
+    else
+      headKept g i j e = true ∧
+      let (v,next) := rawMove g key e ctx
+      match v with
+      | .abstraction n => FrontierBy g key i j AtApp k (n :: env) next (.port n 2)
+      | .application f a => FrontierBy g key i j AtApp k env next f ∧ FrontierBy g key i j AtApp k env next a
+      | .follow q => FrontierBy g key i j AtApp k env next q
+      | _ => True
+
+private def OldAtApp [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (i j : Nat)
+    (n : Nat) (env : List Nat) (ctx : FanContext.Context K) (_ : Endpoint) : Prop :=
+  match n with
+  | 0 => False
+  | k+1 => Supported g key i j env (k+1) ctx k [] ctx (.port i 2) ∧
+      isCut g key i env [] ctx (.port i 2) = false
+
+private theorem frontier_of_old [DecidableEq K] {key : Nat → Tag → K}
+    (old : SupportedFrontier g key i j fuel env ctx e) :
+    FrontierBy g key i j (OldAtApp g key i j) fuel env ctx e := by
+  induction fuel generalizing env ctx e with
+  | zero => trivial
+  | succ k ih =>
+    by_cases selected : Readback.mate g e = some (.port j 2)
+    · simpa only [SupportedFrontier,FrontierBy,if_pos selected,OldAtApp] using old
+    · simp only [SupportedFrontier,FrontierBy,if_neg selected] at old ⊢
+      refine ⟨old.1,?_⟩
+      have rest := old.2
+      obtain ⟨v,next,step⟩ : ∃ v next, rawMove g key e ctx = (v,next) := ⟨_,_,rfl⟩
+      cases v <;> simp only [step] at rest ⊢
+      all_goals first | exact ih rest | exact ⟨ih rest.1,ih rest.2⟩ | trivial
+
+/-- Traverse the real retained exterior once, using any valid local
+physical-beta derivation at the selected APP occurrences. -/
+theorem develop_by (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f s)
     (beta : f.action = ⟨.lam,.app,none⟩)
     (hit : rawRead r.net (NativeRetainedFanNames.labelKey r) fuel env ctx e = some t)
-    (support : SupportedFrontier r.net (NativeRetainedFanNames.labelKey r) f.positiveId f.negativeId fuel env ctx e)
+    (support : FrontierBy r.net (NativeRetainedFanNames.labelKey r)
+      f.positiveId f.negativeId AtApp fuel env ctx e)
+    (atApp : ∀ {k Γ st q v}, Readback.mate r.net q = some (.port f.negativeId 2) →
+      q.away f.positiveId f.negativeId →
+      rawRead r.net (NativeRetainedFanNames.labelKey r) (k+1) Γ st q = some v →
+      AtApp k Γ st q →
+      ∃ u l, rawRead s.net (NativeRetainedFanNames.labelKey s) l Γ st q = some u ∧ Term.Beta v u)
     (away : e.away f.positiveId f.negativeId) :
     ∃ u outFuel, Steps Term.Beta (count r.net (NativeRetainedFanNames.labelKey r) f.negativeId fuel ctx e) t u ∧
       rawRead s.net (NativeRetainedFanNames.labelKey s) outFuel env ctx e = some u := by
@@ -121,16 +165,12 @@ theorem develop (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f
   | zero => contradiction
   | succ k ih =>
     by_cases selected : Readback.mate r.net e = some (.port f.negativeId 2)
-    · cases k with
-      | zero => simp only [SupportedFrontier,selected,if_true] at support
-      | succ k =>
-        have ok := support
-        simp only [SupportedFrontier,selected,if_true] at ok
-        obtain ⟨u,l,post,edge⟩ := NativeKeyedBetaBody.firing_occurrence wf fire beta
-          (PassiveReadNormal.mate_wire selected) away hit ok.1 ok.2
-        exact ⟨u,l,by simpa only [count,selected,if_true] using (Steps.cons edge (.nil) : Steps Term.Beta 1 t u),post⟩
     · have ok := support
-      simp only [SupportedFrontier,if_neg selected] at ok
+      simp only [FrontierBy,selected,if_true] at ok
+      obtain ⟨u,l,post,edge⟩ := atApp selected away hit ok
+      exact ⟨u,l,by simpa only [count,selected,if_true] using (Steps.cons edge (.nil) : Steps Term.Beta 1 t u),post⟩
+    · have ok := support
+      simp only [FrontierBy,if_neg selected] at ok
       have moved := keep_move wf fire beta ok.1 away (ctx := ctx)
       have children := NativeKeyedBetaBody.children_away (key := NativeRetainedFanNames.labelKey r) (ctx := ctx) ok.1
       obtain ⟨v,next,step⟩ : ∃ v next, rawMove r.net (NativeRetainedFanNames.labelKey r) e ctx = (v,next) := ⟨_,_,rfl⟩
@@ -172,6 +212,23 @@ theorem develop (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f
         obtain ⟨u,l,steps,post⟩ := ih hit ok.2 children
         exact ⟨u,l+1,by simpa only [count,if_neg selected,step] using steps,
           by simpa only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step] using post⟩
+
+/-- One real beta, any finite successful old keyed read and its checked
+frontier: derive the new term, exact logical count and actual post-read. -/
+theorem develop (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f s)
+    (beta : f.action = ⟨.lam,.app,none⟩)
+    (hit : rawRead r.net (NativeRetainedFanNames.labelKey r) fuel env ctx e = some t)
+    (support : SupportedFrontier r.net (NativeRetainedFanNames.labelKey r) f.positiveId f.negativeId fuel env ctx e)
+    (away : e.away f.positiveId f.negativeId) :
+    ∃ u outFuel, Steps Term.Beta (count r.net (NativeRetainedFanNames.labelKey r) f.negativeId fuel ctx e) t u ∧
+      rawRead s.net (NativeRetainedFanNames.labelKey s) outFuel env ctx e = some u := by
+  apply develop_by wf fire beta hit (frontier_of_old support) _ away
+  intro k Γ st q v selected outside read ok
+  cases k with
+  | zero => exact False.elim ok
+  | succ k =>
+    exact NativeKeyedBetaBody.firing_occurrence wf fire beta
+      (PassiveReadNormal.mate_wire selected) outside read ok.1 ok.2
 
 /-- Native root adapter: its pin is automatically outside the consumed pair. -/
 theorem root_develop (wf : r.net.WellFormed nativeSignature [.neg]) (fire : RefFire o r f s)
