@@ -82,5 +82,25 @@
   {
     "module": "S8S10.NativeKeyedInsertedScopeRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.public_certificate"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.safe_iff_count_zero"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.returning_operand_smaller"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.return_of_nonzero"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.safe_of_return_bound"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.no_operand_return"
   }
 ]

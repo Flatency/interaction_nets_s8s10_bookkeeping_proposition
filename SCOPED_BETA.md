@@ -53,3 +53,22 @@ alignment and target-owner exclusion, not evaluated as the expected
 result. This fixture does not require divergent physical itineraries
 between the argument and its substitution. The separate local alternate
 path regression still carries no compiled reachability claim.
+
+## The operand wire-safety check is a zero count
+
+For a successful read from APP.argument, with the active LAM absent
+from the caller scope, `ReadSafe` is equivalent to a zero selected-APP
+count. No successful path can first enter the retired LAM through a
+different function port or bind it while it is absent from the scope.
+The only remaining obstruction is a return to APP.result.
+
+If that return does occur, every successful old argument read at its
+arriving stack is strictly smaller than the original operand,
+independently of fuel and lexical environment. Accordingly a size
+lower bound only at these actual return contexts suffices to prove
+safety; no uniform empty-stack read is needed.
+
+The inserted-scope regression now gets operand safety from the zero
+count, computed from the actual fan hop and binder rather than a
+specialized copied-operand safety proof. This does not establish zero
+counts or suitable size bounds on all mixed histories.

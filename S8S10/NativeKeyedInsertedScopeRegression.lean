@@ -2,6 +2,7 @@ import S8S10.NativeKeyedScopedPublicBeta
 import S8S10.NativeAnnLastWitness
 import S8S10.NativeKeyedCopiedOperandSafe
 import S8S10.NativeKeyedScopedAlignment
+import S8S10.NativeKeyedOperandReentry
 
 namespace S8S10.PortOrigin.NativeKeyedInsertedScopeRegression
 
@@ -95,6 +96,12 @@ private theorem alignment (b c : Bool) : NativeRelationalRead.Alignment mv mv (P
     · cases b <;> rfl
     · cases b <;> cases c <;> rfl
 
+/-- This actual operand takes just the fan hop and a binder leaf, so
+the selected APP is not counted at any fuel. -/
+theorem no_operand_return (b c : Bool) (fuel : Nat) :
+    NativeKeyedBetaFrontier.count r2.net key 8 fuel (cut b c) (.port 8 1) = 0 := by
+  rcases fuel with _|_|k <;> cases b <;> cases c <;> rfl
+
 /-- No target de Bruijn read is computed. The paired traversal gives
 the old caller-scope read; the actual queried binder lies in that outer
 scope, and excludes the retained inner lambda. -/
@@ -103,7 +110,8 @@ theorem scoped_cut (b c : Bool) :
   apply NativeKeyedScopedAlignment.insert_scope (alignment b c) (PathPair.enter (b := b) (c := c)) (old_operand b)
   intro fuel argument
   have fresh : 9 ∉ env b := by cases b <;> decide
-  refine ⟨NativeKeyedCopiedOperandSafe.read_safe (key := key) wf1 copy live use rfl fresh argument,?_⟩
+  refine ⟨(NativeKeyedOperandReentry.safe_iff_count_zero wf2 live fresh argument).mpr
+    (no_operand_return b c fuel),?_⟩
   intro owner asked collision
   have outer := NativeKeyedSyntaxCut.copied_queries_outer (key := key) wf1 copy use rfl argument asked
   have notLocal : 10 ∉ env b := by cases b <;> decide
