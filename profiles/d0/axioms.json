@@ -610,5 +610,17 @@
   {
     "module": "S8S10.OriginalD0CheckedProgress",
     "declaration": "S8S10.PortOrigin.OriginalD0CheckedProgress.ordinary_sound"
+  },
+  {
+    "module": "S8S10.OriginalD0HaltResidual",
+    "declaration": "S8S10.PortOrigin.OriginalD0HaltResidual.public_extension"
+  },
+  {
+    "module": "S8S10.OriginalD0HaltResidual",
+    "declaration": "S8S10.PortOrigin.OriginalD0HaltResidual.residual_progress"
+  },
+  {
+    "module": "S8S10.OriginalD0HaltResidual",
+    "declaration": "S8S10.PortOrigin.OriginalD0HaltResidual.ordinary_sound"
   }
 ]
