@@ -11,6 +11,9 @@ REMAP = {"S8S10." + n: "S8S10." + n + "Core" for n in (
 REMAP.update({"S8S10.LexicalSubterm": "S8S10.LexicalSubtermCore",
               "S8S10.VariablePortReference": "S8S10.VariablePortCopyCore"})
 
+REMAP.update({"S8S10." + n: "S8S10.BodyReturnSourceCore" for n in
+              ("SourceSocketPins", "BodyReturnPorts", "BodyReturnDomain")})
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 

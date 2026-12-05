@@ -198,5 +198,41 @@
   {
     "module": "S8S10.VariablePortCopyCells",
     "declaration": "S8S10.PortOrigin.VariablePortReference.cell_after_copy"
+  },
+  {
+    "module": "S8S10.BodyReturnCopyCells",
+    "declaration": "S8S10.PortOrigin.MultiOwnerBodyReturn.Window.owner_at_return"
+  },
+  {
+    "module": "S8S10.BodyReturnCopyCells",
+    "declaration": "S8S10.PortOrigin.MultiOwnerBodyReturn.Window.cell_at_return"
+  },
+  {
+    "module": "S8S10.BodyReturnCopyCells",
+    "declaration": "S8S10.PortOrigin.MultiOwnerBodyReturn.Window.covers_at_return"
+  },
+  {
+    "module": "S8S10.BodyReturnCopyCells",
+    "declaration": "S8S10.PortOrigin.MultiOwnerBodyReturn.Window.report_at_return"
+  },
+  {
+    "module": "S8S10.BodyReturnPublicCell",
+    "declaration": "S8S10.PortOrigin.BodyReturnPublicCell.checkpoint_of_source"
+  },
+  {
+    "module": "S8S10.BodyReturnPublicCell",
+    "declaration": "S8S10.PortOrigin.BodyReturnPublicCell.raw_report"
+  },
+  {
+    "module": "S8S10.BodyReturnPublicCell",
+    "declaration": "S8S10.PortOrigin.BodyReturnPublicCell.crossing"
+  },
+  {
+    "module": "S8S10.BodyReturnPublicCell",
+    "declaration": "S8S10.PortOrigin.BodyReturnPublicCell.excludes_public_ann"
+  },
+  {
+    "module": "S8S10.BodyReturnPublicCell",
+    "declaration": "S8S10.PortOrigin.BodyReturnPublicCell.excludes_lifted_contact"
   }
 ]

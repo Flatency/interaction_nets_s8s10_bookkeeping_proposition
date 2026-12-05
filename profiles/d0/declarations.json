@@ -368,34 +368,6 @@
       }
     ]
   },
-  "S8S10.BodyReturnDomain": {
-    "source_sha256": "6b4d541d50aafac581b4b769a5fff2372cd45b21d0dda389f79ceef4b846a8ee",
-    "parts": [
-      {
-        "scaffold": "import S8S10.SourceSocketPins\n"
-      },
-      {
-        "start": 4,
-        "end": 4,
-        "sha256": "dfdc64e6b1d86ebb4231a3c6d60e018c3e1fa81c3ad420ed9b897fc61dae75d5"
-      },
-      {
-        "start": 7,
-        "end": 7,
-        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
-      },
-      {
-        "start": 66,
-        "end": 71,
-        "sha256": "753b8792582c41f3d826b984e7035a704cf6595632a298aea84fdf66add6741e"
-      },
-      {
-        "start": 140,
-        "end": 141,
-        "sha256": "8e37f1e506753d63a476869b67b1d571f9b43924acc8f975b70d5455168c7fe9"
-      }
-    ]
-  },
   "S8S10.BodyReturnExposure": {
     "source_sha256": "4f2c9b801f66cd20c990f7eab32d2a062fa236ead1ba67e8b59e67ef4054848a",
     "parts": [
@@ -421,42 +393,6 @@
         "start": 100,
         "end": 101,
         "sha256": "2d5432a1740081ac0412c763e2bb3392d9015633e9f27ff260d074bbc95dbfa0"
-      }
-    ]
-  },
-  "S8S10.BodyReturnPorts": {
-    "source_sha256": "8aaaaaf8d482b1a298d7a28e73f78fa039f05b611f4b973cc28bdf7e9eefffc6",
-    "parts": [
-      {
-        "scaffold": "import S8S10.SourceSocketPins\n"
-      },
-      {
-        "start": 3,
-        "end": 3,
-        "sha256": "25082134beaa23471a528c49549ce72e9aae7a8143749837448730534702146f"
-      },
-      {
-        "scaffold": "open Source (Addr)\n"
-      },
-      {
-        "start": 6,
-        "end": 6,
-        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
-      },
-      {
-        "start": 12,
-        "end": 16,
-        "sha256": "343140dd45d27a2cc77e9acb6121dbbb05aa3e76d5b700aef2bb6422c83b20e2"
-      },
-      {
-        "start": 39,
-        "end": 40,
-        "sha256": "143ea68054403eb86227ad0d89583d18496e4ab6766df72b3749f023d7598041"
-      },
-      {
-        "start": 79,
-        "end": 80,
-        "sha256": "f55ddd32af9c954e14b9ba6676d5924a6b9ebbadb007c0185017f18ce38a2cdd"
       }
     ]
   },
@@ -2008,69 +1944,21 @@
     ]
   },
   "S8S10.MultiOwnerBodyReturn": {
-    "source_sha256": "0e432253590ae504e1fd4c032d28ae95d1dd974f0ffa2fe1890ea517e57566ab",
+    "source_sha256": "bc6da3e4c0d603358c3cfbf9fbfe1008e1d31b4e71ec58a194225dc9adb71eb1",
     "parts": [
       {
-        "scaffold": "import S8S10.BodyReturnPorts\n"
-      },
-      {
-        "start": 1,
-        "end": 1,
-        "sha256": "e82fd57f495df899075e52b09eac73fc9269161cf60845f9e0b8a810378337bf"
-      },
-      {
-        "scaffold": "import S8S10.BodyReturnDomain\n"
+        "scaffold": "import S8S10.BodyReturnSourceCore\n"
       },
       {
         "scaffold": "import S8S10.FrozenSocketOrigins\n"
       },
       {
-        "scaffold": "import S8S10.ProducerBindingTransport\n"
+        "scaffold": "import S8S10.ProducerBindingTransportCore\n"
       },
       {
-        "start": 3,
-        "end": 3,
-        "sha256": "ddd2f8699854d47e3bdb83e8f6331064b50d18988855c67bb07baa989fb087f0"
-      },
-      {
-        "start": 5,
-        "end": 5,
-        "sha256": "1602f2cab83bce2731a0f4bdf71227d28939d05ea385d5e894d46b6eaadd0946"
-      },
-      {
-        "start": 9,
-        "end": 9,
-        "sha256": "042899192f7654eb0bcec8d6c77537acaa52f9f0de405ccededb55ec5235ba07"
-      },
-      {
-        "start": 6,
-        "end": 8,
-        "sha256": "dd3d420355eaaee4fed6a70ac0a78f9ce36069cf85ee4a3a56b85b3472248708"
-      },
-      {
-        "start": 13,
-        "end": 31,
-        "sha256": "60d258d3e1c720a241081cf89ee7dfe50206ce4946ddcb95eb9da83caa85a5a6"
-      },
-      {
-        "start": 31,
-        "end": 35,
-        "sha256": "4ae9b2f6e23eb6f05c749c83f9d67fa93466e7e8c8552289aa94fd7c862dc3e4"
-      },
-      {
-        "start": 46,
-        "end": 77,
-        "sha256": "45b3a37014fe74beeb2b729a8b81fb50dd928d1189945fb32178bfffd4f445f4"
-      },
-      {
-        "start": 116,
-        "end": 118,
-        "sha256": "e9f2b1f458e545ae25ab01bad1a309f844ba0e50fd47daf1263c09bd48da2379"
-      },
-      {
-        "start": 127,
-        "end": 127,
-        "sha256": "c8b3dd26c8ef089005df163024a236bbdc00f0ca54e1f437937e37b4b139b62d"
+        "start": 4,
+        "end": 43,
+        "sha256": "42fd82d0df87cf8754178596e03958d6415ee7edceb021bbc650e740f27c8068"
       }
     ]
   },
@@ -2379,32 +2267,6 @@
         "start": 3,
         "end": 113,
         "sha256": "6287a1fe1dcb648bcebc7273b85d62b9cf5ae77854327480a4fb2ad05784c209"
-      }
-    ]
-  },
-  "S8S10.SourceSocketPins": {
-    "source_sha256": "56c5910d6eb668dc4630243fce955f0896b395eb7b7033f5429833faeedd5580",
-    "parts": [
-      {
-        "scaffold": "import S8S10.GroupedRequestOrigins\n"
-      },
-      {
-        "start": 3,
-        "end": 3,
-        "sha256": "163517df430ac94a32241b3c81d928e93a84a0609116b6646e486d3a7ffc46e0"
-      },
-      {
-        "scaffold": "open Development (Mark)\n"
-      },
-      {
-        "start": 54,
-        "end": 57,
-        "sha256": "841625315702eae8d4b29d75fa39e1d44f1f5049fa9e5ce255e8d82c2173435d"
-      },
-      {
-        "start": 155,
-        "end": 156,
-        "sha256": "bb4e8aee4daada23790cc6d31cb2504d0d5653fd6825f844f6c107122cb04170"
       }
     ]
   },

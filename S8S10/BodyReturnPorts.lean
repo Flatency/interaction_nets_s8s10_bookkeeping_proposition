@@ -1,3 +1,4 @@
+import S8S10.BodyReturnSourceCore
 import S8S10.FrozenSocketOrigins
 
 namespace S8S10.PortOrigin.BodyReturnPorts
@@ -6,37 +7,6 @@ open Source (Addr subtermAt)
 open Development (Mark)
 open CopyScopeHistory (Pins)
 open FrozenSocketOrigins (Origin locate reqMarks)
-
-/-- All variable leaves, relative to the root of a syntactic body.
-    Under a lambda, a nested binder still has its ordinary de Bruijn index. -/
-def leaves : Term → List Addr
-  | .var _ => [[]]
-  | .lam b => (leaves b).map (.body :: ·)
-  | .app f a => (leaves f).map (.fn :: ·) ++ (leaves a).map (.arg :: ·)
-
-theorem mem_leaves (body : Term) (p : Addr) :
-    p ∈ leaves body ↔ ∃ k, subtermAt body p = some (.var k) := by
-  induction body generalizing p with
-  | var k => cases p with
-    | nil => simp [leaves,subtermAt]
-    | cons dir rest => cases dir <;> simp [leaves,subtermAt]
-  | lam b ih => cases p with
-    | nil => simp [leaves,subtermAt]
-    | cons dir rest => cases dir <;> simp [leaves,subtermAt,ih]
-  | app f a hf ha => cases p with
-    | nil => simp [leaves,subtermAt]
-    | cons dir rest => cases dir <;> simp [leaves,subtermAt,hf,ha]
-
-def singleBinder (body : Term) : Bool :=
-  (leaves body).all fun p => subtermAt body p == some (.var (p.count .body))
-
-/-- Every variable represented at this socket has this owner. In
-    particular a locally shadowed variable rejects this interpretation. -/
-theorem owner_of_leaf (owns : singleBinder body = true) (atLam : subtermAt t owner = some (.lam body))
-    (use : subtermAt body p = some (.var n)) : Source.binderAt t (owner ++ .body :: p) = some owner :=
-  Source.binderAt_of_body_index atLam (beq_iff_eq.mp (List.all_eq_true.mp owns p ((mem_leaves ..).mpr ⟨n,use⟩)))
-
-def leafMark (binder : Mark) (p : Addr) : Mark := ⟨binder.origin ++ .body :: p,binder.copies⟩
 
 def pinsFor (r c : SourceSocketPins.Request) (binder : Mark) (body : Term) : Pins :=
   let vs := (leaves body).map (leafMark binder)
