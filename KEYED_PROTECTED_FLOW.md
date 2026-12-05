@@ -10,8 +10,10 @@ eventual selected copy still requires an actual matching request.
 
 The original lambda-copy and positive-demand crossing of a negative
 request both satisfy the patch bound. Frozen application copying does
-not: it creates two negative nodes. This is a boundary of this
-sufficient criterion, not a general impossibility result for LAPP.
+not: the two actual negative nodes both inherit the same decoded
+request key. This invalidates global per-key negative uniqueness, not
+the correctness of LAPP. The real frozen-copy regression combines that
+failure with the independently derived unchanged keyed root read.
 
 The same outermost lexical syntax provider can now be used after a
 mixed actual prefix that transports the protected request by these
@@ -22,4 +24,4 @@ negative request. Its strict no-touch precondition is false.
 
 This does not derive the selected local syntax certificates for
 arbitrary histories or close obligation ②. Lean 4.24.0, two new original
-Lean modules and nine focused transitive axiom checks.
+Lean modules and eleven focused transitive axiom checks.

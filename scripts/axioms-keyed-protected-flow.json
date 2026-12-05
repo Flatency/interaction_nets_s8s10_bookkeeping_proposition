@@ -34,5 +34,13 @@
   {
     "module": "S8S10.NativeKeyedProtectedFlowRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.Regression.unique_after_move"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.frozen_splits_key"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlowRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.Regression.actual_frozen_boundary"
   }
 ]

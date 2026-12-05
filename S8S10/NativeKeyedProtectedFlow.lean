@@ -1,4 +1,5 @@
 import S8S10.NativeKeyedProtectedInput
+import S8S10.NativeKeyedLappCopy
 
 /-! Moving the chosen negative request preserves its uniqueness whenever
 the actual patch contains at most one negative node. -/
@@ -26,6 +27,29 @@ theorem frozen_not_single (h : f.action = ⟨.lapp,.dupNeg,none⟩) : ¬ AtMostO
   unfold AtMostOneNegative
   rw [h]
   decide +kernel
+
+/-- The frozen-copy boundary is semantic, not just a conservative
+counting guard. Both actual new negative nodes inherit the same old
+decoded request key, so uniqueness genuinely fails on the full net. -/
+theorem frozen_splits_key (edge : RefFire o r f s)
+    (rule : f.action.positive = .lapp ∧ f.action.negative = .dupNeg)
+    (records : NativeKeyedFanControl.Recorded r)
+    (matched : labelKey r f.negativeId .dupNeg = some name) :
+    ¬ UniqueRequest s name := by
+  have keys := NativeKeyedLappCopy.front_keys edge rule records
+  have resident (b : Bool) : (f.before.nextId+(2+b.toNat),Tag.dupNeg) ∈ s.net.nodes := by
+    cases edge with
+    | @fire p n pos neg rhs pair selected =>
+      obtain ⟨rfl,rfl⟩ := rule
+      rw [FrozenCopyRead.native_patch] at selected
+      cases selected
+      apply FanExchangeGraph.contract_member.mpr
+      exact .inr ⟨2+b.toNat,by cases b <;> decide,rfl⟩
+  intro unique
+  have eq := unique (resident false) (resident true)
+    ((keys false).trans matched) ((keys true).trans matched)
+  change f.before.nextId+2 = f.before.nextId+3 at eq
+  omega
 
 private theorem one_slot {rhs : Net Tag} (tail : (rhs.nodes.filter (fun x => x.2 == .dupNeg)).length ≤ 1)
     (left : (i,.dupNeg) ∈ rhs.nodes) (right : (j,.dupNeg) ∈ rhs.nodes) : i = j := by
