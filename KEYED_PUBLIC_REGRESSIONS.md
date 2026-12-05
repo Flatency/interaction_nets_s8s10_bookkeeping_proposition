@@ -23,3 +23,24 @@ coverage declarations byte for byte with their previous names. Their
 older entry modules still import them. No coverage predicate or public
 specification has been weakened. The legacy aggregate/full build was
 not run for this change.
+
+## Source-origin and frozen-copy clients
+
+The nonempty argument client now builds both selected local syntax
+certificates from the whole original compiler syntax, through the
+actual initial beta and lambda copy. The existing public dispatcher
+uses that derived old Residual and again establishes the exact
+two-contraction source development. The ordinary lexical theorem does
+not say that arbitrary substituted shared uses retain compiler syntax.
+
+The separate original public frozen-copy example uses no pairing
+report and no additional readiness assumption. Its real LAPP firing
+has zero source beta work and preserves the finite keyed root.
+On the actual function-binder corridor, it also preserves the retained
+binder owner and the selected top bit in both branches, even though
+the patch births two negative fans with the same key. The theorem
+only checks this supported corridor, not all frozen/copied bodies.
+
+Lean 4.24.0: the original 268- and 265-module target closures and ten
+focused transitive axiom checks. No legacy aggregate or full-library
+build is claimed.

@@ -1,6 +1,7 @@
 import S8S10.NativeKeyedPublicEndpoint
 import S8S10.NativeKeyedCopiedOperandRegression
-import S8S10.NativeKeyedBetaDemandGateRegression
+import S8S10.NativeKeyedBirthFreeHistory
+import S8S10.NativeNormalSyntaxPrefixRegression
 
 /-! The empty-operand limitation occurs on an actual original public
 trace, for every reader. These three steps do not consult pairing
@@ -25,13 +26,33 @@ theorem prefix_public (R : Reader) :
 theorem beta_public (R : Reader) : Fires R source r2 f2 r3 :=
   nonfan fire2 rfl
 
+private theorem source_sites :
+    NativeKeyedBirthFreeHistory.BoundedSites r2.net
+      (NativeRetainedFanNames.labelKey r2) 9 8 10 [] (fun _ => []) (.pin 0) := by
+  change (True ∧ (∃ w, Compiler.SyntaxAt r2.net [9,12,1] (.port 9 2) w)) ∧
+    (∃ w, Compiler.SyntaxAt r2.net [9,13,1] (.port 9 2) w)
+  exact ⟨⟨trivial,⟨_,NativeNormalSyntaxPrefix.Regression.actual_body false⟩⟩,
+    ⟨_,NativeNormalSyntaxPrefix.Regression.actual_body true⟩⟩
+
+/-- The selected lexical body certificates come from the original
+whole compiler syntax, transported through the actual first beta and
+lambda copy. The old support is not a local syntax assumption or a
+computed Residual. -/
+theorem source_residual : NativeKeyedUseFrontier.Residual r2.net
+    (NativeRetainedFanNames.labelKey r2) 9 8 30 [] (fun _ => []) (.pin 0) :=
+  NativeKeyedSyntaxFrontier.compiled (appId := 8) closed
+    NativeKeyedBodyStackHistoryRegression.beta_prefix NativeKeyedBodyStackHistoryRegression.beta_only
+    fire1 ⟨rfl,rfl⟩ actual_keys.1 (by decide +kernel)
+    (by unfold Net.HasWire; decide +kernel) (by unfold Net.HasWire; decide +kernel)
+    (by decide) selected_live old_root (fun path found => source_sites.provides path found)
+
 theorem last_ready : Ready r2 f2 := by
   constructor
   · intro _ _ term seen
     obtain ⟨_,read⟩ := seen
     have same := NativeKeyedOrdinaryRead.decode_unique read old_root
     subst term
-    exact ⟨30,old_root,NativeKeyedBetaDemandGate.Regression.actual_residual⟩
+    exact ⟨30,old_root,source_residual⟩
   · intro wrong
     cases wrong
   · intro wrong
@@ -58,7 +79,9 @@ theorem dispatcher (R : Reader) :
 theorem exact_two (R : Reader) :
     Fires R source r2 f2 r3 ∧
       ∃ out, Steps Term.Beta 2 afterOuter out ∧ Reads r3 (fun _ => []) out := by
-  obtain ⟨out, fuel, steps, read⟩ := NativeKeyedBetaDemandGate.Regression.actual_development
+  have next := NativeKeyedUseFrontier.root_develop wf2 fire2 rfl nonidentity old_root source_residual
+  rw [show f2.negativeId = 8 from rfl,logical_count] at next
+  obtain ⟨out,fuel,steps,read⟩ := next
   exact ⟨beta_public R,out,steps,⟨fuel,read⟩⟩
 
 end S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand
