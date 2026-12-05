@@ -1,0 +1,46 @@
+[
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.compatible_mono"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.syntax_compatible_all"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.cut_nodup"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.absent_in_locals"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.copied_queries_outer"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.copied_operand_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCut",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.compiled_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCutRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.Regression.actual_syntax"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCutRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.Regression.actual_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCutRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.Regression.actual_residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedSyntaxCutRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSyntaxCut.Regression.actual_two"
+  }
+]
