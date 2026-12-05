@@ -2730,5 +2730,148 @@
         "sha256": "8082fa558f28052ab70f0901f85ca900d467e0f7114bd5d43fd650240f345609"
       }
     ]
+  },
+  "S8S10.LampingReadbackConstruction": {
+    "source_sha256": "0ef3f9dfebf7c44e9aaa0d355c2c4742f9f58913c4ebcb4bad068caa226ee0da",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingReadbackKeyCore\n"
+      },
+      {
+        "scaffold": "import S8S10.Readback\n"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "sha256": "08b525768afc895da1da2b0e17c2899d36e5f19c90e8f66df61bc4905d2cf9e1"
+      },
+      {
+        "start": 24,
+        "end": 41,
+        "sha256": "7b9f484c4d8e75cac204abc161074e112b37826941daa86862718b364fb8c609"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.LampingReadbackConstruction\n"
+      }
+    ]
+  },
+  "S8S10.RootComponentProjection": {
+    "source_sha256": "f51901dcef680b762c7401ab063f27f926ea7d82f99ab98b3c6f851c6f3c4f38",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingReadbackConstruction\n"
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "sha256": "a7d17a16ee8ca6aca95d53e92cc4063a6895d488618f1b3563ab7e6875288854"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.RootComponentProjection\n"
+      }
+    ]
+  },
+  "S8S10.NativeCopyReadTrace": {
+    "source_sha256": "6dbb4199f676d2e02b64b20faef7042d75cd3ba2225e9ef974b33c3f458923e7",
+    "parts": [
+      {
+        "scaffold": "import S8S10.LampingReadbackKeyCore\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "3bb575a8a0e0eb5ade0cfdd635401c5d110d2816b746279869398adefb37b1ce"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "sha256": "aaf335f9e32378ed71b8d5fba04f064aa1cb518d242f7ee55b4f44f7a0ce0079"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.NativeCopyReadTrace\n"
+      }
+    ]
+  },
+  "S8S10.NativeResidualBetaTrace": {
+    "source_sha256": "fc38f26530657d43a4adde337036b09c02ea24ce39ecca466d1fdaecb2e15f81",
+    "parts": [
+      {
+        "scaffold": "import S8S10.Readback\n"
+      },
+      {
+        "scaffold": "import S8S10.LampingReadbackKeyCore\n"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "75b4ba9bb17d519212be43f1572fcc2120afc7c9cdf0a14b6505f7f76c4300cf"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "sha256": "9a25bbe26905c2c583e05af87a854d2e3c921a054d52f4d5d04c2ce72ba75432"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.NativeResidualBeta\n"
+      }
+    ]
+  },
+  "S8S10.NativeCheckpointCoverage": {
+    "source_sha256": "a5e28a354616a9b60dad349084b125c63342a654fdd14cbe2819d7ff4905a415",
+    "parts": [
+      {
+        "scaffold": "import S8S10.NativeCopyReadTrace\n"
+      },
+      {
+        "scaffold": "import S8S10.NativeResidualBetaTrace\n"
+      },
+      {
+        "scaffold": "import S8S10.RootComponentProjection\n"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "sha256": "fc371bb674325488c8f482c27d575f462aa04271ff6ee82d217a07ed38dd6113"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "sha256": "6dbf47f8ad715f3581d0946aaa3670fbb00b57da1551ddc1a5ba26994b9a7744"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "sha256": "ba8b002b3ed4520902c82f6e04c715a4685a8ceb81f630f0bb316d73e71817aa"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.NativeCheckpointCoverage\n"
+      }
+    ]
+  },
+  "S8S10.CompleteKeySpecification": {
+    "source_sha256": "164806a62f0c3c1afc0e9e0350b7aec4d7b138bc9dd51d83ba563c23b1c955e5",
+    "parts": [
+      {
+        "scaffold": "import S8S10.CompleteKeyReferenceCore\n"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "sha256": "b9da948b9780f29b6a6143f83814118f804905a33d4a24dd83bd9060ae1da876"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "sha256": "70c8abb3baba81f8505e48951217e27e3929c7695f069692b57556c90812cedc"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "sha256": "859bd138e3f9b11b5622cb0cdc9eecd60b61f7a6077a56dd81d7547d2ac16ebe"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.CompleteKeySpecification\n"
+      }
+    ]
   }
 }

@@ -434,5 +434,25 @@
   {
     "module": "S8S10.RepeatedFinalPublicAnn",
     "declaration": "S8S10.PortOrigin.RepeatedFinalPublicAnn.ordinary_halt"
+  },
+  {
+    "module": "S8S10.SeparatedBodyFanGate",
+    "declaration": "S8S10.PortOrigin.SeparatedBodyFanGate.ann_action"
+  },
+  {
+    "module": "S8S10.SeparatedBodyFanGate",
+    "declaration": "S8S10.PortOrigin.SeparatedBodyFanGate.gate"
+  },
+  {
+    "module": "S8S10.SeparatedBodyFanGate",
+    "declaration": "S8S10.PortOrigin.SeparatedBodyFanGate.Repeated.checked"
+  },
+  {
+    "module": "S8S10.RepeatedOrdinaryClause",
+    "declaration": "S8S10.PortOrigin.RepeatedOrdinaryClause.uncovered"
+  },
+  {
+    "module": "S8S10.RepeatedOrdinaryClause",
+    "declaration": "S8S10.PortOrigin.RepeatedOrdinaryClause.ordinary_clause"
   }
 ]
