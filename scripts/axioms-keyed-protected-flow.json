@@ -1,0 +1,38 @@
+[
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.lam_single"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.demand_single"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.frozen_not_single"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.reallocate"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.compiled"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlow",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlowRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.Regression.touches_actual_request"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlowRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.Regression.displacement"
+  },
+  {
+    "module": "S8S10.NativeKeyedProtectedFlowRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedProtectedFlow.Regression.unique_after_move"
+  }
+]
