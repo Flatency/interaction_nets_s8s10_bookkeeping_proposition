@@ -14,5 +14,25 @@
   {
     "module": "S8S10.NativeKeyedPrefixDemandRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.Regression.replay"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.requires_present_bits"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.compatible_of_empty_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.replay_of_empty"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.demand_congr"
+  },
+  {
+    "module": "S8S10.NativeKeyedPrefixDemand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPrefixDemand.pair_compatible_of_empty_read"
   }
 ]

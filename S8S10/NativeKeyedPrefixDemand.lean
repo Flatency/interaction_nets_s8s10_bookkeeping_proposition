@@ -233,4 +233,122 @@ theorem compatible_iff [DecidableEq K] {key : Nat → Tag → K} :
       case application f a => exact max_agree (ih follow.1) (ih follow.2)
       case follow q => exact ih follow
 
+private def Bounded (need : Need K) (ctx : Context K) :=
+  ∀ k, need k ≤ (ctx k).length
+
+private theorem pull_bounded [DecidableEq K] {op : Layer K}
+    (active : (op.run old).1 ≠ .stuck)
+    (bounded : Bounded down (op.run old).2) : Bounded (op.pull down) old := by
+  cases op with
+  | neutral => exact bounded
+  | push name bit next =>
+    intro k
+    by_cases eq : k = name
+    · subst k
+      have h : down name ≤ (old name).length + 1 := by
+        simpa [Layer.run,FanContext.push] using bounded name
+      change (if name = name then down name - 1 else down name) ≤ (old name).length
+      rw [if_pos rfl]
+      omega
+    · simpa only [Layer.run,FanContext.push,Layer.pull,if_neg eq] using bounded k
+  | pop name owner =>
+    cases h : old name with
+    | nil => exact (active (by simp [Layer.run,h])).elim
+    | cons bit tail =>
+      intro k
+      by_cases eq : k = name
+      · subst k
+        have b : down name ≤ tail.length := by simpa [Layer.run,h,setStack] using bounded name
+        change (if name = name then down name + 1 else down name) ≤ (old name).length
+        rw [if_pos rfl,h,List.length_cons]
+        omega
+      · simpa only [Layer.run,h,setStack,Layer.pull,if_neg eq] using bounded k
+
+/-- A successful finite read consumes no initially missing stack bits.
+The statement follows from the actual finite view tree, including both
+children of each application. -/
+theorem requires_present_bits [DecidableEq K] {key : Nat → Tag → K}
+    (read : NativeBalancedFanRead.rawRead g key fuel env ctx e = some t) (name : K) :
+    demand g key fuel ctx e name ≤ (ctx name).length := by
+  have h : Bounded (demand g key fuel ctx e) ctx := by
+    induction fuel generalizing env ctx e t with
+    | zero => contradiction
+    | succ k ih =>
+      obtain ⟨v,next,mv⟩ : ∃ v next, rawMove g key e ctx = (v,next) := ⟨_,_,rfl⟩
+      simp only [demand,mv]
+      apply pull_bounded
+      · rw [run_actual,mv]
+        intro bad
+        simp only [NativeBalancedFanRead.rawRead,NativeBalancedFanRead.decode.eq_2,mv,bad] at read
+        contradiction
+      · rw [run_actual,mv]
+        cases v
+        all_goals simp only [NativeBalancedFanRead.rawRead,NativeBalancedFanRead.decode.eq_2,mv] at read
+        case stuck => contradiction
+        case binder => intro _; exact Nat.zero_le _
+        case abstraction n =>
+          obtain ⟨b,yes,_⟩ := Option.map_eq_some_iff.mp read
+          exact ih yes
+        case application f a =>
+          obtain ⟨fn,left,rest⟩ := Option.bind_eq_some_iff.mp read
+          obtain ⟨arg,right,_⟩ := Option.map_eq_some_iff.mp rest
+          intro x
+          exact Nat.max_le.mpr ⟨ih left x,ih right x⟩
+        case follow q => exact ih read
+  exact h name
+
+/-- If a subreader succeeds from empty stacks, it is insulated from every
+incoming context, on the same graph and at the same fuel. No global
+reachability or rewriting conclusion is implied. -/
+theorem compatible_of_empty_read [DecidableEq K] {key : Nat → Tag → K}
+    (read : NativeBalancedFanRead.rawRead g key fuel env (fun _ => []) e = some t)
+    (other : Context K) :
+    Compatible (rawMove g key) fuel (fun _ => []) other e := by
+  apply compatible
+  intro k
+  have zero : demand g key fuel (fun _ => []) e k = 0 :=
+    Nat.le_zero.mp (requires_present_bits read k)
+  simp only [zero,List.take_zero]
+
+theorem replay_of_empty [DecidableEq K] {key : Nat → Tag → K}
+    (read : NativeBalancedFanRead.rawRead g key fuel env (fun _ => []) e = some t)
+    (other : Context K) :
+    NativeBalancedFanRead.rawRead g key fuel env other e = some t :=
+  NativeKeyedBetaBody.compatible_read (compatible_of_empty_read read other) read
+
+/-- Comparable finite view trees require the same prefix depths even if
+their unread stack tails differ. -/
+theorem demand_congr [DecidableEq K] {key : Nat → Tag → K}
+    (same : Compatible (rawMove g key) fuel left right e) :
+    demand g key fuel left e = demand g key fuel right e := by
+  induction fuel generalizing left right e with
+  | zero => rfl
+  | succ k ih =>
+    obtain ⟨v,next,leftHit⟩ : ∃ v next, rawMove g key e left = (v,next) := ⟨_,_,rfl⟩
+    obtain ⟨w,out,rightHit⟩ : ∃ w out, rawMove g key e right = (w,out) := ⟨_,_,rfl⟩
+    have form := same.1
+    simp only [leftHit,rightHit] at form
+    subst w
+    have follow := same.2
+    simp only [leftHit,rightHit] at follow
+    cases v <;> simp only [demand,leftHit,rightHit] <;> first | rfl | skip
+    case abstraction n => rw [ih follow]
+    case application f a => rw [ih follow.1,ih follow.2]
+    case follow q => rw [ih follow]
+
+/-- Existing non-direct-beta Compatibility checks may compare two
+arbitrary nonempty contexts when the fixed subreader also succeeds from
+empty stacks. This builds only compatibility, not the remaining body
+head or substitution support. -/
+theorem pair_compatible_of_empty_read [DecidableEq K] {key : Nat → Tag → K}
+    (read : NativeBalancedFanRead.rawRead g key fuel env (fun _ => []) e = some t)
+    (left right : Context K) :
+    Compatible (rawMove g key) fuel left right e := by
+  apply compatible
+  rw [← demand_congr (compatible_of_empty_read read left)]
+  intro k
+  have zero : demand g key fuel (fun _ => []) e k = 0 :=
+    Nat.le_zero.mp (requires_present_bits read k)
+  simp only [zero,List.take_zero]
+
 end S8S10.PortOrigin.NativeKeyedPrefixDemand

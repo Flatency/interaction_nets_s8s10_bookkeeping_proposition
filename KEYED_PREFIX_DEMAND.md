@@ -29,6 +29,15 @@ that an arbitrary actual beta splice supplies the required prefix or that
 the retained body head cannot be reentered. No trace class or coverage
 predicate is enlarged by this change.
 
+Successful reads provide an additional useful sufficient condition for beta
+subarguments. `requires_present_bits` proves every required prefix fits
+the actual initial stack. In particular, once the fixed operand has a
+successful read from empty stacks, every dynamic context has the same view
+tree, including two nonempty contexts. `pair_compatible_of_empty_read`
+supplies the old `Compatible` component with no pointwise stack comparisons.
+This still does not derive the empty-context success or the lexical
+renaming and retained-head conditions for general reachable operands.
+
 Validate with pinned Lean 4.24.0:
 
 ```sh
@@ -36,5 +45,5 @@ python3 scripts/verify.py modules S8S10.NativeKeyedPrefixDemand S8S10.NativeKeye
 python3 scripts/verify.py audit --manifest scripts/axioms-keyed-prefix.json --toolchain-bin /path/to/lean-4.24.0-linux/bin --timeout 120
 ```
 
-Two direct module checks and a four-declaration scoped axiom audit were
+Two direct module checks and a nine-declaration scoped axiom audit were
 run; this is not a full-library or default audit result.
