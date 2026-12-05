@@ -62,3 +62,16 @@ remapping, default audit or whole-library build is claimed.
 python3 scripts/verify.py modules S8S10.NativeKeyedPublicEndpoint S8S10.NativeKeyedPublicEndpointRegression --toolchain-bin /path/to/lean-4.24.0-linux/bin --timeout 120
 python3 scripts/verify.py audit --manifest scripts/axioms-keyed-public-endpoint.json --toolchain-bin /path/to/lean-4.24.0-linux/bin --timeout 120
 ```
+
+
+## Public nonempty-operand diagnostic
+
+`NativeKeyedPublicNonemptyOperand` connects an actual compiled
+outer-beta / lambda-copy / non-direct-beta prefix to the original
+public relation for every reader. No fan-pair report is consulted.
+The exact operand is readable in both actual branch contexts, yet
+fails from empty stacks at every fuel and environment. The integrated
+public dispatcher still derives the post-read, and the instantiated
+frontier theorem counts exactly two source contractions for that last
+physical β. This delimits a sufficient proof strategy, not obligation
+② itself. The client and six new scoped declaration checks passed.

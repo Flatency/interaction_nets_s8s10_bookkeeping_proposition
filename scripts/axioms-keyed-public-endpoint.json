@@ -38,5 +38,29 @@
   {
     "module": "S8S10.NativeKeyedPublicEndpointRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedPublicEndpoint.Regression.RepeatedOwner.copied"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.prefix_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.beta_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.last_ready"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.public_limit"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.dispatcher"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.exact_two"
   }
 ]
