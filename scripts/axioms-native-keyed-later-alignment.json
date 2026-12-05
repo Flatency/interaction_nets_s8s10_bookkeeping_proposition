@@ -1,0 +1,114 @@
+[
+  {
+    "module": "S8S10.NativeKeyedExteriorRead",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorRead.safe_of_uninspected"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorRead",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorRead.contract_forward"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorRead",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorRead.fire_forward"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.contract_preserved"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.fire_preserved"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.aligned_transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.support_eq"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.uninspected_of_safe"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.uninspected_transfer"
+  },
+  {
+    "module": "S8S10.NativeKeyedExteriorAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedExteriorAlignment.fire_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedNfrcAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNfrcAlignment.skip_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedNfrcAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNfrcAlignment.cancel_preserved"
+  },
+  {
+    "module": "S8S10.NativeKeyedNfrcAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedNfrcAlignment.cancel_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.Paired.old_alignment"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.Paired.old_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.Paired.old_exterior"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.Paired.after_beta_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.Paired.after_beta_support"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.actual_entry"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.entry_valid"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.root_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.old_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.old_exterior"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.old_entry_read"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.after_cancel_aligned"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.after_cancel_preserved"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.after_cancel_support"
+  },
+  {
+    "module": "S8S10.NativeKeyedLaterAlignmentRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedLaterAlignmentRegression.ChangedCorridor.entry_changed"
+  }
+]
