@@ -1,0 +1,70 @@
+[
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.nonlambda"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.retained"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.fire"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.trace"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.compiled"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.body_trace"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.compiled_body"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefix",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.drop_unused"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.initial_body"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.precopy_actual"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.precopy_body"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.actual_body"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.actual_lexical"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.compiled_body_compatible"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.initial_substituted_use"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.substituted_use_read"
+  },
+  {
+    "module": "S8S10.NativeNormalSyntaxPrefixRegression",
+    "declaration": "S8S10.PortOrigin.NativeNormalSyntaxPrefix.Regression.no_substituted_use_syntax"
+  }
+]
