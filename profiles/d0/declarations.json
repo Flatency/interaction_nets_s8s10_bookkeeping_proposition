@@ -88,6 +88,9 @@
     "source_sha256": "85cd6846fcee5164d0f82e7ab2ae6ffc5ab9e49117aa59fb1684b0f3536527ce",
     "parts": [
       {
+        "scaffold": "import S8S10.DynamicBinderPorts\n"
+      },
+      {
         "start": 1,
         "end": 1,
         "sha256": "d75924c515029abe92a508321f3b622bba14aa655c6d0ca684082bc471ab46cb"
@@ -2653,6 +2656,9 @@
     "source_sha256": "2ebd6f689d122659e86367a6dfd21cfa75489868049f9d25c3ad501d90e2bd10",
     "parts": [
       {
+        "scaffold": "import S8S10.LampingProjection\n"
+      },
+      {
         "start": 1,
         "end": 1,
         "sha256": "e161aa355af8374545d7f8f51e6f62f2d752b211687b60bb6dc3c9600bc2ce69"
@@ -2773,49 +2779,6 @@
         "start": 157,
         "end": 158,
         "sha256": "0bbb8b6605cd87a91e839e028d6717e41a81189c1aefeb84f7555f30191aae00"
-      }
-    ]
-  },
-  "S8S10.VariablePortReference": {
-    "source_sha256": "a8c9e41c871004f884764b0354be18c597dc677585b1fc842bb23253c7e23c22",
-    "parts": [
-      {
-        "scaffold": "import S8S10.VariablePortReferenceCore\n"
-      },
-      {
-        "scaffold": "import S8S10.LexicalSubterm\n"
-      },
-      {
-        "scaffold": "import S8S10.SourceHistoryPrefix\n"
-      },
-      {
-        "scaffold": "import S8S10.LampingProjection\n"
-      },
-      {
-        "scaffold": "namespace S8S10.PortOrigin.VariablePortReference\n"
-      },
-      {
-        "scaffold": "open Source (Addr binderAt)\n"
-      },
-      {
-        "scaffold": "open Development (Mark Marked)\n"
-      },
-      {
-        "scaffold": "open RepeatedSource (markAt)\n"
-      },
-      {
-        "scaffold": "open SourceMarkWords (address? code)\n"
-      },
-      {
-        "scaffold": "open FiniteSourceHistory (initial run)\n"
-      },
-      {
-        "start": 15,
-        "end": 37,
-        "sha256": "f44389d3e70ae47091dcdf79072d5af3a4afdc5335835fb0fa221311a1bce98a"
-      },
-      {
-        "scaffold": "end S8S10.PortOrigin.VariablePortReference\n"
       }
     ]
   }

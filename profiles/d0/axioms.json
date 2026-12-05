@@ -178,5 +178,25 @@
   {
     "module": "S8S10.PositiveReportSupportCore",
     "declaration": "S8S10.PortOrigin.PositiveReportSupport.loses_coverage_iff"
+  },
+  {
+    "module": "S8S10.DynamicBinderPortsCore",
+    "declaration": "S8S10.PortOrigin.DynamicBinderPorts.under"
+  },
+  {
+    "module": "S8S10.LexicalSubtermCore",
+    "declaration": "S8S10.PortOrigin.LexicalSubterm.argument_owner_after"
+  },
+  {
+    "module": "S8S10.LexicalSubtermCore",
+    "declaration": "S8S10.PortOrigin.LexicalSubterm.copy_owners_eq_iff"
+  },
+  {
+    "module": "S8S10.VariablePortCopyCore",
+    "declaration": "S8S10.PortOrigin.VariablePortReference.owner_after_copy"
+  },
+  {
+    "module": "S8S10.VariablePortCopyCells",
+    "declaration": "S8S10.PortOrigin.VariablePortReference.cell_after_copy"
   }
 ]

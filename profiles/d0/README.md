@@ -1,6 +1,6 @@
 # Exact-source D0 witness at the compiled 14/15 contact
 
-See [report-cores.md](report-cores.md) for the three genuine report-Core cuts.
+See [report-cores.md](report-cores.md) and [owner-copy-cores.md](owner-copy-cores.md) for the genuine report-Core cuts and the ordinary source-copy report cell entry. The standalone profile retains 72 projected modules.
 
 This is a **standalone verification proposal**, based on #18 commit
 `9098c7b9c03977a151d12995af1ec862e6348649`, tree
@@ -113,10 +113,10 @@ For the actual Core target, use a separate output and
 the original Core source closure and its two bridge axioms. The target source
 is always scheduled for a check on a fresh run.
 
-The default target above audits 40 declarations. To also check the
+The default target above audits 44 declarations. To also check the
 public-read transfer and the alternate-COMM contrast, add
 `--target S8S10.NativeCommD0PublicRead` and use a fresh output directory.
-That complete profile audits 45 declarations.
+That complete profile audits 49 declarations.
 
 ## Remaining integration boundary
 
