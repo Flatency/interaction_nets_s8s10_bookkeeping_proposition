@@ -1,4 +1,4 @@
-import S8S10.NativeKeyedBetaDemandGate
+import S8S10.NativeKeyedCutPrefix
 import S8S10.NativeKeyedCopiedOperandSafeRegression
 
 namespace S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression
@@ -85,33 +85,35 @@ private theorem old_body (b : Bool) :
 
 /-- For both genuine contexts this proves the entire selected body
 certificate at any sufficient fuel using exact old paths and actual
-wired operand safety; the whole Core is not decided by reduction. -/
+wired operand safety at the original entry; the footprint theorem
+transfers that safety to each actual substitution site. -/
 theorem actual_core (b : Bool) (sufficient : 3 ≤ bodyFuel) (argEnough : 2 ≤ argFuel) :
     Core r2.net key 9 8 (env b) argFuel (branch b) bodyFuel [] (branch b) (.port 9 2) := by
-  apply core_of_sites wf2 selected_live (NativeReadCorridorTransfer.mono (old_body b) sufficient)
-  · intro locals ctx e path hit
-    rcases (body_paths path).2 with ⟨_, rfl|rfl|rfl⟩|⟨c,_,rfl⟩ <;> cases hit
-  · intro locals ctx e path isCut
-    obtain ⟨scope,location⟩ := body_paths path
-    have plain : locals = [] := by
-      have eq := congrArg List.length scope
-      simp only [List.length_append] at eq
-      exact List.length_eq_zero_iff.mp (by omega)
-    subst locals
-    rcases location with ⟨rfl,rfl|rfl|rfl⟩|⟨c,rfl,rfl⟩
-    · cases isCut
-    · cases isCut
-    · cases isCut
-    · have copy : ActiveAt nativeSignature r1.net 7 6 .lam .dupNeg := by
-        unfold ActiveAt Net.HasWire
-        decide +kernel
-      have use : r1.net.HasWire (.port 8 1) (.port 7 1) := by unfold Net.HasWire; decide +kernel
-      have compatible := cut_compatible b c argFuel
-      have old := NativeReadCorridorTransfer.mono (operand_at_actual_stack b) argEnough
-      have fresh : 9 ∉ env b := by cases b <;> decide
-      have safe := NativeKeyedCopiedOperandSafe.read_safe (key := key) wf1 copy selected_live use rfl
-        fresh (NativeKeyedBetaBody.compatible_read compatible old)
-      exact ⟨compatible,safe,by simp⟩
+  have copy : ActiveAt nativeSignature r1.net 7 6 .lam .dupNeg := by
+    unfold ActiveAt Net.HasWire
+    decide +kernel
+  have use : r1.net.HasWire (.port 8 1) (.port 7 1) := by unfold Net.HasWire; decide +kernel
+  have old := NativeReadCorridorTransfer.mono (operand_at_actual_stack b) argEnough
+  have fresh : 9 ∉ env b := by cases b <;> decide
+  have safe := NativeKeyedCopiedOperandSafe.read_safe (key := key) wf1 copy selected_live use rfl fresh old
+  have checks : NativeKeyedCutPrefix.Requirements r2.net key 9 8 bodyFuel argFuel (env b) (branch b) := by
+    refine ⟨safe,?_,?_⟩
+    · intro locals ctx e path hit
+      rcases (body_paths path).2 with ⟨_, rfl|rfl|rfl⟩|⟨c,_,rfl⟩ <;> cases hit
+    · intro locals ctx e path isCut
+      obtain ⟨scope,location⟩ := body_paths path
+      have plain : locals = [] := by
+        have eq := congrArg List.length scope
+        simp only [List.length_append] at eq
+        exact List.length_eq_zero_iff.mp (by omega)
+      subst locals
+      rcases location with ⟨rfl,rfl|rfl|rfl⟩|⟨c,rfl,rfl⟩
+      · cases isCut
+      · cases isCut
+      · cases isCut
+      · exact ⟨(NativeKeyedCutPrefix.compatible_iff path).mp (cut_compatible b c argFuel),by simp⟩
+  exact core_of_sites wf2 selected_live (NativeReadCorridorTransfer.mono (old_body b) sufficient)
+    checks.sites.reentry checks.sites.cut
 
 /-- At the full old root, only two selected body certificates occur.
 The computation exposes their locations without deciding either Core. -/

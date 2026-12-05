@@ -43,3 +43,26 @@ valid frame pairs. It derives the old binder wire from the actual read. Neither 
 successful new read is a premise. Other parts of a read can still need
 full context agreement. The complete-tree dynamic check and universal
 residual progress are not established here.
+
+### Exact entrance prefix at a selected shared beta
+
+`StackTail.require` classifies equality of two demanded prefixes
+after replacing an actual normalized path prefix. If both explicit
+prefixes end together (or exhaust the demand), no older bits are
+required. A disagreement before either end rejects the path. If one
+ends first, the older tail must begin with the demanded part of the
+other prefix's remaining periodic word. This is an exact same-itinerary
+test, not a test for equality of terms under different itineraries.
+
+`NativeKeyedCutPrefix.Requirements.sites` applies this at actual
+substitution and APP.result reentry sites. It checks the keyed operand's
+retired-wire safety once at the original entry and transfers it to
+compatible cuts; lexical exclusion uses the same original query list.
+`frontier` scopes those requirements to the original finite keyed root
+read. No successor read is assumed. The copied-operand regression uses
+the new interface at both actual occurrences, via the already known
+producer-separated case. It does not exhibit a reachable nonempty
+periodic guard. General derivation of the entrance prefix and lexical
+exclusion from compiled histories remains open.
+
+Audit manifest: `profiles/keyed-cut-prefix.json`.
