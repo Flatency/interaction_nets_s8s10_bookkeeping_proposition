@@ -32,4 +32,4 @@ a lightweight import, `NativeCheckpointFrames`.
 This does not assert that all three reports exist for D0 and does not
 prove general public coverage, candidate correctness, or a scheduling
 guarantee. It isolates a fixed end-to-end regression without treating
-`RefFire` as `Fires`. Lean 4.24.0 and 13 scoped axiom checks.
+`RefFire` as `Fires`. Lean 4.24.0 and 14 scoped axiom checks.

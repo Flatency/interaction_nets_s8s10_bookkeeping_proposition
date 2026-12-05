@@ -233,7 +233,7 @@ theorem outside_old_coverage : NativeCheckpointCoverage.covered ([f0,f1,f2] ++ s
   refine ⟨[], f0, [], f1, [f2] ++ suffix, rfl, rfl, ?_, .inl rfl⟩
   decide +kernel
 
-theorem public_halt_conversion (named : NamedReports R) :
+theorem public_uncovered_conversion (named : NamedReports R) :
     Trace (Fires R source) ([f0,f1,f2] ++ suffix) r0 final ∧
       NoActivePair nativeSignature final.net ∧
       NativeCheckpointCoverage.covered ([f0,f1,f2] ++ suffix) = false ∧
@@ -242,5 +242,15 @@ theorem public_halt_conversion (named : NamedReports R) :
   intro v seen
   have same := ReadsRoot.unique ordinary seen
   simpa only [same] using NativeKeyedAdminEndpoint.quotient three_source
+
+/-- Keep the earlier public-halt result available with its original
+tuple. Clients needing the exact task-② coverage flag use
+`public_uncovered_conversion` instead. -/
+theorem public_halt_conversion (named : NamedReports R) :
+    Trace (Fires R source) ([f0,f1,f2] ++ suffix) r0 final ∧
+      Schedule.Terminal (Schedule.Unlabelled (Fires R source)) final ∧
+      ∀ {v}, ReadsRoot final.net v → Quot.mk Term.Beta source = Quot.mk Term.Beta v := by
+  obtain ⟨run,_,_,convert⟩ := public_uncovered_conversion named
+  exact ⟨run,public_terminal R,convert⟩
 
 end S8S10.PortOrigin.NativeKeyedNonemptyHalt
