@@ -370,5 +370,29 @@
   {
     "module": "S8S10.RepeatedSuffixReportGap",
     "declaration": "S8S10.PortOrigin.RepeatedSuffixReportGap.no_extra"
+  },
+  {
+    "module": "S8S10.RepeatedFirstAnnCells",
+    "declaration": "S8S10.PortOrigin.RepeatedFirstAnnCells.native_no_cross"
+  },
+  {
+    "module": "S8S10.RepeatedFirstAnnCells",
+    "declaration": "S8S10.PortOrigin.RepeatedFirstAnnCells.copied_no_cross"
+  },
+  {
+    "module": "S8S10.RepeatedFirstAnnLocal",
+    "declaration": "S8S10.PortOrigin.RepeatedFirstAnnLocal.local_no_cross"
+  },
+  {
+    "module": "S8S10.RepeatedFirstPublicAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedFirstPublicAnn.no_raw_cross"
+  },
+  {
+    "module": "S8S10.RepeatedFirstPublicAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedFirstPublicAnn.public_prefix"
+  },
+  {
+    "module": "S8S10.RepeatedFirstPublicAnn",
+    "declaration": "S8S10.PortOrigin.RepeatedFirstPublicAnn.remaining_reports_iff"
   }
 ]
