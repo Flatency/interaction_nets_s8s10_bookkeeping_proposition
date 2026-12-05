@@ -206,6 +206,34 @@ theorem copied_operand_core [DecidableEq K] {key : Nat → Tag → K}
 
 open NativeRetainedFanNames (labelKey)
 
+/-- The lexical Core uses the concrete post-copy barrier at the
+protected producer. How that barrier was established is independent. -/
+theorem core_of_barrier (closed : source.Closed)
+    (pre : Schedule.Trace (RefFire o) fs (refInit A source) r)
+    (step : RefFire o r f s)
+    (rule : f.action.positive = .lam ∧ f.action.negative = .dupNeg)
+    (request : labelKey r f.negativeId .dupNeg = some name)
+    (barrier : NativeKeyedSyntaxStack.AppFronts s.net (labelKey s) (some name))
+    (use : r.net.HasWire (.port j 1) (.port f.positiveId 1))
+    (away : (Endpoint.port j 1).away f.positiveId f.negativeId)
+    (live : ActiveAt nativeSignature s.net i j .lam .app)
+    (tree : SyntaxAt s.net (i::Γ) (.port i 2) t)
+    (body : rawRead s.net (labelKey s) bodyFuel (i::Γ) ctx (.port i 2) = some b)
+    (operand : rawRead s.net (labelKey s) argFuel Γ ctx (.port j 1) = some a) :
+    Core s.net (labelKey s) i j Γ argFuel ctx bodyFuel [] ctx (.port i 2) := by
+  have wf := reference_compiled_wellFormed closed pre.steps
+  have front := (NativeKeyedInputFanHistory.front_keys step rule
+    (NativeKeyedFanControl.compiled_recorded closed pre.steps) false).trans request
+  cases step with
+  | @fire p n pos neg rhs pair selected =>
+    obtain ⟨rfl,rfl⟩ := rule
+    rw [NativeKeyedCopiedOperand.native_patch] at selected
+    cases selected
+    have apart : j ≠ p ∧ j ≠ n := away
+    have entry : FanNativeWires.route .lam p n r.net.nextId (.port j 1) = some (.port j 1) := by
+      simp [FanNativeWires.route,apart.1,apart.2]
+    exact copied_operand_core wf pair live use entry (by simpa only [←front] using barrier) tree body operand
+
 /-- The full selected-body proof uses the negative producer invariant
 at the pre-copy state, not the names of all the rules leading to it. -/
 theorem core_of_inputs (closed : source.Closed)
@@ -222,20 +250,10 @@ theorem core_of_inputs (closed : source.Closed)
     (tree : SyntaxAt s.net (i::Γ) (.port i 2) t)
     (body : rawRead s.net (labelKey s) bodyFuel (i::Γ) ctx (.port i 2) = some b)
     (operand : rawRead s.net (labelKey s) argFuel Γ ctx (.port j 1) = some a) :
-    Core s.net (labelKey s) i j Γ argFuel ctx bodyFuel [] ctx (.port i 2) := by
-  have wf := reference_compiled_wellFormed closed pre.steps
-  have barrier := NativeKeyedInputFanHistory.app_fronts_of_inputs closed pre inputs step rule request app outerBody
-  have front := (NativeKeyedInputFanHistory.front_keys step rule
-    (NativeKeyedFanControl.compiled_recorded closed pre.steps) false).trans request
-  cases step with
-  | @fire p n pos neg rhs pair selected =>
-    obtain ⟨rfl,rfl⟩ := rule
-    rw [NativeKeyedCopiedOperand.native_patch] at selected
-    cases selected
-    have apart : j ≠ p ∧ j ≠ n := away
-    have entry : FanNativeWires.route .lam p n r.net.nextId (.port j 1) = some (.port j 1) := by
-      simp [FanNativeWires.route,apart.1,apart.2]
-    exact copied_operand_core wf pair live use entry (by simpa only [←front] using barrier) tree body operand
+    Core s.net (labelKey s) i j Γ argFuel ctx bodyFuel [] ctx (.port i 2) :=
+  core_of_barrier closed pre step rule request
+    (NativeKeyedInputFanHistory.app_fronts_of_inputs closed pre inputs step rule request app outerBody)
+    use away live tree body operand
 
 /-- On an actual beta-only prefix followed by one lambda copy, the
 compiler/producer history supplies the protected barrier. A syntax
