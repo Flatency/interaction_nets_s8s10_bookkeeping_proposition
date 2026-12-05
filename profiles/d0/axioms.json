@@ -234,5 +234,73 @@
   {
     "module": "S8S10.BodyReturnPublicCell",
     "declaration": "S8S10.PortOrigin.BodyReturnPublicCell.excludes_lifted_contact"
+  },
+  {
+    "module": "S8S10.BodyReturnCompiledSupport",
+    "declaration": "S8S10.PortOrigin.BodyReturnCompiledSupport.address_of_cell"
+  },
+  {
+    "module": "S8S10.BodyReturnCompiledSupport",
+    "declaration": "S8S10.PortOrigin.BodyReturnCompiledSupport.uniformly_missing"
+  },
+  {
+    "module": "S8S10.BodyReturnCompiledSupport",
+    "declaration": "S8S10.PortOrigin.BodyReturnCompiledSupport.source_report_no_comm"
+  },
+  {
+    "module": "S8S10.BodyReturnCompiledSupport",
+    "declaration": "S8S10.PortOrigin.BodyReturnCompiledSupport.crossing_unselected"
+  },
+  {
+    "module": "S8S10.BodyReturnCompiledSupport",
+    "declaration": "S8S10.PortOrigin.BodyReturnCompiledSupport.public_comm_needs_other_report"
+  },
+  {
+    "module": "S8S10.BodyReturnExistingSites",
+    "declaration": "S8S10.PortOrigin.BodyReturnExistingSites.repeated_public_prefix"
+  },
+  {
+    "module": "S8S10.BodyReturnExistingSites",
+    "declaration": "S8S10.PortOrigin.BodyReturnExistingSites.repeated_not_return"
+  },
+  {
+    "module": "S8S10.BodyReturnExistingSites",
+    "declaration": "S8S10.PortOrigin.BodyReturnExistingSites.repeated_live"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.coordinates"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.birth_report"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.cell"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.confirmed_report"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.public_choice"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.lifted_choice"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.public_comm"
+  },
+  {
+    "module": "S8S10.RepeatedBirthPublicComm",
+    "declaration": "S8S10.PortOrigin.RepeatedBirthPublicComm.public_prefix_comm"
+  },
+  {
+    "module": "S8S10.BodyReturnExistingSites",
+    "declaration": "S8S10.PortOrigin.BodyReturnExistingSites.repeated_origin_shapes"
   }
 ]

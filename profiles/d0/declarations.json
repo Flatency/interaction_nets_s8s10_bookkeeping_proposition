@@ -2643,5 +2643,92 @@
         "sha256": "0bbb8b6605cd87a91e839e028d6717e41a81189c1aefeb84f7555f30191aae00"
       }
     ]
+  },
+  "S8S10.ReturnPortAgreement": {
+    "source_sha256": "32d42f2cbeac16c07b0e07111b05e6134bfc4bff0e08f6216925fe93e11b8b66",
+    "parts": [
+      {
+        "scaffold": "import S8S10.AffineReturnPorts\n"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "sha256": "69f38f5d6247dc46048b831298ec5fd7674eb0e05c082556040056c1c46327db"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "sha256": "1dd47d5e4e775fa52067b826a41dc6faf203f8884b230e076fed482c954e5e6d"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "sha256": "9d6ae739deb5ecd724f29740349ebf135691b546ae7f565417ef3ceec1cce5a8"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.ReturnPortAgreement\n"
+      }
+    ]
+  },
+  "S8S10.ReturnSocketGeometry": {
+    "source_sha256": "24d8a977a149a620aa29fb90086004af0a37cc7b732a69f3b5ad8b60a9126c18",
+    "parts": [
+      {
+        "scaffold": "import S8S10.MultiOwnerBodyReturn\n"
+      },
+      {
+        "start": 3,
+        "end": 10,
+        "sha256": "37232cbbcef5c30530c80b4e92823119aa43cdbb1cd17506ced664bcb51cdf0a"
+      },
+      {
+        "start": 13,
+        "end": 42,
+        "sha256": "14b3e5b4e3e38029036653555397bfa8a7fc2b78d24538f7e92aebe6e003a284"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.ReturnSocketGeometry\n"
+      }
+    ]
+  },
+  "S8S10.ReturnRequestGroups": {
+    "source_sha256": "7b231b21faa0110f3cff5ce5c4540fa9d7cc3cfc6691ac89b686d8c175da9049",
+    "parts": [
+      {
+        "scaffold": "import S8S10.AffineReturnPorts\n"
+      },
+      {
+        "start": 3,
+        "end": 7,
+        "sha256": "2b8138274172ee28fd01c7eb143f6fce7e7a9af502350d74a0b72610ee235d8a"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "sha256": "759f540813756bcac04b7c3aa9ca3445b5bc8410fa66830f0468dbf2758d5596"
+      },
+      {
+        "scaffold": "end S8S10.PortOrigin.ReturnRequestGroups\n"
+      }
+    ]
+  },
+  "S8S10.ReturnForkPartition": {
+    "source_sha256": "c2b134194ccd1b095273e2b918c0103f8fda33850ab59cac0801d6f764f68621",
+    "parts": [
+      {
+        "scaffold": "import S8S10.ReturnSocketGeometry\n"
+      },
+      {
+        "scaffold": "import S8S10.ReturnRequestGroups\n"
+      },
+      {
+        "scaffold": "import S8S10.ReturnPortAgreement\n"
+      },
+      {
+        "start": 3,
+        "end": 246,
+        "sha256": "8082fa558f28052ab70f0901f85ca900d467e0f7114bd5d43fd650240f345609"
+      }
+    ]
   }
 }
