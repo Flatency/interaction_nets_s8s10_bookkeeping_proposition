@@ -566,5 +566,17 @@
   {
     "module": "S8S10.CompleteKeyCheckedProgress",
     "declaration": "S8S10.PortOrigin.CompleteKeyCheckedProgress.ordinary_sound"
+  },
+  {
+    "module": "S8S10.LappPhysicalRequest",
+    "declaration": "S8S10.PortOrigin.LappPhysicalRequest.retained_request"
+  },
+  {
+    "module": "S8S10.LappPhysicalRequest",
+    "declaration": "S8S10.PortOrigin.LappPhysicalRequest.native_distinct"
+  },
+  {
+    "module": "S8S10.LappPhysicalRequest",
+    "declaration": "S8S10.PortOrigin.LappPhysicalRequest.public_native_root_equiv"
   }
 ]
