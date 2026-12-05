@@ -1,5 +1,5 @@
-import S8S10.CompleteKeyDecisions
-import S8S10.SourceAllowedRuns
+import S8S10.CompleteKeyDecisionsCore
+import S8S10.SourceAllowedRunsCore
 import S8S10.TotalProducerPolicy
 import S8S10.FiniteNativeReplayCore
 

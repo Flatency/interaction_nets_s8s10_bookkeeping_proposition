@@ -2873,37 +2873,5 @@
         "scaffold": "end S8S10.PortOrigin.CompleteKeySpecification\n"
       }
     ]
-  },
-  "S8S10.CompleteKeyDecisions": {
-    "source_sha256": "b9aa96ff3d0bc2263cc170f3b322574ec82cb53b4cf516189524e482994ec6d2",
-    "parts": [
-      {
-        "scaffold": "import S8S10.CompleteKeyReferenceCore\nnamespace S8S10.PortOrigin.CompleteKeyDecisions\nopen CompleteKeyReference (Reports reader)\nopen CompleteMeetingKeys (Key key vertex)\nopen SourceTableSemantics (Justifies Fires)\n"
-      },
-      {
-        "start": 11,
-        "end": 32,
-        "sha256": "933bad3fbe2506211f53dcd13afe4a28bd07b413632aec1b0b6f093db5f466aa"
-      },
-      {
-        "scaffold": "end S8S10.PortOrigin.CompleteKeyDecisions\n"
-      }
-    ]
-  },
-  "S8S10.SourceAllowedRuns": {
-    "source_sha256": "1d8a07baafdb080a46dbcbd9e9387e44bb8fc28726bdb89224a61b486458e3ab",
-    "parts": [
-      {
-        "scaffold": "import S8S10.FixedReference\nnamespace S8S10.PortOrigin.SourceAllowedRuns\nopen Schedule (Trace Steps Unlabelled Terminal InfiniteRun MaximalRun)\n"
-      },
-      {
-        "start": 60,
-        "end": 115,
-        "sha256": "f91b05ce6befa95f53686c7200e4eda4c48c364021a6bf7f061da72c1a10a197"
-      },
-      {
-        "scaffold": "end S8S10.PortOrigin.SourceAllowedRuns\n"
-      }
-    ]
   }
 }
