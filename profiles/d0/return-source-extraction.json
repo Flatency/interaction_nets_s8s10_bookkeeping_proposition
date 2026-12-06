@@ -1,0 +1,40 @@
+{
+  "base_commit": "f9aa1c2fb07ca95b4ce3b841183231050e35ec7a",
+  "exact_moves": [
+    {
+      "source": "SourceSocketPins",
+      "destination": "BodyReturnSourceCore",
+      "start": "structure Request where",
+      "end": "def request",
+      "sha256": "841625315702eae8d4b29d75fa39e1d44f1f5049fa9e5ce255e8d82c2173435d"
+    },
+    {
+      "source": "BodyReturnPorts",
+      "destination": "BodyReturnSourceCore",
+      "start": "/-- All variable leaves",
+      "end": "def pinsFor",
+      "sha256": "29bf11318cb088588172f72512a0e7cc0b7487f21936cbb897ed35ad72676bab"
+    },
+    {
+      "source": "BodyReturnDomain",
+      "destination": "BodyReturnSourceCore",
+      "start": "/-- Source data identified",
+      "end": "def Focus.domain",
+      "sha256": "b0d6375e45d003b41513fcf9593928fcdf41a38c93294e168aa0e7d6365eb88b"
+    },
+    {
+      "source": "MultiOwnerBodyReturn",
+      "destination": "BodyReturnSourceCore",
+      "start": "def arm",
+      "end": "def decode",
+      "sha256": "1f869b934114a3074498be4ad30858b1d902b0164a7793b28d1e19cf382f78d4"
+    },
+    {
+      "source": "MultiOwnerBodyReturn",
+      "destination": "BodyReturnSourceCore",
+      "start": "open Development (Marked)",
+      "end": "def reports",
+      "sha256": "2a3e2d9b8f5245e2c19c061fe45528d20b34c187bdccfdf0a6e5aa4fadd21535"
+    }
+  ]
+}

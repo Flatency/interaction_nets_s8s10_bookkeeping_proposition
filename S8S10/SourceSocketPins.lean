@@ -1,3 +1,4 @@
+import S8S10.BodyReturnSourceCore
 import S8S10.CopyScopeFamilyReplay
 
 namespace S8S10.PortOrigin.SourceSocketPins
@@ -50,10 +51,6 @@ def subtreePins (t : Term) (g : Net Tag) (k : Key) : Option Pins := do
   guard (mover k.2 == some caller)
   fromSockets t caller (← SocketCausality.socket g k.1 false) (← SocketCausality.socket g k.1 true)
     (← SocketCausality.socket g k.2 false) (← SocketCausality.socket g k.2 true)
-
-structure Request where
-  caller : Mark
-  uses : Branches (List Mark)
 
 def request (t : Term) (g : Net Tag) (tree : Tree) : Option Request := do
   match tree with

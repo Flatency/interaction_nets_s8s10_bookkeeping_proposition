@@ -1,3 +1,4 @@
+import S8S10.DescendantWindowSpecCore
 import S8S10.DescendantPortReport
 import S8S10.LampingCheckpointWires
 
@@ -30,11 +31,6 @@ theorem rows_iff (ct : t.Closed) :
   · rintro ⟨pre,s,p,start,window,seen⟩
     exact ⟨pre,pre,s,p,[],s,(List.append_nil _).symm,start,window,rfl,
       (DescendantPortReport.immediate ct start).mpr seen⟩
-
-/-- Other contact kinds retain their existing interpretation. The actual
-    reporting prefixes can change; the sets of complete tables do not. -/
-def add (W : Reports) (other : Reports) : Reports := fun t g k xs rows =>
-  W t g k xs rows ∨ other t g k xs rows
 
 theorem justifies_eq (ct : t.Closed) : Justifies (reader (add (atDescendants W) other)) t =
     Justifies (reader (add (atWindow W) other)) t := by

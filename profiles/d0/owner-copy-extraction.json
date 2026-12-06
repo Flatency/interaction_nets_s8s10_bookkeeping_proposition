@@ -1,0 +1,27 @@
+{
+  "base_commit": "62c0add42a02e277b4c872b096853a456347547c",
+  "base_tree": "50dffa532008e04b9d56606acd7527825923be00",
+  "exact_moves": [
+    {
+      "source": "DynamicBinderPorts",
+      "destination": "DynamicBinderPortsCore",
+      "start": "theorem under",
+      "end": "/-- The marks of the variable",
+      "sha256": "3db9c205a03f34ca5ec58edee785ed4a33f93999ac251a749962e94fbbe88340"
+    },
+    {
+      "source": "LexicalSubterm",
+      "destination": "LexicalSubtermCore",
+      "start": "namespace S8S10.PortOrigin.LexicalSubterm",
+      "end": null,
+      "sha256": "dd6b61a72d94ca91dc9012ae9f63b032a4640a6ede0de4e40dd3780ec1e7663d"
+    },
+    {
+      "source": "VariablePortReference",
+      "destination": "VariablePortCopyCore",
+      "start": "/-- At a genuine source substitution",
+      "end": "/-- All wires, including negative",
+      "sha256": "4df58afbf7a1fe471f17a877a54b62a6a2d0b872ae48b67efd08f98a3d0a0782"
+    }
+  ]
+}
