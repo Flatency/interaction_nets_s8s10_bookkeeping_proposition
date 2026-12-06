@@ -119,3 +119,20 @@ scoped site witnesses. The inverse is proof-side only.
 
 Target: `S8S10.NativeKeyedCursorInverseRegression`;
 audit manifest: `profiles/keyed-cursor-inverse.json`.
+
+### Locating the separating branch
+
+Follow two different visits to one selected APP backwards along their
+common physical socket suffix. The first different predecessor is
+necessarily at a negative fan principal: its two proof-side stack heads
+choose the two actual auxiliary wires. The common suffix's stack effect
+on that fan's key is a guarded prefix map `(u, [])`. Its output prefix is
+empty because the two next heads differ. Thus the first different bit
+at that key in the original visit contexts is at offset `u.length`.
+
+In the compiled affine example, the difference is immediate at the
+principal of owner 15, with the two wires ending at the body sockets of
+owners 12 and 13. The key is the input fork for the binder at
+`[.body, .fn]`, and the first different bit is at depth zero. This
+identifies the separating *physical* branch in a fixed graph; it does
+not yet transport that branch or its meaning across a rewrite.

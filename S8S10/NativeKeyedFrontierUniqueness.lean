@@ -60,4 +60,19 @@ theorem selected_stack_ne (reg : FanNativeWires.Regular g)
   exact selected_context_ne reg left right different
     (funext fun k => Classical.byContradiction fun ne => no ⟨k,ne⟩)
 
+/-- Different visits to the same selected APP expose an actual branch
+of a negative fan when their two actual read paths are followed back. -/
+theorem selected_reverse_fork (reg : FanNativeWires.Regular g)
+    (left : SelectedAt g key j fuel st (.pin pin) p out₁ q₁)
+    (right : SelectedAt g key j more st (.pin pin) q out₂ q₂)
+    (different : p ≠ q) :
+    NativeKeyedCursorInverse.ReverseFork g key (q₁,out₁) (q₂,out₂) := by
+  have wire1 := (PassiveReadNormal.mate_wire left.mate).symm
+  have wire2 := (PassiveReadNormal.mate_wire right.mate).symm
+  have endpoints := Option.some.inj
+    ((ReadbackSockets.mate_of_wire reg wire1).symm.trans (ReadbackSockets.mate_of_wire reg wire2))
+  obtain ⟨_,_,one⟩ := SelectedAt.route left
+  obtain ⟨_,_,two⟩ := SelectedAt.route right
+  exact one.reverse_fork reg two endpoints (selected_context_ne reg left right different)
+
 end S8S10.PortOrigin.NativeKeyedFrontierUniqueness

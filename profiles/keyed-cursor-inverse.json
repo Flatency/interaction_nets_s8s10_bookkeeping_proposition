@@ -26,5 +26,21 @@
   {
     "module": "S8S10.NativeKeyedCursorInverseRegression",
     "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverseRegression.two_contexts"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.Route.reverse_fork"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.ReverseFork.first_difference"
+  },
+  {
+    "module": "S8S10.NativeKeyedFrontierUniqueness",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFrontierUniqueness.selected_reverse_fork"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverseRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverseRegression.actual_divergence"
   }
 ]
