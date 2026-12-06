@@ -698,5 +698,41 @@
   {
     "module": "S8S10.AffineScopePublic",
     "declaration": "S8S10.PortOrigin.AffineScopePublic.all_schedules"
+  },
+  {
+    "module": "S8S10.MarkedArgumentResiduals",
+    "declaration": "S8S10.PortOrigin.MarkedArgumentResiduals.inst_prefix"
+  },
+  {
+    "module": "S8S10.MarkedArgumentResiduals",
+    "declaration": "S8S10.PortOrigin.MarkedArgumentResiduals.residuals_iff"
+  },
+  {
+    "module": "S8S10.MarkedArgumentResiduals",
+    "declaration": "S8S10.PortOrigin.MarkedArgumentResiduals.run_same"
+  },
+  {
+    "module": "S8S10.MarkedArgumentResiduals",
+    "declaration": "S8S10.PortOrigin.MarkedArgumentResiduals.contextual_permute"
+  },
+  {
+    "module": "S8S10.MarkedArgumentResiduals",
+    "declaration": "S8S10.PortOrigin.MarkedArgumentResiduals.Regression.nested_copy"
+  },
+  {
+    "module": "S8S10.SparseResidualPermutation",
+    "declaration": "S8S10.PortOrigin.SparseResidualPermutation.observe_support"
+  },
+  {
+    "module": "S8S10.SparseResidualPermutation",
+    "declaration": "S8S10.PortOrigin.SparseResidualPermutation.select_eq"
+  },
+  {
+    "module": "S8S10.SparseResidualPermutation",
+    "declaration": "S8S10.PortOrigin.SparseResidualPermutation.argument_residuals_select"
+  },
+  {
+    "module": "S8S10.SparseResidualPermutation",
+    "declaration": "S8S10.PortOrigin.SparseResidualPermutation.reordered_report"
   }
 ]
