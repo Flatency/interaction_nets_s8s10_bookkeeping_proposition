@@ -98,3 +98,24 @@ public step supplies the actual post-read. This origin equality is
 proved for the fixture, not for arbitrary mixed histories. The generic
 theorem still assumes scoped site witnesses and old observation agreement;
 it does not establish the residual extension in obligation ②.
+
+## Fixed-graph identity of a selected visit
+
+A raw reader child cursor consists of its physical endpoint and its
+**full** keyed stack context. On one regular graph, the child's slot
+recovers the old inspection slot, including undoing an actual fan push
+or pop. The reverse mate then gives the unique predecessor.
+A pin is never a child. Consequently two pin-rooted routes to the same
+cursor agree on their depth, syntax address, and lambda frames, and a
+nonempty rooted route cannot return to the same full cursor. This is
+not termination: the contexts need not remain bounded.
+
+In particular, two different syntax addresses selected at the same
+physical APP must differ in at least one keyed stack. The compiled
+affine-scope regression exhibits the same selected endpoint at both
+addresses. None of these statements identifies visits across a native
+rewrite, replaces full contexts with finite fields, or proves the old
+scoped site witnesses. The inverse is proof-side only.
+
+Target: `S8S10.NativeKeyedCursorInverseRegression`;
+audit manifest: `profiles/keyed-cursor-inverse.json`.
