@@ -256,4 +256,38 @@ theorem public_certificate (R : SourceTableSemantics.Reader) :
   exact ⟨pre.append (.cons edge .nil),
     NativeKeyedScopedPublicBeta.certificate closed pre edge rfl nonidentity cert old_root frontier⟩
 
+private def outerSource := FiniteSourceHistory.run (FiniteSourceHistory.initial source) [[.body]]
+private def sourceMid := outerSource.get (by decide +kernel)
+private def actualSites : List Source.Addr :=
+  NativeKeyedBetaFrontier.addresses r2.net key 8 32 (fun _ => []) (.pin 0)
+
+theorem addressed_frontier : actualSites = [[.body,.fn,.arg,.body],[.body,.arg,.body]] := by
+  decide +kernel
+
+theorem physical_input_origin :
+    NativeRetainedFanNames.record r2 8 .app =
+      some (.input (.site [.body,.arg,.body] .syntax)) := by decide +kernel
+
+/-- The marked state has two distinct addresses for the very same original
+APP syntax occurrence. This check does not claim general producer equality. -/
+theorem source_site_origins (p : Source.Addr) (seen : p ∈ actualSites) :
+    (RepeatedSource.markAt sourceMid p).map Development.Mark.origin =
+      some [.body,.arg,.body] := by
+  rw [addressed_frontier] at seen
+  rcases (show p = [.body,.fn,.arg,.body] ∨ p = [.body,.arg,.body] from by simpa using seen) with rfl|rfl
+  all_goals decide +kernel
+
+/-- Exact source replay from the original marking, coupled to the actual
+physically installed read produced by the shared β proof. -/
+theorem marked_development (R : SourceTableSemantics.Reader) :
+    ∃ w fuel, FiniteSourceHistory.run (FiniteSourceHistory.initial source) ([.body] :: actualSites) = some w ∧
+      rawRead r3.net (labelKey r3) fuel [] (fun _ => []) (.pin 0) = some w.erase := by
+  have pre : Trace (Fires R source) [f0,f1] r0 r2 :=
+    .cons (public_edge fire0 rfl) (.cons (public_edge fire1 rfl) .nil)
+  have edge : Fires R source r2 f2 r3 := public_edge fire2 rfl
+  have first : outerSource = some sourceMid := (Option.some_get _).symm
+  have oldErase : sourceMid.erase = middle := by decide +kernel
+  exact NativeKeyedScopedPublicBeta.marked_certificate closed pre edge rfl nonidentity
+    first (by rw [oldErase]; exact old_root) frontier
+
 end S8S10.PortOrigin.NativeKeyedInsertedScopeRegression

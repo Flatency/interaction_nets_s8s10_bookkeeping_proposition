@@ -118,7 +118,8 @@ theorem supported [DecidableEq K] {key : Nat → Tag → K}
           exact ⟨kids,ih (append_path path (.follow mv .here)) (outside kids) rd⟩
   exact go (locals := []) .here (by simp) body
 
-theorem occurrence
+/-- The selected source contraction is at the current subtree root. -/
+theorem occurrence_root
     (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f s)
     (beta : f.action = ⟨.lam,.app,none⟩)
     (nonidentity : ¬ r.net.HasWire (.port f.positiveId 1) (.port f.positiveId 2))
@@ -128,7 +129,8 @@ theorem occurrence
     (supply : ∀ b a, rawRead r.net (labelKey r) fuel (f.positiveId::Γ) ctx (.port f.positiveId 2) = some b →
       rawRead r.net (labelKey r) (fuel+1) Γ ctx (.port f.negativeId 1) = some a →
       Sites r.net (labelKey r) f.positiveId f.negativeId Γ ctx b a) :
-    ∃ u outFuel, rawRead s.net (labelKey s) outFuel Γ ctx e = some u ∧ Term.Beta t u := by
+    ∃ b a outFuel, t = .app (.lam b) a ∧
+      rawRead s.net (labelKey s) outFuel Γ ctx e = some (b.instantiate a) := by
   have keys := NativeRetainedFanNames.retained_labelKeys fire
   cases fire with
   | @fire i j p n rhs live rule =>
@@ -136,7 +138,7 @@ theorem occurrence
     obtain rfl := congrArg Action.negative beta
     rw [IdentityBetaContext.native_patch] at rule
     cases rule
-    obtain ⟨b,a,body,arg,_,step⟩ := NativeKeyedBetaLeaf.beta_decompose wf live entry hit
+    obtain ⟨b,a,body,arg,root,_⟩ := NativeKeyedBetaLeaf.beta_decompose wf live entry hit
     have cert := supported wf live nonidentity body arg fresh (supply b a body arg)
     have no := NativeKeyedUseSurvival.body_notCut (key := labelKey r) (Γ := Γ) (ctx := ctx) nonidentity
     have kept : headKept r.net i j (.port i 2) = true := by
@@ -151,7 +153,21 @@ theorem occurrence
         · exact h.1
     have link := NativeKeyedBetaBody.body_link wf live kept no entry.symm away
     obtain ⟨k,rd⟩ := NativeKeyedBetaBody.read_substitute_scoped wf live keys cert body link
-    exact ⟨b.instantiate a,k,rd,step⟩
+    exact ⟨b,a,k,root,rd⟩
+
+theorem occurrence
+    (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f s)
+    (beta : f.action = ⟨.lam,.app,none⟩)
+    (nonidentity : ¬ r.net.HasWire (.port f.positiveId 1) (.port f.positiveId 2))
+    (entry : r.net.HasWire e (.port f.negativeId 2)) (away : e.away f.positiveId f.negativeId)
+    (fresh : f.positiveId ∉ Γ)
+    (hit : rawRead r.net (labelKey r) (fuel+2) Γ ctx e = some t)
+    (supply : ∀ b a, rawRead r.net (labelKey r) fuel (f.positiveId::Γ) ctx (.port f.positiveId 2) = some b →
+      rawRead r.net (labelKey r) (fuel+1) Γ ctx (.port f.negativeId 1) = some a →
+      Sites r.net (labelKey r) f.positiveId f.negativeId Γ ctx b a) :
+    ∃ u outFuel, rawRead s.net (labelKey s) outFuel Γ ctx e = some u ∧ Term.Beta t u := by
+  obtain ⟨b,a,k,rfl,read⟩ := occurrence_root wf fire beta nonidentity entry away fresh hit supply
+  exact ⟨_,k,read,.contract _ _⟩
 
 /-- Old data at a selected APP in a bounded root traversal. The
 actual local body and operand are exposed by the original read. -/

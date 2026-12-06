@@ -72,3 +72,29 @@ The inserted-scope regression now gets operand safety from the zero
 count, computed from the actual fan hop and binder rather than a
 specialized copied-operand safety proof. This does not establish zero
 counts or suitable size bounds on all mixed histories.
+
+## Exact marked source script
+
+The selected frontier now provides source addresses as well as a count.
+Lambda and application visits extend the syntax path; transparent hops
+change only the physical cursor and its context. The list is prefix-free,
+and each member has a corresponding visit to the selected physical APP's
+result socket with an actual arriving context. Two successful reads of
+the same cursor and context give the same script, even with different
+fuel or lexical environments.
+
+The same retained-exterior induction carries either the old counted
+result or replay on a marked source tree. At each selected occurrence
+the scoped substitution theorem identifies the contraction at the
+current subtree root. Consequently marked replay uses precisely those
+addresses, without a separate search for a beta path. The public
+adapter appends them to an existing legal marked history whose
+erasure agrees with the old keyed observation.
+
+In the inserted-scope example one physical APP yields two distinct
+addresses. Both current syntax occurrences have the same original
+input address as the physical APP producer, while the compiled
+public step supplies the actual post-read. This origin equality is
+proved for the fixture, not for arbitrary mixed histories. The generic
+theorem still assumes scoped site witnesses and old observation agreement;
+it does not establish the residual extension in obligation ②.
