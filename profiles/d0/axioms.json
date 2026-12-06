@@ -658,5 +658,45 @@
   {
     "module": "S8S10.DeltaKPublicHalt",
     "declaration": "S8S10.PortOrigin.DeltaKPublicHalt.all_schedules"
+  },
+  {
+    "module": "S8S10.AffineScopePhysical",
+    "declaration": "S8S10.PortOrigin.AffineScopePhysical.one_pairing"
+  },
+  {
+    "module": "S8S10.AffineScopePhysical",
+    "declaration": "S8S10.PortOrigin.AffineScopePhysical.no_active"
+  },
+  {
+    "module": "S8S10.AffineScopePhysical",
+    "declaration": "S8S10.PortOrigin.AffineScopePhysical.output"
+  },
+  {
+    "module": "S8S10.AffineScopePhysical",
+    "declaration": "S8S10.PortOrigin.AffineScopePhysical.source_path"
+  },
+  {
+    "module": "S8S10.AffineScopePublic",
+    "declaration": "S8S10.PortOrigin.AffineScopePublic.local_no_choice"
+  },
+  {
+    "module": "S8S10.AffineScopePublic",
+    "declaration": "S8S10.PortOrigin.AffineScopePublic.sparse_diagonal"
+  },
+  {
+    "module": "S8S10.AffineScopePublic",
+    "declaration": "S8S10.PortOrigin.AffineScopePublic.no_raw_cross"
+  },
+  {
+    "module": "S8S10.AffineScopePublic",
+    "declaration": "S8S10.PortOrigin.AffineScopePublic.justified"
+  },
+  {
+    "module": "S8S10.AffineScopePublic",
+    "declaration": "S8S10.PortOrigin.AffineScopePublic.ordinary_clause"
+  },
+  {
+    "module": "S8S10.AffineScopePublic",
+    "declaration": "S8S10.PortOrigin.AffineScopePublic.all_schedules"
   }
 ]
