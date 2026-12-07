@@ -185,3 +185,31 @@ arbitrary marked source occurrence across copy or beta.
 
 Target: `S8S10.NativeKeyedAdminVisitRegression`;
 audit manifest: `profiles/keyed-admin-visits.json`.
+
+## The cut guard for eager APP copying
+
+Eager `DUP+ × APP` moves a pop from the old function child to the new
+result front. The result entrance reaches the chosen fresh APP only
+when the old key stack has the corresponding head bit. The old
+APP sees the stack before the pop; the fresh APP sees the popped
+stack. After the respective child seams the function keeps that
+popped stack and the negative argument front restores the original
+stack. These proofs are on the actual wires and do not require
+either child to finish reading.
+
+The guard cannot be discarded on all well-formed nets. The hand-wired
+regression reads an old APP and its identity argument with empty
+context, but neither copied APP is reachable by a partial visit after
+the rewrite from that same context. This obstruction is not claimed
+compiler-reachable. In the existing compiled APP-copy regression,
+two root syntax addresses reach old APP 7 with opposite head bits
+supplied by their lambda body front. They reach new result owners 12
+and 13 respectively, both without that bit and with their original
+syntax addresses and physical lambda frames.
+
+This proves the local guard and the child seams, not its availability
+at every old encounter under arbitrary mixed histories. It adds no
+runtime check.
+
+Target: `S8S10.NativeKeyedAppCopyVisitRegression`;
+audit manifest: `profiles/keyed-app-copy-visits.json`.

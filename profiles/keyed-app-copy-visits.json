@@ -1,0 +1,34 @@
+[
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.result_move"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.result_branch_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.result_visits"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.result_empty_no_copy_visit"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopy",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopy.result_children"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyVisitRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopyVisitRegression.empty_obstruction"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyVisitRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopyVisitRegression.selected_copy"
+  },
+  {
+    "module": "S8S10.NativeKeyedAppCopyVisitRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAppCopyVisitRegression.Compiled.compiled_two_cuts"
+  }
+]
