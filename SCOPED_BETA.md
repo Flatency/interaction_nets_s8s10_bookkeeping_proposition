@@ -136,3 +136,26 @@ owners 12 and 13. The key is the input fork for the binder at
 `[.body, .fn]`, and the first different bit is at depth zero. This
 identifies the separating *physical* branch in a fixed graph; it does
 not yet transport that branch or its meaning across a rewrite.
+
+## Observation transport across a same-key ANN
+
+For an actual ANN with equal contact keys, the skipped two- or
+four-hop corridors restore the entire arriving stack *before* the
+kept layer inspects it. This stronger local condition transfers any
+finite first observation in both directions. The selected branch
+address, ordered physical lambda frame owners, and full arriving
+context are identical. Neither side needs a successful whole read.
+
+For a surviving eager APP, the observation is identified by
+inspecting its result socket, not by the reader's entering socket.
+The crossed fixture selects APP 3 from a retired positive auxiliary
+before the splice and directly from the root pin afterwards. It is a
+well-formed native fixture and does not assert compiler reachability.
+
+This does not infer ANN permission from equal keys, transport the
+identity of the first backwards separating fan, or cover COMM,
+lambda copy, or beta substitution. All stacks and paths here are
+proof objects; there is no change to the physical rules.
+
+Target: `S8S10.NativeAnnSelectedAtRegression`;
+audit manifest: `profiles/ann-selected-at.json`.

@@ -1,0 +1,50 @@
+[
+  {
+    "module": "S8S10.NativeReadCorridorObservation",
+    "declaration": "S8S10.PortOrigin.NativeReadCorridorObservation.Visit.through"
+  },
+  {
+    "module": "S8S10.NativeReadCorridorObservation",
+    "declaration": "S8S10.PortOrigin.NativeReadCorridorObservation.forward"
+  },
+  {
+    "module": "S8S10.NativeReadCorridorObservation",
+    "declaration": "S8S10.PortOrigin.NativeReadCorridorObservation.backward"
+  },
+  {
+    "module": "S8S10.NativeReadCorridorObservation",
+    "declaration": "S8S10.PortOrigin.NativeReadCorridorObservation.iff_visit"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAt",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAt.result_iff"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAt",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAt.selected_visit"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAt",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAt.visit_selected"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAt",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAt.fire_stack_layers"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAt",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAt.fire_iff_visit"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAt",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAt.fire_iff_selected"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAtRegression",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAtRegression.crossed_entrance"
+  },
+  {
+    "module": "S8S10.NativeAnnSelectedAtRegression",
+    "declaration": "S8S10.PortOrigin.NativeAnnSelectedAtRegression.crossed_alignment"
+  }
+]
