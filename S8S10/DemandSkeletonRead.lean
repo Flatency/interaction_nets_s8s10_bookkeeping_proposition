@@ -22,6 +22,37 @@ inductive Paired (g h : Net Tag) (f : Nat → Nat) : Endpoint → Endpoint → P
       (keep : unary t = false) (kind : syntaxTag t = syntaxTag u) (k : Nat) :
       Paired g h f (socket t n k) (socket u (f n) k)
 
+/-- Recover the logical slot at a known resident socket. Regularity rules
+out assigning two different retained tags to its physical owner. -/
+theorem Paired.from_socket (reg : Regular g) (live : (n,t) ∈ g.nodes)
+    (pair : Paired g h f (socket t n k) d) :
+    ∃ u, (f n,u) ∈ h.nodes ∧ syntaxTag t = syntaxTag u ∧ d = socket u (f n) k := by
+  generalize given : socket t n k = start at pair
+  cases pair with
+  | pin p => cases given
+  | @port m a u old next keep kind slot =>
+    obtain ⟨owner,physical⟩ := Endpoint.port.inj given
+    subst m
+    have tags := Option.some.inj ((ReadbackSockets.label_of_mem reg live).symm.trans
+      (ReadbackSockets.label_of_mem reg old))
+    subst a
+    have logical := congrArg (syntaxSlot t) physical
+    rw [syntaxSlot_involutive,syntaxSlot_involutive] at logical
+    subst slot
+    exact ⟨u,next,kind,rfl⟩
+
+/-- A sequence of relative owner maps composes on actual paired
+sockets; no global injection or source ID inventory is required. -/
+theorem Paired.compose (reg : Regular h) (first : Paired g h f a b) (last : Paired h j m b c) :
+    Paired g j (m ∘ f) a c := by
+  cases first with
+  | pin p =>
+    cases last with
+    | pin => exact .pin p
+  | @port n t u old mid keep kind slot =>
+    obtain ⟨v,new,kind',rfl⟩ := last.from_socket reg mid
+    exact .port old new keep (kind.trans kind') slot
+
 structure Simulation (g h : Net Tag) (f : Nat → Nat) : Prop where
   node : ∀ {n t}, (n,t) ∈ g.nodes → unary t = false →
     ∃ u, (f n,u) ∈ h.nodes ∧ syntaxTag t = syntaxTag u

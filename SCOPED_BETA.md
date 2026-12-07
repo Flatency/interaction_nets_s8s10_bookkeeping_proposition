@@ -159,3 +159,29 @@ proof objects; there is no change to the physical rules.
 
 Target: `S8S10.NativeAnnSelectedAtRegression`;
 audit manifest: `profiles/ann-selected-at.json`.
+
+## Logical cut transport across administrative demand steps
+
+A finite root route can stop at an actual non-unary socket without
+requiring the rest of the read to succeed. The demand-skeleton
+simulation moves this cut to the corresponding logical socket. It
+preserves the syntax address and full arriving stack and maps the list
+of opened lambda owners, including a fresh physical owner after
+LAM × FRC.
+
+In the compiled all-LAPP identity application, the first NF demand
+activates the LAPP. Logical result slot 2 is the old LAPP principal
+(physical slot 0), but the new APP result (physical slot 2). The
+regression derives the new visit via that paired socket, not by
+equating physical coordinates or running a complete read.
+
+Across a finite administrative segment, the single-step relative
+owner maps compose on the live paired sockets. Each step is seeded
+from that step's physical graph, so this proof does not decode fresh
+administrative outputs with the duplication-only origin decoder or
+assume global names for an earlier mixed history. It transports a
+known observation; it does not establish its agreement with an
+arbitrary marked source occurrence across copy or beta.
+
+Target: `S8S10.NativeKeyedAdminVisitRegression`;
+audit manifest: `profiles/keyed-admin-visits.json`.

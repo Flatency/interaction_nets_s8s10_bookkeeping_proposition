@@ -1,5 +1,6 @@
 import S8S10.DemandSkeletonRead
 import S8S10.NativeReadCorridorTransfer
+import S8S10.NativeKeyedCursorInverse
 
 /-! Keyed extension of the actual syntax-skeleton wire simulation.
 One read-tree induction serves every administrative geometry below. -/
@@ -214,5 +215,152 @@ theorem root_transport [DecidableEq K] {oldKey key : Nat → Tag → K}
     (hit : rawRead g oldKey fuel [] ctx (.pin 0) = some v) :
     ∃ k, rawRead h key k [] ctx (.pin 0) = some v :=
   readsAt_transport rg rh sim keys (by simp [Binders]) (.pin 0) hit
+
+open NativeKeyedCursorInverse (Child Cursor)
+
+/-- A finite actual reader route ending just before inspection of a
+non-unary physical socket. This does not require a successful full read,
+nor that an application at the cut is already eager. -/
+inductive SocketVisit [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) :
+    Cursor K → List Branch → List Nat → Endpoint → FanContext.Context K → Prop
+  | here (live : (n,t) ∈ g.nodes) (keep : unary t = false) (wire : g.HasWire e (socket t n k)) :
+      SocketVisit g key (e,ctx) [] [] (socket t n k) ctx
+  | step (mv : rawMove g key cur.1 cur.2 = (v,next)) (child : Child v e p frames)
+      (tail : SocketVisit g key (e,next) q later target out) :
+      SocketVisit g key cur (p++q) (frames++later) target out
+
+theorem SocketVisit.paired_self [DecidableEq K] {key : Nat → Tag → K}
+    (visit : SocketVisit g key cur p frames dest out) :
+    DemandSkeletonRead.Paired g g id dest dest := by
+  induction visit with
+  | here live keep wire => exact .port live live keep rfl _
+  | step _ _ _ ih => exact ih
+
+private theorem SocketVisit.prepend [DecidableEq K] {key : Nat → Tag → K}
+    (skip : Skip (rawMove g key) n cur mid)
+    (last : SocketVisit g key mid p frames target out) :
+    SocketVisit g key cur p frames target out := by
+  induction skip with
+  | nil => exact last
+  | next mv _ ih =>
+    simpa only [Prod.eta] using (SocketVisit.step mv Child.follow (ih last))
+
+private theorem visit_layer [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (rg : Regular g) (rh : Regular h) (sim : Simulation g h f) (keys : FanKeys g f oldKey key)
+    (rec : ∀ {y}, DemandSkeletonRead.Paired g h f c y →
+      ∃ dest, DemandSkeletonRead.Paired g h f target dest ∧ SocketVisit h key (y,next) q (later.map f) dest out)
+    (carry : Carries g h f e e') (live : (n,t) ∈ g.nodes)
+    (keep : unary t = false) (wire : g.HasWire e (socket t n k))
+    (mv : rawMove g oldKey e ctx = (v,next)) (child : Child v c p frames) :
+    ∃ dest, DemandSkeletonRead.Paired g h f target dest ∧
+      SocketVisit h key (e',ctx) (p++q) ((frames++later).map f) dest out := by
+  obtain ⟨u,new,kind⟩ := sim.node live keep
+  have pair (k) := Paired.port (f := f) live new keep kind k
+  obtain ⟨_,entry,corridor,last⟩ := path_skip key rh (carry (pair k) (.wire wire)) ctx
+  have newMove := layer (ctx := ctx) key rh new (keep_kind keep kind) last
+  rw [← kind] at newMove
+  have oldMove := layer (ctx := ctx) oldKey rg live keep wire
+  rw [oldMove] at mv
+  cases shape : head (syntaxTag t) k <;>
+    simp only [shape,physical] at mv newMove
+  case stuck =>
+    cases mv
+    cases child
+  case binder =>
+    cases mv
+    cases child
+  case abstraction =>
+    obtain rfl := lam_head (.inr shape)
+    obtain rfl : u = .lam := by cases u <;> first | rfl | contradiction
+    cases mv
+    cases child
+    obtain ⟨dest,observed,tail⟩ := rec (pair 2)
+    exact ⟨dest,observed,(SocketVisit.step newMove Child.body tail).prepend corridor⟩
+  case application =>
+    cases mv
+    cases child with
+    | fn =>
+      obtain ⟨dest,observed,tail⟩ := rec (pair 0)
+      exact ⟨dest,observed,(SocketVisit.step newMove Child.fn tail).prepend corridor⟩
+    | arg =>
+      obtain ⟨dest,observed,tail⟩ := rec (pair 1)
+      exact ⟨dest,observed,(SocketVisit.step newMove Child.arg tail).prepend corridor⟩
+  case negative bit =>
+    obtain rfl := neg_head shape
+    obtain rfl : u = .dupNeg := by cases u <;> first | rfl | contradiction
+    rw [← keys n .dupNeg live (.inr rfl)] at newMove
+    cases mv
+    cases child
+    obtain ⟨dest,observed,tail⟩ := rec (pair 0)
+    exact ⟨dest,observed,(SocketVisit.step newMove Child.follow tail).prepend corridor⟩
+  case positive =>
+    obtain rfl := pos_head shape
+    obtain rfl : u = .dupPos := by cases u <;> first | rfl | contradiction
+    rw [← keys n .dupPos live (.inl rfl)] at newMove
+    cases stack : ctx (oldKey n .dupPos) with
+    | nil =>
+      rw [stack] at mv
+      cases mv
+      cases child
+    | cons bit rest =>
+      rw [stack] at mv newMove
+      cases mv
+      cases child
+      obtain ⟨dest,observed,tail⟩ := rec (pair (if bit then 2 else 1))
+      exact ⟨dest,observed,(SocketVisit.step newMove Child.follow tail).prepend corridor⟩
+
+private theorem visit_transport_aux [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (rg : Regular g) (rh : Regular h) (sim : Simulation g h f) (keys : FanKeys g f oldKey key)
+    (visit : SocketVisit g oldKey cur p frames target out) (carry : Carries g h f cur.1 e') :
+    ∃ dest, DemandSkeletonRead.Paired g h f target dest ∧ SocketVisit h key (e',cur.2) p (frames.map f) dest out := by
+  induction visit generalizing e' with
+  | @here n t e k ctx live keep wire =>
+    obtain ⟨u,new,kind⟩ := sim.node live keep
+    have pair := Paired.port (f := f) live new keep kind k
+    obtain ⟨_,entry,corridor,last⟩ := path_skip key rh (carry pair (.wire wire)) _
+    exact ⟨_,pair,(SocketVisit.here new (keep_kind keep kind) last).prepend corridor⟩
+  | @step cur v next c p frames q later target out mv child rest ih =>
+    have noChild (stuck : rawMove g oldKey cur.1 cur.2 = (.stuck,cur.2)) : False := by
+      rw [stuck] at mv
+      cases mv
+      cases child
+    cases mate : Readback.mate g cur.1 with
+    | none => exact (noChild (by simp [rawMove,mate])).elim
+    | some dest => cases dest with
+      | pin => exact (noChild (by simp [rawMove,mate])).elim
+      | port n k =>
+        have wire := PassiveReadNormal.mate_wire mate
+        cases label : Readback.label g n with
+        | none => exact (noChild (by simp [rawMove,mate,label,NativeBalancedFanRead.action,NativeOrdinaryComponentRead.classify])).elim
+        | some t =>
+          have live := PassiveReadNormal.label_live label
+          cases keep : unary t with
+          | false =>
+            have w : g.HasWire cur.1 (socket t n (syntaxSlot t k)) := by
+              simpa only [socket,DemandSkeletonRead.syntaxSlot_involutive] using wire
+            exact visit_layer rg rh sim keys (fun pair => ih (sim.paths pair)) carry live keep w mv child
+          | true =>
+            have tag : DemandWirePaths.Unary t := by cases t <;> simp_all [unary,DemandWirePaths.Unary]
+            have cross {d} (a : Across g (.port n k) d) :
+                ∃ dest, DemandSkeletonRead.Paired g h f target dest ∧
+                  SocketVisit h key (e',cur.2) (p++q) ((frames++later).map f) dest out := by
+              rw [cross_move (ctx := cur.2) oldKey rg wire a] at mv
+              cases mv
+              cases child
+              exact ih (fun pair path => carry pair (.hop wire a path))
+            rcases k with _|_|k
+            · exact cross (.out live tag)
+            · exact cross (.back live tag)
+            · have bound := FanNativeWires.slot_of_wire rg live wire.symm
+              rcases tag with rfl|rfl|rfl <;> simp [Tag.aux] at bound
+
+/-- Transport a specific physical cut through its logical socket, keeping
+the syntax address and full keyed context, and renaming only opened
+physical lambda owners. -/
+theorem socketVisit_transport [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (rg : Regular g) (rh : Regular h) (sim : Simulation g h f) (keys : FanKeys g f oldKey key)
+    (pair : DemandSkeletonRead.Paired g h f e e') (visit : SocketVisit g oldKey (e,ctx) p frames target out) :
+    ∃ dest, DemandSkeletonRead.Paired g h f target dest ∧ SocketVisit h key (e',ctx) p (frames.map f) dest out :=
+  visit_transport_aux rg rh sim keys visit (sim.paths pair)
 
 end S8S10.PortOrigin.NativeKeyedSkeletonTransport

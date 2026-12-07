@@ -1,0 +1,38 @@
+[
+  {
+    "module": "S8S10.DemandSkeletonRead",
+    "declaration": "S8S10.DemandSkeletonRead.Paired.from_socket"
+  },
+  {
+    "module": "S8S10.DemandSkeletonRead",
+    "declaration": "S8S10.DemandSkeletonRead.Paired.compose"
+  },
+  {
+    "module": "S8S10.NativeKeyedSkeletonTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSkeletonTransport.SocketVisit.paired_self"
+  },
+  {
+    "module": "S8S10.NativeKeyedSkeletonTransport",
+    "declaration": "S8S10.PortOrigin.NativeKeyedSkeletonTransport.socketVisit_transport"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.fire_simulations"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.fire_root_equiv"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.fire_socket_visits"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdmin",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdmin.trace_socket_visits"
+  },
+  {
+    "module": "S8S10.NativeKeyedAdminVisitRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedAdminVisitRegression.activated_result"
+  }
+]
