@@ -1,6 +1,7 @@
 import S8S10.FanNativeWires
 import S8S10.NativeKeyedFanControl
 import S8S10.NativeAnnLayerAdapter
+import S8S10.NativeKeyedSkeletonTransport
 
 namespace S8S10.PortOrigin.NativeKeyedAppCopy
 open FanNativeWires (Regular Grid route)
@@ -128,6 +129,109 @@ theorem app_layers [DecidableEq K] {oldKey key : Nat → Tag → K}
     have born : (g.nextId+2,Tag.dupNeg) ∈ (output g p n).nodes := front_node g p n false
     rw [layer key after grid born,negKey]
     cases b <;> rfl
+
+/-- At the actual result entrance, the replacement inspects the new
+positive front before showing a copied APP. -/
+theorem result_move [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd) (cut : ActiveAt nativeSignature g p n .dupPos .app)
+    (posKey : key (g.nextId+3) .dupPos = oldKey p .dupPos)
+    (wire : g.HasWire e (.port n 2)) (transport : routed g p n e = some z)
+    (ctx : FanContext.Context K) :
+    rawMove (output g p n) key z ctx =
+      action (some (.dupPos,oldKey p .dupPos)) (g.nextId+3) 0 ctx := by
+  have reg := Regular.of_wellFormed wf
+  have after := Regular.of_wellFormed (contract_wellFormed wf cut (nativeRhs_valid _ _ false _ (native_patch false)))
+  have born : (g.nextId+3,Tag.dupPos) ∈ (output g p n).nodes := front_node g p n true
+  rw [layer key after (move reg cut wire transport (result_route cut.1)) born,posKey]
+
+/-- Precisely the requested head bit enables that copy. The stack at
+the later APP inspection is the original stack after this pop. -/
+theorem result_branch_iff [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd) (cut : ActiveAt nativeSignature g p n .dupPos .app)
+    (posKey : key (g.nextId+3) .dupPos = oldKey p .dupPos)
+    (wire : g.HasWire e (.port n 2)) (transport : routed g p n e = some z)
+    (b : Bool) :
+    rawMove (output g p n) key z ctx = (.follow (.port (g.nextId+3) (if b then 2 else 1)),out) ↔
+      ∃ tail, ctx (oldKey p .dupPos) = b :: tail ∧ out = setStack ctx (oldKey p .dupPos) tail := by
+  rw [result_move wf cut posKey wire transport]
+  cases top : ctx (oldKey p .dupPos) with
+  | nil => simp [action,top]
+  | cons c tail => cases c <;> cases b <;> simp [action,top,eq_comm]
+
+open NativeKeyedSkeletonTransport (SocketVisit)
+open DemandSkeletonRead (socket)
+
+/-- One actual guarded cut across eager APP copying. The original
+APP sees the incoming context, the copied APP sees it after the pop.
+No condition is placed on reads of either child. -/
+theorem result_visits [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd) (cut : ActiveAt nativeSignature g p n .dupPos .app)
+    (posKey : key (g.nextId+3) .dupPos = oldKey p .dupPos)
+    (wire : g.HasWire e (.port n 2)) (transport : routed g p n e = some z)
+    (top : ctx (oldKey p .dupPos) = b :: tail) :
+    SocketVisit g oldKey (e,ctx) [] [] (.port n 2) ctx ∧
+    SocketVisit (output g p n) key (z,ctx) [] [] (.port (g.nextId+b.toNat) 2)
+      (setStack ctx (oldKey p .dupPos) tail) := by
+  have guard := (result_branch_iff wf cut posKey wire transport b).mpr ⟨tail,top,rfl⟩
+  have found : SocketVisit (output g p n) key
+      (.port (g.nextId+3) (if b then 2 else 1),setStack ctx (oldKey p .dupPos) tail) [] []
+      (socket .app (g.nextId+b.toNat) 2) (setStack ctx (oldKey p .dupPos) tail) := by
+    apply SocketVisit.here (copy_node g p n b) rfl
+    have grid := (grid_wire (Regular.of_wellFormed wf) cut b true).symm
+    cases b <;> exact grid
+  exact ⟨SocketVisit.here cut.2.2.1 rfl wire, .step guard .follow found⟩
+
+private theorem wire_of_stuck [DecidableEq K] {key : Nat → Tag → K}
+    (seen : SocketVisit g key cur path frames dest out)
+    (stuck : rawMove g key cur.1 cur.2 = (.stuck,cur.2)) :
+    g.HasWire cur.1 dest := by
+  cases seen with
+  | here _ _ wire => exact wire
+  | step mv child _ =>
+    rw [stuck] at mv
+    cases mv
+    cases child
+
+/-- With no branch bit, no partial visit from the result entrance can
+reach either copied APP, regardless of syntax address or fuel. The
+reader may inspect the new positive front itself, where it is stuck. -/
+theorem result_empty_no_copy_visit [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd) (cut : ActiveAt nativeSignature g p n .dupPos .app)
+    (posKey : key (g.nextId+3) .dupPos = oldKey p .dupPos)
+    (wire : g.HasWire e (.port n 2)) (transport : routed g p n e = some z)
+    (empty : ctx (oldKey p .dupPos) = []) (b : Bool) :
+    ¬ SocketVisit (output g p n) key (z,ctx) path frames (.port (g.nextId+b.toNat) 2) out := by
+  intro seen
+  have stuck := result_move wf cut posKey wire transport ctx
+  simp only [action,empty] at stuck
+  have impossible := wire_of_stuck seen stuck
+  have actual := move (Regular.of_wellFormed wf) cut wire transport (result_route cut.1)
+  have after := Regular.of_wellFormed (contract_wellFormed wf cut (nativeRhs_valid _ _ false _ (native_patch false)))
+  have same := Option.some.inj ((ReadbackSockets.mate_of_wire after impossible).symm.trans
+    (ReadbackSockets.mate_of_wire after actual))
+  cases (Endpoint.port.inj same).2
+
+/-- The two child entrances at this cut are asymmetric. The new eager
+function child already has the popped stack; only the argument fork
+must restore the head bit before the retained continuation. -/
+theorem result_children [DecidableEq K] {oldKey key : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd) (cut : ActiveAt nativeSignature g p n .dupPos .app)
+    (negKey : key (g.nextId+2) .dupNeg = oldKey p .dupPos)
+    (posKey : key (g.nextId+3) .dupPos = oldKey p .dupPos)
+    (wire : g.HasWire e (.port n 2)) (transport : routed g p n e = some z)
+    (top : ctx (oldKey p .dupPos) = b :: tail) :
+    let inner := setStack ctx (oldKey p .dupPos) tail
+    rawMove g oldKey (.port n 0) ctx = (.follow (.port p (if b then 2 else 1)),inner) ∧
+    routed g p n (.port p (if b then 2 else 1)) = some (.port (g.nextId+b.toNat) 0) ∧
+    rawMove (output g p n) key (.port (g.nextId+b.toNat) 1) inner =
+      (.follow (.port (g.nextId+2) 0),ctx) ∧
+    routed g p n (.port n 1) = some (.port (g.nextId+2) 0) := by
+  dsimp only
+  have restore_ := restore top
+  obtain ⟨_,oldFn,_,_,newArg⟩ := app_layers wf cut negKey posKey wire transport b
+    (setStack ctx (oldKey p .dupPos) tail)
+  rw [restore_] at oldFn newArg
+  exact ⟨oldFn,by cases b; exact arm_route false; exact arm_route true,newArg,arg_route cut.1⟩
 
 private abbrev Reads (m : NativeReadCorridorTransfer.Move K) (env : List Nat)
     (ctx : FanContext.Context K) (e : Endpoint) (t : Term) :=

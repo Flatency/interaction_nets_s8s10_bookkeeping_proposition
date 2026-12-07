@@ -23,7 +23,7 @@ theorem descendant_head [DecidableEq K] {key : Nat → Tag → K}
   exact NativeKeyedBodyHeads.head_of_compatible wf live body
     (NativeKeyedPrefixDemand.pair_compatible_of_empty_read empty rootCtx ctx) hit small notCut
 
-private theorem seen [DecidableEq K] {key : Nat → Tag → K}
+theorem seen [DecidableEq K] {key : Nat → Tag → K}
     (hit : rawRead g key (k+1) env ctx e = some t) :
     ∃ n s tag, Readback.mate g e = some (.port n s) ∧ Readback.label g n = some tag := by
   have used : (rawMove g key e ctx).1 ≠ .stuck := by
@@ -44,7 +44,7 @@ private theorem seen [DecidableEq K] {key : Nat → Tag → K}
 
 /-- An outside cursor cannot enter the active lambda at its principal
 through the app's function port, nor bind an absent owner. -/
-private theorem no_lam [DecidableEq K] {key : Nat → Tag → K}
+theorem no_lam [DecidableEq K] {key : Nat → Tag → K}
     (reg : Regular g) (live : ActiveAt nativeSignature g i j .lam .app)
     (eOutside : e ≠ .port j 0) (envOutside : i ∉ env)
     (mate : Readback.mate g e = some (.port i slot))
@@ -64,7 +64,7 @@ private theorem no_lam [DecidableEq K] {key : Nat → Tag → K}
 
 /-- Entering an active APP from a read necessarily visits its old argument
 as a proper source subtree at the same current context. -/
-private theorem app_argument [DecidableEq K] {key : Nat → Tag → K}
+theorem app_argument [DecidableEq K] {key : Nat → Tag → K}
     (reg : Regular g) (live : ActiveAt nativeSignature g i j .lam .app)
     (mate : Readback.mate g e = some (.port j slot))
     (hit : rawRead g key (k+1) env ctx e = some t) :

@@ -1,0 +1,42 @@
+[
+  {
+    "module": "S8S10.NativeKeyedPublicFrozenSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicFrozenSeam.prefix_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicFrozenSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicFrozenSeam.copy_public"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicFrozenSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicFrozenSeam.last_ready"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicFrozenSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicFrozenSeam.zero_step"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicFrozenSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicFrozenSeam.dispatcher"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicFrozenSeam",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicFrozenSeam.local_selected"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.source_residual"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.last_ready"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.dispatcher"
+  },
+  {
+    "module": "S8S10.NativeKeyedPublicNonemptyOperand",
+    "declaration": "S8S10.PortOrigin.NativeKeyedPublicNonemptyOperand.exact_two"
+  }
+]

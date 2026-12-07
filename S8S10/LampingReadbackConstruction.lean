@@ -1,3 +1,4 @@
+import S8S10.NativeRootDiscovery
 import S8S10.LampingReadbackKeyCore
 import S8S10.LampingNormalEndpoint
 import S8S10.MixedFanRead
@@ -20,25 +21,6 @@ structure Row (K : Type) where
 structure Component (K : Type) where
   rootMate : Option Endpoint
   rows : List (Row K)
-
-abbrev Wiring := Endpoint → Option Endpoint
-
-def nodeOf : Endpoint → Option Nat
-  | .port n _ => some n
-  | .pin _ => none
-
-/-- First unseen neighbour in physical slot order. Each new node is
-numbered by its discovery from pin zero, independently of its native ID. -/
-def nextNode (wire : Wiring) (seen : List Nat) : Option Nat :=
-  seen.findSome? fun n => [0,1,2].findSome? fun slot => do
-    let other ← (wire (.port n slot)).bind nodeOf
-    if other ∈ seen then none else some other
-
-def discover (wire : Wiring) : Nat → List Nat → List Nat
-  | 0,seen => seen
-  | k+1,seen => match nextNode wire seen with
-    | some n => discover wire k (seen ++ [n])
-    | none => seen
 
 def number (seen : List Nat) : Endpoint → Option Endpoint
   | .pin 0 => some (.pin 0)

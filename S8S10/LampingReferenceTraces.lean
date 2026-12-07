@@ -1,3 +1,4 @@
+import S8S10.LampingReferenceTracesCore
 import S8S10.LampingReferencePaths
 import S8S10.ProducerPolicySchedules
 
@@ -9,17 +10,8 @@ open TraceSourceJoin (contacts)
 open LampingProjection (LampingResult)
 open LampingReferencePaths (Observed Permits)
 
-/-- A legal structural interaction allowing either fan patch. Each event
-    is counted; only the list of fan commitments is used as a condition. -/
-def AnyFire (r : RefState) (f : Frame) (s : RefState) : Prop := ∃ o, RefFire o r f s
-
 def Accepts (o : Oracle) (cs : List Contact) : Prop :=
   ∀ c ∈ cs, o c.state c.positive c.negative = c.answer
-
-theorem forget (path : Trace (RefFire o) fs r s) : Trace AnyFire fs r s := by
-  induction path with
-  | nil => exact .nil
-  | cons h _ ih => exact .cons ⟨_,h⟩ ih
 
 /-- Replaying a fixed raw trace at a different oracle asks exactly the
     fan questions recorded on it, including those in disconnected garbage. -/

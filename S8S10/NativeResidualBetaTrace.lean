@@ -1,3 +1,4 @@
+import S8S10.NativeCheckpointFrames
 import S8S10.NativeResidualBetaIdentity
 import S8S10.NativePrefixPublicRead
 import S8S10.FiniteNativeReplay
@@ -8,11 +9,6 @@ open Schedule (Trace Steps Terminal)
 open LampingReferenceTraces (AnyFire)
 open LampingPublicCriterion (retained)
 open ScopedReferenceReading (reading projects)
-
-/-- Inspect the lambda body and binder on the actual pre-net of this frame. -/
-def directIdentity (f : Frame) : Bool :=
-  f.action == ⟨.lam,.app,none⟩ &&
-    Readback.mate f.before (.port f.positiveId 1) == some (.port f.positiveId 2)
 
 theorem directIdentity_iff (wf : r.net.WellFormed nativeSignature bd) (fire : RefFire o r f s) :
     directIdentity f = true ↔

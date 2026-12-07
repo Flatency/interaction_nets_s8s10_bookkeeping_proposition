@@ -1,0 +1,38 @@
+[
+  {
+    "module": "S8S10.StackTail",
+    "declaration": "S8S10.PortOrigin.StackTail.fixed_prefix_iff"
+  },
+  {
+    "module": "S8S10.StackTail",
+    "declaration": "S8S10.PortOrigin.StackTail.require_spec"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutPrefix",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutPrefix.footprint"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutPrefix",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutPrefix.compatible_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutPrefix",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutPrefix.Requirements.sites"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutPrefix",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutPrefix.visible_sites"
+  },
+  {
+    "module": "S8S10.NativeKeyedCutPrefix",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCutPrefix.frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_core"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_development"
+  }
+]

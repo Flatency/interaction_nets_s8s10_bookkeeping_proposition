@@ -24,6 +24,7 @@ Lean 已表述 `HasBookkeeping` 和 `MeetsSpec`，并验证了参考契约的等
 - [与 Lamping 规则、路径和读回的对应](Lamping与BK规格.md)
 - [Lean 研究命题 `HasBookkeeping`](S8S10/ClassicalReferenceSpecification.lean)
 - [候选机器的语义和成本条件 `MeetsSpec`](S8S10/Problem.lean)
+- [真实 λ 复制的局部读取边界](LAM_COPY_LOCAL.md)
 
 ## 候选机的前缀成本证书
 

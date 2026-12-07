@@ -1,0 +1,46 @@
+[
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.predecessor_of_layer"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.unique_parent"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.Route.unique"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.Route.no_return"
+  },
+  {
+    "module": "S8S10.NativeKeyedFrontierUniqueness",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFrontierUniqueness.selected_context_ne"
+  },
+  {
+    "module": "S8S10.NativeKeyedFrontierUniqueness",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFrontierUniqueness.selected_stack_ne"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverseRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverseRegression.two_contexts"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.Route.reverse_fork"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverse",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverse.ReverseFork.first_difference"
+  },
+  {
+    "module": "S8S10.NativeKeyedFrontierUniqueness",
+    "declaration": "S8S10.PortOrigin.NativeKeyedFrontierUniqueness.selected_reverse_fork"
+  },
+  {
+    "module": "S8S10.NativeKeyedCursorInverseRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedCursorInverseRegression.actual_divergence"
+  }
+]

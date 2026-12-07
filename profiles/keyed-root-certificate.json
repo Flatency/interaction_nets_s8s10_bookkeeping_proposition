@@ -1,0 +1,78 @@
+[
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.initial"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.read_sound"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.extend"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.of_checks"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.step"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.ordinary_beta"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.nonfront_copy"
+  },
+  {
+    "module": "S8S10.NativeKeyedRootCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRootCertificate.routine"
+  },
+  {
+    "module": "S8S10.NativeKeyedRevisitCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRevisitCertificate.source_path"
+  },
+  {
+    "module": "S8S10.NativeKeyedRevisitCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRevisitCertificate.at_checkpoint"
+  },
+  {
+    "module": "S8S10.NativeKeyedRevisitCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRevisitCertificate.no_nonfront"
+  },
+  {
+    "module": "S8S10.NativeKeyedRevisitCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRevisitCertificate.only_front_copy"
+  },
+  {
+    "module": "S8S10.NativeKeyedRevisitCertificate",
+    "declaration": "S8S10.PortOrigin.NativeKeyedRevisitCertificate.forced_extension"
+  },
+  {
+    "module": "S8S10.NativeLamRevisitPhysical",
+    "declaration": "S8S10.PortOrigin.NativeLamRevisitPhysical.sole_pair"
+  },
+  {
+    "module": "S8S10.NativeLamRevisitPhysical",
+    "declaration": "S8S10.PortOrigin.NativeLamRevisitPhysical.only_front"
+  },
+  {
+    "module": "S8S10.NativeLamRevisitPhysical",
+    "declaration": "S8S10.PortOrigin.NativeLamRevisitPhysical.suffix_pairings"
+  },
+  {
+    "module": "S8S10.NativeLamRevisitPhysical",
+    "declaration": "S8S10.PortOrigin.NativeLamRevisitPhysical.suffix"
+  },
+  {
+    "module": "S8S10.NativeLamRevisitPhysical",
+    "declaration": "S8S10.PortOrigin.NativeLamRevisitPhysical.no_active"
+  },
+  {
+    "module": "S8S10.NativeLamRevisitPhysical",
+    "declaration": "S8S10.PortOrigin.NativeLamRevisitPhysical.output"
+  }
+]

@@ -166,6 +166,55 @@ def Supported [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (i j : Nat
       | .follow q => q.away i j ∧ Supported g key i j Γ argFuel argCtx k locals next q
       | _ => True
 
+/-- The same retained body geometry, with a parameter for evidence at
+an actual selected use. The parameter is never inspected at other nodes. -/
+def SupportedBy [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (i j : Nat)
+    (Γ : List Nat) (Cut : List Nat → FanContext.Context K → Prop) :
+    Nat → List Nat → FanContext.Context K → Endpoint → Prop
+  | 0,_,_,_ => True
+  | k+1,locals,ctx,e =>
+    if isCut g key i Γ locals ctx e then
+      e.away i j ∧
+      Cut locals ctx
+    else
+      headKept g i j e = true ∧
+      let (v,next) := rawMove g key e ctx
+      match v with
+      | .abstraction n => (Endpoint.port n 2).away i j ∧ SupportedBy g key i j Γ Cut k (n :: locals) next (.port n 2)
+      | .application f a => (f.away i j ∧ SupportedBy g key i j Γ Cut k locals next f) ∧
+          (a.away i j ∧ SupportedBy g key i j Γ Cut k locals next a)
+      | .follow q => q.away i j ∧ SupportedBy g key i j Γ Cut k locals next q
+      | _ => True
+
+/-- Read the original argument in the actual use stack and enlarged
+lexical scope. A different safe path may yield the same renamed term;
+each use can supply its own finite read fuel. -/
+def ScopedOperand [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (i j : Nat)
+    (Γ : List Nat) (a : Term) (locals : List Nat) (ctx : FanContext.Context K) : Prop :=
+  ∃ k, ReadSafe g key i j k ctx (.port j 1) ∧
+    rawRead g key k (locals ++ Γ) ctx (.port j 1) = some (a.rename (fun n => locals.length+n))
+
+theorem supported_scoped [DecidableEq K] {key : Nat → Tag → K}
+    (operand : rawRead g key argFuel Γ argCtx (.port j 1) = some a)
+    (support : Supported g key i j Γ argFuel argCtx fuel locals ctx e) :
+    SupportedBy g key i j Γ (ScopedOperand g key i j Γ a) fuel locals ctx e := by
+  induction fuel generalizing locals ctx e with
+  | zero => trivial
+  | succ k ih =>
+    by_cases cut : isCut g key i Γ locals ctx e = true
+    · simp only [Supported,SupportedBy,if_pos cut] at support ⊢
+      exact ⟨support.1,argFuel,support.2.2.1,
+        NativeKeyedBetaLeaf.rename_read support.2.2.2 (compatible_read support.2.1 operand)⟩
+    · simp only [Supported,SupportedBy,if_neg cut] at support ⊢
+      refine ⟨support.1,?_⟩
+      have rest := support.2
+      obtain ⟨v,next,step⟩ : ∃ v next, rawMove g key e ctx = (v,next) := ⟨_,_,rfl⟩
+      cases v <;> simp only [step] at rest ⊢
+      all_goals first
+        | exact ⟨rest.1,ih rest.2⟩
+        | exact ⟨⟨rest.1.1,ih rest.1.2⟩,⟨rest.2.1,ih rest.2.2⟩⟩
+        | trivial
+
 def RootLink [DecidableEq K] (g : Net Tag) (key : Nat → Tag → K) (i j : Nat)
     (Γ locals : List Nat) (ctx : FanContext.Context K) (e e' : Endpoint) : Prop :=
   if isCut g key i Γ locals ctx e then e' = e
@@ -239,6 +288,106 @@ theorem retained_link [DecidableEq K] {key : Nat → Tag → K}
       exact wire.elim (fun w => .inl (contract_retains_wire w away na))
         (fun w => .inr (contract_retains_wire w na away))
 
+private theorem retained_link_by [DecidableEq K] {key : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd)
+    (support : SupportedBy g key i j Γ Cut fuel locals ctx e)
+    (hit : rawRead g key fuel (locals ++ i :: Γ) ctx e = some t) (away : e.away i j) :
+    RootLink g key i j Γ locals ctx e e := by
+  unfold RootLink
+  split
+  · rfl
+  · rename_i no
+    cases fuel with
+    | zero => contradiction
+    | succ k =>
+      have ok := support
+      simp only [SupportedBy,if_neg no] at ok
+      have kept : headKept g i j e = true := ok.1
+      intro n s wire
+      have na := kept_away wf kept wire
+      exact wire.elim (fun w => .inl (contract_retains_wire w away na))
+        (fun w => .inr (contract_retains_wire w na away))
+
+/-- Arbitrary finite keyed body tree. The conclusion is computed source
+substitution installed in the actual beta net, not an assumed target read.
+Repeated physical lambda owners are allowed. -/
+theorem read_substitute_scoped [DecidableEq K] {key nextKey : Nat → Tag → K}
+    (wf : g.WellFormed nativeSignature bd) (live : ActiveAt nativeSignature g i j .lam .app)
+    (keys : ∀ n tag, (n,tag) ∈ g.nodes → n ≠ i → n ≠ j → key n tag = nextKey n tag)
+    (support : SupportedBy g key i j Γ (ScopedOperand g key i j Γ a) fuel locals ctx e)
+    (hit : rawRead g key fuel (locals ++ i :: Γ) ctx e = some t)
+    (link : RootLink g key i j Γ locals ctx e e') :
+    ∃ outFuel, rawRead (IdentityBetaContext.after g i j) nextKey outFuel (locals ++ Γ) ctx e' =
+      some (t.substitute (replacement a locals.length)) := by
+  induction fuel generalizing locals ctx e e' t with
+  | zero => contradiction
+  | succ k ih =>
+    have child {ls st q v} (ok : SupportedBy g key i j Γ (ScopedOperand g key i j Γ a) k ls st q)
+        (rd : rawRead g key k (ls ++ i :: Γ) st q = some v) (away : q.away i j) :=
+      ih ok rd (retained_link_by wf ok rd away)
+    obtain ⟨v,next,step⟩ : ∃ v next, rawMove g key e ctx = (v,next) := ⟨_,_,rfl⟩
+    cases v <;> simp only [rawRead,NativeBalancedFanRead.decode.eq_2,step] at hit
+    case stuck => contradiction
+    case binder n =>
+      split at hit <;> try contradiction
+      rename_i idx found
+      cases Option.some.inj hit
+      by_cases selected : idx = locals.length
+      · have cut : isCut g key i Γ locals ctx e = true := by simp [isCut,step,found,selected]
+        have ok := support
+        simp only [SupportedBy,cut,if_true] at ok
+        have same : e' = e := by simpa only [RootLink,cut,if_true] using link
+        subst e'
+        have binderOwner : n = i := cut_owner (by simpa only [selected] using found)
+        subst n
+        have binding := binder_wire (by simp only [step] : (rawMove g key e ctx).1 = .binder i)
+        obtain ⟨localFuel,safe,readAtCut⟩ := ok.2
+        have rg := FanNativeWires.Regular.of_wellFormed wf
+        have leaf := NativeKeyedBetaLeaf.read_transfer wf live keys safe readAtCut (e' := e) (by
+          intro owner slot wire
+          have retained := by
+            cases localFuel with
+            | zero => contradiction
+            | succ k => exact safe.1 owner slot (ReadbackSockets.mate_of_wire rg wire)
+          exact NativeResidualBetaNonDirect.seam wf live 1 (.inl rfl) binding.symm wire ok.1 retained)
+        exact ⟨localFuel,by simpa only [selected,Term.substitute,replacement_cut] using leaf⟩
+      · have no : isCut g key i Γ locals ctx e = false := by simp [isCut,step,found,selected]
+        have ok := support
+        simp only [SupportedBy,no,Bool.false_eq_true,if_false] at ok
+        have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
+        have deleted := lookup_delete locals i Γ found selected
+        exact ⟨1,by simp only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step,deleted,
+          Term.substitute,replacement_other a selected]⟩
+    case abstraction n =>
+      obtain ⟨b,rd,rfl⟩ := Option.map_eq_some_iff.mp hit
+      have no : isCut g key i Γ locals ctx e = false := by simp only [isCut,step]
+      have ok := support
+      simp only [SupportedBy,no,Bool.false_eq_true,if_false,step] at ok
+      obtain ⟨l,body⟩ := child ok.2.2 rd ok.2.1
+      have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
+      exact ⟨l+1,by simpa only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step,List.cons_append,
+        List.length_cons,replacement,Term.substitute,Option.map_some] using congrArg (Option.map Term.lam) body⟩
+    case application f x =>
+      obtain ⟨fn,left,rest⟩ := Option.bind_eq_some_iff.mp hit
+      obtain ⟨arg,right,rfl⟩ := Option.map_eq_some_iff.mp rest
+      have no : isCut g key i Γ locals ctx e = false := by simp only [isCut,step]
+      have ok := support
+      simp only [SupportedBy,no,Bool.false_eq_true,if_false,step] at ok
+      obtain ⟨l,rdL⟩ := child ok.2.1.2 left ok.2.1.1
+      obtain ⟨r,rdR⟩ := child ok.2.2.2 right ok.2.2.1
+      have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
+      have left' := NativeReadCorridorTransfer.mono rdL (Nat.le_max_left l r)
+      have right' := NativeReadCorridorTransfer.mono rdR (Nat.le_max_right l r)
+      exact ⟨max l r+1,by simp only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step,
+        left',right',Option.bind_some,Option.map_some,Term.substitute]⟩
+    case follow q =>
+      have no : isCut g key i Γ locals ctx e = false := by simp only [isCut,step]
+      have ok := support
+      simp only [SupportedBy,no,Bool.false_eq_true,if_false,step] at ok
+      obtain ⟨l,rd⟩ := child ok.2.2 hit ok.2.1
+      have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
+      exact ⟨l+1,by simpa only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step] using rd⟩
+
 /-- Arbitrary finite keyed body tree. The conclusion is computed source
 substitution installed in the actual beta net, not an assumed target read.
 Repeated physical lambda owners are allowed. -/
@@ -250,69 +399,8 @@ theorem read_substitute [DecidableEq K] {key nextKey : Nat → Tag → K}
     (hit : rawRead g key fuel (locals ++ i :: Γ) ctx e = some t)
     (link : RootLink g key i j Γ locals ctx e e') :
     ∃ outFuel, rawRead (IdentityBetaContext.after g i j) nextKey outFuel (locals ++ Γ) ctx e' =
-      some (t.substitute (replacement a locals.length)) := by
-  induction fuel generalizing locals ctx e e' t with
-  | zero => contradiction
-  | succ k ih =>
-    have child {ls st q v} (ok : Supported g key i j Γ argFuel argCtx k ls st q)
-        (rd : rawRead g key k (ls ++ i :: Γ) st q = some v) (away : q.away i j) :=
-      ih ok rd (retained_link wf ok rd away)
-    obtain ⟨v,next,step⟩ : ∃ v next, rawMove g key e ctx = (v,next) := ⟨_,_,rfl⟩
-    cases v <;> simp only [rawRead,NativeBalancedFanRead.decode.eq_2,step] at hit
-    case stuck => contradiction
-    case binder n =>
-      split at hit <;> try contradiction
-      rename_i idx found
-      cases Option.some.inj hit
-      by_cases selected : idx = locals.length
-      · have cut : isCut g key i Γ locals ctx e = true := by simp [isCut,step,found,selected]
-        have ok := support
-        simp only [Supported,cut,if_true] at ok
-        have same : e' = e := by simpa only [RootLink,cut,if_true] using link
-        subst e'
-        have owner : n = i := cut_owner (by simpa only [selected] using found)
-        subst n
-        have binding := binder_wire (by simp only [step] : (rawMove g key e ctx).1 = .binder i)
-        have useRead := compatible_read ok.2.1 operand
-        have leaf := (NativeKeyedBetaLeaf.selected_leaf wf live keys binding ok.1
-          (by simpa only [selected] using found) ok.2.2.1 ok.2.2.2 useRead).2
-        exact ⟨argFuel,by simpa only [selected] using leaf⟩
-      · have no : isCut g key i Γ locals ctx e = false := by simp [isCut,step,found,selected]
-        have ok := support
-        simp only [Supported,no,Bool.false_eq_true,if_false] at ok
-        have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
-        have deleted := lookup_delete locals i Γ found selected
-        exact ⟨1,by simp only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step,deleted,
-          Term.substitute,replacement_other a selected]⟩
-    case abstraction n =>
-      obtain ⟨b,rd,rfl⟩ := Option.map_eq_some_iff.mp hit
-      have no : isCut g key i Γ locals ctx e = false := by simp only [isCut,step]
-      have ok := support
-      simp only [Supported,no,Bool.false_eq_true,if_false,step] at ok
-      obtain ⟨l,body⟩ := child ok.2.2 rd ok.2.1
-      have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
-      exact ⟨l+1,by simpa only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step,List.cons_append,
-        List.length_cons,replacement,Term.substitute,Option.map_some] using congrArg (Option.map Term.lam) body⟩
-    case application f x =>
-      obtain ⟨fn,left,rest⟩ := Option.bind_eq_some_iff.mp hit
-      obtain ⟨arg,right,rfl⟩ := Option.map_eq_some_iff.mp rest
-      have no : isCut g key i Γ locals ctx e = false := by simp only [isCut,step]
-      have ok := support
-      simp only [Supported,no,Bool.false_eq_true,if_false,step] at ok
-      obtain ⟨l,rdL⟩ := child ok.2.1.2 left ok.2.1.1
-      obtain ⟨r,rdR⟩ := child ok.2.2.2 right ok.2.2.1
-      have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
-      have left' := NativeReadCorridorTransfer.mono rdL (Nat.le_max_left l r)
-      have right' := NativeReadCorridorTransfer.mono rdR (Nat.le_max_right l r)
-      exact ⟨max l r+1,by simp only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step,
-        left',right',Option.bind_some,Option.map_some,Term.substitute]⟩
-    case follow q =>
-      have no : isCut g key i Γ locals ctx e = false := by simp only [isCut,step]
-      have ok := support
-      simp only [Supported,no,Bool.false_eq_true,if_false,step] at ok
-      obtain ⟨l,rd⟩ := child ok.2.2 hit ok.2.1
-      have moved := retained_move wf live keys ok.1 (by simpa only [RootLink,no,Bool.false_eq_true,if_false] using link) (ctx := ctx)
-      exact ⟨l+1,by simpa only [rawRead,NativeBalancedFanRead.decode.eq_2,moved,step] using rd⟩
+      some (t.substitute (replacement a locals.length)) :=
+  read_substitute_scoped wf live keys (supported_scoped operand support) hit link
 
 /-- The non-direct body root link is the actual beta result seam, derived
 from its old head and result wire. No post-net reading is supplied. -/

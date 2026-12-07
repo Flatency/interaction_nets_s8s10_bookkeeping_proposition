@@ -1,0 +1,154 @@
+[
+  {
+    "module": "S8S10.NativeKeyedBetaBody",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.supported_scoped"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaBody",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.read_substitute_scoped"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaBody",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaBody.read_substitute"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.develop_by"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.develop"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.reentry_size_lt"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.Sites.of_compatible"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.supported"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.occurrence"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.root_from_frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.root_develop"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedPublicBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedPublicBeta.certificate"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_scoped_sites"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_scoped_development"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaDemandGateRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaDemandGate.Regression.actual_public_certificate"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedPathRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedPathRegression.old_alternative"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedPathRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedPathRegression.local_installed"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedAlignment",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedAlignment.insert_scope"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.scoped_cut"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.counted_development"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.public_certificate"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.safe_iff_count_zero"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.returning_operand_smaller"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.return_of_nonzero"
+  },
+  {
+    "module": "S8S10.NativeKeyedOperandReentry",
+    "declaration": "S8S10.PortOrigin.NativeKeyedOperandReentry.safe_of_return_bound"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.no_operand_return"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.addresses_length"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.addresses_disjoint"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.mem_addresses_iff"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.develop_with"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedBeta.occurrence_root"
+  },
+  {
+    "module": "S8S10.NativeKeyedMarkedBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedMarkedBeta.root_from_frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedScopedPublicBeta",
+    "declaration": "S8S10.PortOrigin.NativeKeyedScopedPublicBeta.marked_certificate"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.addressed_frontier"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.physical_input_origin"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.source_site_origins"
+  },
+  {
+    "module": "S8S10.NativeKeyedInsertedScopeRegression",
+    "declaration": "S8S10.PortOrigin.NativeKeyedInsertedScopeRegression.marked_development"
+  },
+  {
+    "module": "S8S10.NativeKeyedBetaFrontier",
+    "declaration": "S8S10.PortOrigin.NativeKeyedBetaFrontier.addresses_agree_on_reads"
+  }
+]
