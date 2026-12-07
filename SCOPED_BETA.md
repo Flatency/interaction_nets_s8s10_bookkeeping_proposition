@@ -213,3 +213,27 @@ runtime check.
 
 Target: `S8S10.NativeKeyedAppCopyVisitRegression`;
 audit manifest: `profiles/keyed-app-copy-visits.json`.
+
+## A lambda copy can resolve a repeated-owner lookup
+
+Valid dynamic frames partition the old lambda's lexical positions
+between its two allocated physical owners. No retained frame can
+contribute to either list, and no index is in both lists. If the old
+query has a unique index, the actual installed binder corridor reads
+that index exactly when its branch selects the right frame; the
+other branch finds no owner. This is an exact local condition, not
+an invariant that every compiled route satisfies.
+
+The reverse implication for readability cannot hold on arbitrary
+well-formed native graphs. A hand-wired instance of the repeated
+owner pattern visits the copied lambda, a retained lambda, and the
+copied lambda again. The final old binder is ambiguous at indices
+0 and 2, so no reader fuel suffices. The actual copy allocates distinct
+owners for those visits. A retained fan then supplies the branch;
+the new root reads index 2 in the false variant and index 0 in the
+true variant. This uses a proof-side unit key and is not asserted
+compiler-reachable or a counterexample to the public contract. The
+compiled deltaK example instead queries the retained middle binder.
+
+Target: `S8S10.NativeLamBinderPartitionRegression`;
+audit manifest: `profiles/keyed-lam-binder-partition.json`.

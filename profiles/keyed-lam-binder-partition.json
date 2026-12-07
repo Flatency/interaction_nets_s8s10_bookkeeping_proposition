@@ -1,0 +1,26 @@
+[
+  {
+    "module": "S8S10.NativeLamBinderPartition",
+    "declaration": "S8S10.PortOrigin.NativeLamBinderPartition.partition"
+  },
+  {
+    "module": "S8S10.NativeLamBinderPartition",
+    "declaration": "S8S10.PortOrigin.NativeLamBinderPartition.branch_disjoint"
+  },
+  {
+    "module": "S8S10.NativeLamBinderPartition",
+    "declaration": "S8S10.PortOrigin.NativeLamBinderPartition.singleton_choice"
+  },
+  {
+    "module": "S8S10.NativeLamBinderPartition",
+    "declaration": "S8S10.PortOrigin.NativeLamBinderPartition.installed_choice"
+  },
+  {
+    "module": "S8S10.NativeLamBinderPartitionRegression",
+    "declaration": "S8S10.PortOrigin.NativeLamBinderPartitionRegression.branch_partition"
+  },
+  {
+    "module": "S8S10.NativeLamBinderPartitionRegression",
+    "declaration": "S8S10.PortOrigin.NativeLamBinderPartitionRegression.copy_enables_read"
+  }
+]
