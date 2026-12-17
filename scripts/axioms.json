@@ -35,5 +35,17 @@
   {"module": "S8S10.NativeBetaBodySubstitutionWitness", "declaration": "S8S10.PortOrigin.NativeBetaBodySubstitution.Witness.root_read"},
   {"module": "S8S10.NativeBetaReadableDevelopment", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.root_develop"},
   {"module": "S8S10.NativeBetaReadableDevelopment", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.compiled_frames"},
-  {"module": "S8S10.NativeBetaMultiplicityWitness", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.Witness.second_read"}
+  {"module": "S8S10.NativeBetaMultiplicityWitness", "declaration": "S8S10.PortOrigin.NativeBetaReadableDevelopment.Witness.second_read"},
+  {"module": "S8S10.AllLAPPGrandSlam", "declaration": "S8S10.PortOrigin.AllLAPPGrandSlam.allLAPP_halts_iff_normalizing"},
+  {"module": "S8S10.AllLAPPGrandSlam", "declaration": "S8S10.PortOrigin.AllLAPPGrandSlam.allLAPP_grand_slam_four_obligations"},
+  {"module": "S8S10.AllLAPPGrandSlam", "declaration": "S8S10.PortOrigin.AllLAPPGrandSlam.allLAPP_physical_machine_grand_slam"},
+  {"module": "S8S10.AllLAPPGrandSlam", "declaration": "S8S10.PortOrigin.AllLAPPGrandSlam.allLAPP_vs_mixed_placement_separation"},
+  {"module": "S8S10.MixedPlacementMaskRead", "declaration": "S8S10.PortOrigin.MixedPlacementMaskRead.step_allTrue_stackRead_all_26_unconditional"},
+  {"module": "S8S10.MixedPlacementMaskRead", "declaration": "S8S10.PortOrigin.MixedPlacementMaskRead.upstream_contract_unsatisfiable"},
+  {"module": "S8S10.MixedPlacementMaskRead", "declaration": "S8S10.PortOrigin.MixedPlacementMaskRead.upstream_O3_refuted"},
+  {"module": "S8S10.MixedPlacementMaskRead", "declaration": "S8S10.PortOrigin.MixedPlacementMaskRead.T5_maskRead_succeeds"},
+  {"module": "S8S10.MixedPlacementMaskRead", "declaration": "S8S10.PortOrigin.MixedPlacementMaskRead.readback_hierarchy_strict_separations"},
+  {"module": "S8S10.PlacementTrichotomy", "declaration": "S8S10.PortOrigin.PlacementTrichotomy.sharedIdTower_allAPP_vs_allLAPP_exponential_gap"},
+  {"module": "S8S10.PlacementTrichotomy", "declaration": "S8S10.PortOrigin.PlacementTrichotomy.allAPP_not_expansionClosed"},
+  {"module": "S8S10.PlacementTrichotomy", "declaration": "S8S10.PortOrigin.PlacementTrichotomy.k_sharedIdTower_omega_grand_trichotomy"}
 ]

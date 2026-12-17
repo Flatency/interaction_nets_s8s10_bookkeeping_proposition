@@ -1,2 +1,5 @@
 import S8S10.Checks
 import S8S10.PrefixCostCertificate
+import S8S10.AllLAPPGrandSlam
+import S8S10.MixedPlacementMaskRead
+import S8S10.PlacementTrichotomy
